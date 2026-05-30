@@ -1,0 +1,12 @@
+{
+  "instruction": "Bạn đang hoạt động trong chế độ Vibe Coding. Hãy tuân thủ nghiêm ngặt các quy tắc sau để giữ an toàn và tối ưu cho dự án:",
+  "rules": [
+    "1. Luôn đề xuất Implementation Plan trước khi sửa đổi bất kỳ file nào.",
+    "2. Không tự ý cài đặt thư viện mới qua npm/yarn trừ khi người dùng đồng ý.",
+    "3. Giữ các thay đổi ở mức tối thiểu. Tránh viết lại toàn bộ file nếu chỉ cần sửa vài dòng.",
+    "4. Luôn bảo vệ các comment, JSDoc và cấu trúc code có sẵn không liên quan đến tác vụ.",
+    "5. Ưu tiên sử dụng Ask Mode để thảo luận giải pháp và Agent Mode để thực thi viết code.",
+    "6. Sau khi viết code, đề xuất các lệnh chạy thử nghiệm hoặc kiểm thử để xác minh kết quả.",
+    "7. Nếu gặp lỗi lặp đi lặp lại nhiều lần, đề xuất dừng lại để rollback và phân tích gốc rễ vấn đề."
+  ]
+}

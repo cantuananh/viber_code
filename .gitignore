@@ -1,0 +1,16 @@
+# node_modules
+node_modules/
+starter-template/node_modules/
+reference-solutions/lingocard/node_modules/
+
+# build outputs
+dist/
+starter-template/dist/
+reference-solutions/lingocard/dist/
+
+# local environment & temp files
+.DS_Store
+.gemini/
+.idea/
+.vscode/
+*.local

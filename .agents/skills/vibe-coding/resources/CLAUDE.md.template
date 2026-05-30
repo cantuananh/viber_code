@@ -1,0 +1,35 @@
+# [Tên Dự Án] - Hướng Dẫn Phát Triển (Dành cho AI Agent)
+
+Tài liệu này đóng vai trò là bộ nhớ dài hạn của dự án. AI Agent cần đọc file này trước tiên ở mỗi phiên làm việc để hiểu cấu trúc và quy tắc dự án.
+
+---
+
+## 🛠️ Lệnh Thường Dùng (Commands)
+
+* **Chạy môi trường phát triển**: `[Lệnh chạy dev, ví dụ: npm run dev]`
+* **Biên dịch dự án**: `[Lệnh build, ví dụ: npm run build]`
+* **Chạy kiểm thử**: `[Lệnh test, ví dụ: npm run test]`
+* **Định dạng code (Format)**: `[Lệnh format, ví dụ: npm run lint]`
+
+---
+
+## 📁 Cấu Trúc Thư Mục Chính (Folder Structure)
+
+* `src/components/`: Chứa các Component giao diện dùng chung.
+* `src/hooks/`: Các Custom React Hooks.
+* `src/utils/`: Các hàm tiện ích logic độc lập.
+* `src/data/`: Dữ liệu tĩnh hoặc cấu hình ứng dụng.
+
+---
+
+## 📝 Quy Tắc Viết Code (Coding Guidelines)
+
+* **Ngôn ngữ**: Sử dụng TypeScript nghiêm ngặt, luôn khai báo kiểu dữ liệu rõ ràng.
+* **Đặt tên (Naming conventions)**:
+  * Component: PascalCase (ví dụ: `FilterButton.tsx`).
+  * Hàm & Biến: camelCase (ví dụ: `calculateTotal`).
+  * File Utility: kebab-case (ví dụ: `telex-converter.ts`).
+* **Quy trình Sửa đổi**:
+  * Luôn tạo **Implementation Plan** trước khi chỉnh sửa file.
+  * Chỉ sửa đổi tối thiểu và chính xác khu vực cần thay đổi.
+  * Không cài đặt thêm các thư viện bên ngoài trừ khi được người dùng yêu cầu rõ ràng.
