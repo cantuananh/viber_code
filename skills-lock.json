@@ -1,6 +1,12 @@
 {
   "version": 1,
   "skills": {
+    "baoyu-markdown-to-html": {
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github",
+      "skillPath": "skills/baoyu-markdown-to-html/SKILL.md",
+      "computedHash": "7b7142342002790b1de1f8fad625d1164a2b575f18591484bd693cba2175dcc8"
+    },
     "caveman": {
       "source": "mattpocock/skills",
       "sourceType": "github",

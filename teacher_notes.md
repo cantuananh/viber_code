@@ -14,11 +14,24 @@ Tài liệu này được thiết kế dành riêng cho Giảng viên (Instructo
 
 ### ⏱️ Phân bổ thời gian (120 phút)
 * **00:00 - 00:20 (20')**: Bạn đang làm sai điều gì? (Phân tích các hiểu lầm và lỗi phổ biến).
-* **00:20 - 00:40 (20')**: Định nghĩa Vibe Coding & Vòng lặp 5 bước.
+* **00:20 - 00:40 (20')**: Định nghĩa Vibe Coding (Người sáng lập Andrej Karpathy, Từ của năm 2025) & Vòng lặp 5 bước.
 * **00:40 - 01:10 (30')**: **Demo trực tiếp**: Build ứng dụng Pomodoro Timer bằng AI.
 * **01:10 - 01:40 (30')**: Thực hành: Học viên tự build ứng dụng cá nhân đầu tiên.
 * **01:40 - 01:55 (15')**: Trình bày nhanh, giải đáp thắc mắc và góp ý cải tiến.
 * **01:55 - 02:00 (05')**: Giao bài tự luyện trong tuần.
+
+---
+
+### 🎙️ Hướng dẫn Lý thuyết: Nguồn gốc Vibe Coding & Collins Word of the Year 2025
+*Giảng viên giới thiệu bối cảnh ra đời và xu hướng toàn cầu của Vibe Coding nhằm khẳng định tính thực tế và chuyên nghiệp.*
+* **Nguồn gốc thuật ngữ**: 
+  - Người khai sinh: **Andrej Karpathy** (Cựu Giám đốc AI của Tesla, kỹ sư đồng sáng lập OpenAI).
+  - Khái niệm: Mô tả trạng thái con người chỉ cần "vibe" (nêu ý tưởng bằng ngôn ngữ tự nhiên) còn AI tự tay viết code thực thi.
+* **Sự kiện nổi bật (Từ của năm 2025)**:
+  - Từ điển tiếng Anh danh tiếng **Collins Dictionary** (ra đời 1824) đã chính thức chọn **"Vibe Coding"** làm **Từ của năm 2025** (Collins Word of the Year 2025).
+  - Dẫn chứng báo chí: [Báo VnExpress đưa tin](https://vnexpress.net/vibe-coding-tro-thanh-tu-cua-nam-2025-4961135.html) về sự kiện này ngày 6/11/2025.
+  - Trích dẫn quan trọng của Alex Beecroft (CEO Collins): *"Việc chọn vibe coding phản ánh cách ngôn ngữ phát triển cùng công nghệ... cho thấy ngôn ngữ tự nhiên đang thay đổi căn bản cách chúng ta tương tác với máy tính."*
+* **Mẹo giảng dạy**: Giảng viên có thể mở trực tiếp bài viết của VnExpress hoặc slide 3b để tạo bầu không khí học tập hào hứng, giúp học viên tin tưởng vào lộ trình khóa học.
 
 ---
 
@@ -46,12 +59,23 @@ Tài liệu này được thiết kế dành riêng cho Giảng viên (Instructo
 ## 🟨 BUỔI 2: WORKFLOW CHUYÊN NGHIỆP VỚI IDE
 
 ### ⏱️ Phân bổ thời gian (120 phút)
-* **00:00 - 00:20 (20')**: Bản đồ Vibe Coding (Cursor, Claude, v0, Lovable). Lựa chọn công cụ đúng việc.
+* **00:00 - 00:20 (20')**: Bản đồ Vibe Coding & 15 lĩnh vực ứng dụng của AI Agent trong thực tế (Awesome AI Agent Use Cases).
 * **00:20 - 00:50 (30')**: **Demo trực tiếp**: Sử dụng Cursor để phát triển ứng dụng Habit Tracker (Theo dõi thói quen).
 * **00:50 - 01:10 (20')**: Thực hành Phần 1: Cài đặt Cursor, thêm tính năng nhỏ và sửa lỗi.
 * **01:10 - 01:40 (30')**: Thực hành Phần 2: Build công cụ quản lý thói quen lưu dữ liệu tạm thời (In-memory State).
 * **01:40 - 01:55 (15')**: Review sản phẩm, sửa lỗi trực tiếp cùng AI.
 * **01:55 - 02:00 (05')**: Giao bài tự luyện mở rộng tính năng.
+
+---
+
+### 🎙️ Hướng dẫn giới thiệu Bản đồ ứng dụng AI Agent (Slide 14b)
+* Giảng viên nhấn mạnh: AI Agent không chỉ dừng lại ở các đồ án môn học cá nhân. Nó đang được triển khai mạnh mẽ ở 15 lĩnh vực công nghiệp thực tế: Healthcare, Customer Service, Retail, Transportation, Finance, Education, Manufacturing, Energy, Entertainment, Legal, Hospitality, Agriculture, Cybersecurity, Gaming, Supply Chain.
+* **Mẹo giảng dạy**: Kết nối trực tiếp 5 dự án thực hành của học viên với các lĩnh vực này:
+  - Học từ vựng (LingoCard) $\rightarrow$ Lĩnh vực **Education**.
+  - Đồng hồ Pomodoro $\rightarrow$ Lĩnh vực **Supply Chain / Productivity**.
+  - Chia tiền nhóm (BillSplitter) $\rightarrow$ Lĩnh vực **Finance**.
+  - Ghi chép tâm trạng (MoodJournal) $\rightarrow$ Lĩnh vực **Healthcare / Mental Wellbeing**.
+  - Xem thời tiết (QuickWeather) $\rightarrow$ Lĩnh vực **Agriculture / Transportation**.
 
 ---
 

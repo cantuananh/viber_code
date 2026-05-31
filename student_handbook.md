@@ -27,6 +27,12 @@ Vibe Coding **không phải** là việc bạn phó mặc hoàn toàn cho AI r�
 * **Bạn đóng vai trò là Kiến trúc sư & Người kiểm duyệt**: Bạn đưa ra ý tưởng, thiết lập các yêu cầu (mô tả tính năng), và kiểm tra xem ứng dụng chạy có đúng ý mình không.
 * **AI đóng vai trò là Người thực thi**: AI chịu trách nhiệm viết mã nguồn, thiết kế giao diện thô và sửa các lỗi lập trình.
 
+#### 👤 Nguồn gốc & Xu hướng toàn cầu
+* **Người khai sinh**: Thuật ngữ này được đặt ra bởi **Andrej Karpathy** (Cựu Giám đốc AI của Tesla, kỹ sư đồng sáng lập OpenAI). Nó mô tả trạng thái con người chỉ cần "vibe" (nêu ý tưởng bằng ngôn ngữ tự nhiên) còn AI tự tay viết code thực thi.
+* **Từ của năm 2025**: Từ điển tiếng Anh danh tiếng **Collins Dictionary** đã chọn **"Vibe Coding"** làm **Từ của năm 2025** (Word of the Year 2025). Tần suất sử dụng từ này đã bùng nổ kể từ khi xuất hiện lần đầu tiên vào tháng 2/2025.
+* **Dẫn chứng truyền thông**: Báo VnExpress đã có bài phân tích chi tiết: ['Vibe coding' trở thành Từ của năm 2025](https://vnexpress.net/vibe-coding-tro-thanh-tu-cua-nam-2025-4961135.html).
+* **Nhận định quan trọng**: Alex Beecroft (CEO Collins) nhận định: *"Điều này báo hiệu bước chuyển đổi lớn trong phát triển phần mềm, khi AI giúp việc lập trình dễ tiếp cận hơn... cho thấy ngôn ngữ tự nhiên đang thay đổi căn bản cách chúng ta tương tác với máy tính."*
+
 ### 2. Vòng lặp 5 bước cốt lõi
 Để tạo ra một ứng dụng chạy tốt, bạn sẽ đi qua vòng lặp 5 bước liên tục:
 
