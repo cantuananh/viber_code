@@ -1,382 +1,57 @@
 # ĐỀ CƯƠNG SLIDE BÀI GIẢNG (SLIDE OUTLINES) — VIBE CODING 101
 
-Tài liệu này cung cấp dàn ý chi tiết từng slide bài giảng cho cả 3 buổi học của khóa học **Vibe Coding 101** (Mỗi buổi từ 10 - 12 slide cốt lõi). Giảng viên hoặc bộ phận thiết kế có thể sử dụng trực tiếp tài liệu này để tạo slide trên PowerPoint, Google Slides hoặc Canva.
+Tài liệu này cung cấp dàn ý chi tiết dưới dạng bảng cho cả 3 buổi học của khóa học **Vibe Coding 101**. Cấu trúc mỗi buổi học được sắp xếp theo trình tự **Mở đầu (Intro) -> Phát triển (Development) -> Kết luận (Conclusion)** để tối ưu hóa trải nghiệm giảng dạy online hoặc offline, bám sát các nguyên tắc sư phạm thân thiện với người mới bắt đầu.
 
 ---
 
 ## 🟩 BUỔI 1: TỪ Ý TƯỞNG ĐẾN SẢN PHẨM ĐẦU TIÊN (VC1)
 
-### Slide 1: Tiêu đề & Chào mừng
-* **Ý tưởng trực quan**: Slide bìa hiện đại, tối giản. Sử dụng tông màu tối (Dark Mode) chủ đạo làm điểm nhấn, hình ảnh minh họa một bộ não người kết nối với một mạng lưới robot AI thân thiện.
-* **Nội dung hiển thị**:
-  * **VIBE CODING 101**
-  * *Từ ý tưởng đến sản phẩm cùng AI*
-  * Buổi 1: Từ ý tưởng đến sản phẩm đầu tiên
-  * Tên giảng viên & Thông tin liên hệ
-* **Lời thoại giảng viên**: 
-  > *"Chào mừng các bạn đến với khóa học Vibe Coding 101! Tôi là [Tên GV], người sẽ đồng hành cùng các bạn trong hành trình 3 buổi sắp tới. Khóa học này được thiết kế dành cho tất cả mọi người, đặc biệt là những ai chưa từng viết một dòng code nào nhưng muốn tự tay làm ra phần mềm phục vụ cho chính mình. Hãy cùng bắt đầu nhé!"*
-
-### Slide 2: Agenda & Luật chơi của Buổi 1
-* **Ý tưởng trực quan**: Chia slide thành 2 cột: Cột trái là Agenda (mốc thời gian), Cột phải là "Luật chơi" (Nguyên tắc tham gia lớp học trực tuyến). Sử dụng icon tương ứng.
-* **Nội dung hiển thị**:
-  * **Agenda hôm nay**:
-    * 00:00 - 00:40: Bạn đang làm sai điều gì? Vibe Coding là gì?
-    * 00:40 - 01:10: Giảng viên demo trực tiếp.
-    * 01:10 - 02:00: Thực hành & Trình bày sản phẩm.
-  * **Luật chơi**:
-    * Bật camera nếu có thể, tích cực tương tác.
-    * Không sợ làm sai, AI luôn sẵn sàng sửa lỗi cho bạn.
-* **Lời thoại giảng viên**: 
-  > *"Hôm nay chúng ta sẽ đi qua 3 phần chính. Chúng ta sẽ làm rõ xem thế nào là Vibe Coding đúng cách, xem tôi demo trực tiếp cách tạo một app từ con số 0, và sau đó chính các bạn sẽ tự làm sản phẩm đầu tiên của mình. Nguyên tắc lớn nhất của lớp chúng ta là: Đừng sợ làm sai!"*
-
-### Slide 3: Bạn đang làm sai điều gì khi dùng AI?
-* **Ý tưởng trực quan**: Bảng so sánh 2 cột với màu sắc tương phản rõ rệt: Cột đỏ (Làm sai) và Cột xanh lá (Làm đúng). Dùng các ký hiệu ❌ và ✅.
-* **Nội dung hiển thị**:
-  * **Những sai lầm phổ biến khi mới bắt đầu**:
-    * ❌ **Prompt-and-forget**: Viết một prompt cực kỳ dài, mong AI làm 100% ứng dụng hoàn hảo ngay lần đầu.
-    * ❌ **Phó mặc cho AI**: AI code lỗi nhưng cứ nhắm mắt copy đè lên mà không hiểu chuyện gì xảy ra.
-    * ❌ **Sa đà sửa thủ công**: Tự mò vào code sửa tay khi chưa hiểu, dẫn đến lỗi chồng lỗi.
-* **Lời thoại giảng viên**: 
-  > *"Rất nhiều bạn nói với tôi rằng: 'Em nhờ AI viết code nhưng nó chạy không đúng, hoặc nó sửa lỗi này lại đẻ ra lỗi khác'. Lý do phổ biến nhất là chúng ta đang làm theo kiểu 'Prompt-and-forget' - viết một câu prompt cực dài rồi mong ăn ngay. AI cũng giống như một trợ lý thực tập, nếu bạn giao việc quá dồn dập và mơ hồ, họ chắc chắn sẽ làm sai."*
-
-### Slide 4: Vibe Coding là gì và không là gì?
-* **Ý tưởng trực quan**: Một sơ đồ phân vai trò rõ rệt: Hình ảnh Con người đội mũ "Kiến trúc sư" cầm bản vẽ điều phối, hình ảnh AI mặc áo xanh của "Công nhân thực thi" cầm búa gạch.
-* **Nội dung hiển thị**:
-  * **Vibe Coding là**:
-    * Con người đóng vai trò **Kiến trúc sư & Người kiểm duyệt** (đưa ý tưởng, ra yêu cầu, duyệt kết quả).
-    * AI đóng vai trò **Người thực thi** (viết mã nguồn, sửa lỗi lập trình).
-  * **Vibe Coding không phải là**:
-    * Trở thành lập trình viên chuyên nghiệp sau 3 buổi.
-    * Build phần mềm SaaS lớn, có database hay deploy lên Internet ngay lập tức.
-* **Lời thoại giảng viên**: 
-  > *"Vậy Vibe Coding thực chất là gì? Đó là mô hình phát triển phần mềm mà con người giữ vai trò Kiến trúc sư và Người kiểm duyệt, còn AI là người viết code thực thi. Bạn giao tiếp hoàn toàn bằng ngôn ngữ tự nhiên (tiếng Việt), vẽ ra luồng chạy, còn AI lo việc cú pháp. Khóa học này không biến bạn thành lập trình viên, nhưng nó giúp bạn biết cách điều khiển AI tạo ra các công cụ cá nhân hữu ích."*
-
-### Slide 5: Vòng lặp 5 bước của Vibe Coding
-* **Ý tưởng trực quan**: Một sơ đồ vòng tròn khép kín gồm 5 bước được đánh số từ 1 đến 5, có mũi tên chuyển động mượt mà giữa các bước.
-* **Nội dung hiển thị**:
-  * **Vòng lặp 5 bước**:
-    1. **Ý tưởng & Phác thảo**: Xác định rõ nút bấm và logic hiển thị.
-    2. **Prompt khởi tạo**: Mô tả rõ giao diện thô để AI tạo bản dựng đầu tiên.
-    3. **Trải nghiệm thử**: Mở web, click thử từng tính năng để tìm lỗi.
-    4. **Prompt phản hồi**: Gửi lỗi hoặc yêu cầu tinh chỉnh chi tiết cho AI.
-    5. **Đánh giá & Lặp lại**: Cập nhật code mới và lặp lại quy trình.
-* **Lời thoại giảng viên**: 
-  > *"Đây là kim chỉ nam của toàn bộ khóa học: Vòng lặp 5 bước. Hãy nhớ rằng không bao giờ có chuyện prompt một lần là xong. Một ứng dụng tốt được sinh ra qua nhiều vòng lặp liên tiếp: bạn chạy thử, phát hiện lỗi, yêu cầu AI sửa, rồi lại chạy thử. Chúng ta sẽ làm việc này lặp đi lặp lại."*
-
-### Slide 6: Phân tích vòng lặp qua dự án Habit Tracker thô
-* **Ý tưởng trực quan**: Chụp ảnh màn hình giao diện thô của một ứng dụng Habit Tracker (chỉ có HTML/CSS cơ bản). Sử dụng mũi tên chỉ vào các thành phần chính trên giao diện.
-* **Nội dung hiển thị**:
-  * **Phân tích giao diện Habit Tracker**:
-    * **Phần nhập**: Ô trống nhập tên thói quen mới + Nút "Thêm".
-    * **Phần hiển thị**: Danh sách các thói quen dưới dạng danh sách.
-    * **Phần tương tác**: Checkbox để đánh dấu và nút "Xóa" kế bên.
-  * *Mục tiêu logic*: Bấm nút Thêm -> Đưa vào danh sách; Tích checkbox -> Gạch ngang chữ; Bấm nút Xóa -> Mất thói quen.
-* **Lời thoại giảng viên**: 
-  > *"Để các bạn dễ hình dung, chúng ta hãy xem giao diện của Habit Tracker. Trước khi prompt, bạn phải phác thảo trong đầu hoặc ra giấy: Nó gồm những gì? Ô nhập, nút Thêm, danh sách. Bấm nút Thêm thì thói quen hiển thị ở dưới. Đây chính là bước 1 - Ý tưởng & Phác thảo."*
-
-### Slide 7: Demo của giảng viên — Bước 1 & 2: Khởi tạo Pomodoro Focus
-* **Ý tưởng trực quan**: Slide chia làm 2 phần: Bên trái là đoạn prompt mẫu bằng chữ lớn, bên phải là giao diện demo trực tiếp (Live Demo) của giảng viên.
-* **Nội dung hiển thị**:
-  * **Đoạn Prompt Khởi tạo**:
-    > *"Tôi muốn làm một ứng dụng Pomodoro Timer chạy trên trình duyệt web. Ứng dụng này chỉ dùng một file HTML duy nhất chứa giao diện và logic. Yêu cầu: Có giao diện hiện đại tối giản (dark mode), một đồng hồ đếm ngược từ 25 phút, nút Start/Pause và Reset. Hãy viết toàn bộ code trong một khối duy nhất."*
-  * **Hành động của giảng viên**: Tạo file `index.html`, copy code, mở bằng Chrome.
-* **Lời thoại giảng viên**: 
-  > *"Bây giờ, tôi sẽ thị phạm trực tiếp cho các bạn xem. Tôi sẽ gửi câu prompt này vào Claude Web UI. Tôi yêu cầu viết tất cả trong một file HTML duy nhất để chúng ta dễ chạy thử. Xem này, AI đã viết xong code. Tôi lưu lại thành index.html và mở lên trình duyệt. Giao diện tối giản hiện đại đã xuất hiện chỉ sau vài giây!"*
-
-### Slide 8: Demo của giảng viên — Bước 3, 4 & 5: Sửa lỗi & Lặp lại
-* **Ý tưởng trực quan**: Hình ảnh Console của trình duyệt Chrome hiển thị một dòng báo lỗi đỏ, bên dưới là đoạn prompt mô tả lỗi gửi lại cho AI.
-* **Nội dung hiển thị**:
-  * **Phản hồi lỗi cho AI**:
-    * Thử nghiệm: Bấm Start -> Đồng hồ đếm ngược hoạt động tốt.
-    * Lỗi phát sinh: Khi đếm ngược về 00:00, đồng hồ không kêu và không tự chuyển sang nghỉ ngơi.
-    * **Prompt sửa lỗi**:
-      > *"Khi đồng hồ về 00:00, nó phải tự phát âm thanh bíp và chuyển sang đếm ngược 5 phút nghỉ ngơi. Hãy cập nhật lại code HTML của tôi."*
-* **Lời thoại giảng viên**: 
-  > *"Bước 3 là trải nghiệm thực tế. Tôi thấy đồng hồ chạy về 0 nhưng im lặng và không chuyển chế độ nghỉ. Tôi thực hiện bước 4: mô tả lỗi này cho AI bằng tiếng Việt rõ ràng. Tôi copy code mới của AI, ghi đè lên file index.html, tải lại trang và lỗi đã được sửa xong. Đó chính là cách chúng ta hoàn thành một vòng lặp Vibe Coding!"*
-
-### Slide 9: Thực hành: Sản phẩm cá nhân đầu tiên của bạn
-* **Ý tưởng trực quan**: Danh sách 5 dự án chuẩn hóa kèm theo các icon trực quan sinh động. Có đồng hồ đếm ngược 30 phút ở góc màn hình.
-* **Nội dung hiển thị**:
-  * **Hãy chọn 1 trong 5 ý tưởng mẫu**:
-    1. Flashcard Học Từ Vựng (LingoCard)
-    2. Tiện Ích Đếm Ngược Năng Suất (Pomodoro Focus)
-    3. Bảng Tính Chia Tiền Nhóm (BillSplitter)
-    4. Nhật Ký Tâm Trạng Hàng Ngày (MoodJournal)
-    5. Tiện Ích Dự Báo Thời Tiết Giả Lập (QuickWeather)
-  * **Yêu cầu thực hành**: Chạy qua ít nhất 3 vòng lặp prompt để cải tiến sản phẩm.
-* **Lời thoại giảng viên**: 
-  > *"Bây giờ đến lượt các bạn. Hãy chọn 1 trong 5 ý tưởng mẫu trên màn hình. Hãy viết prompt khởi tạo, chạy thử trên máy của mình, sau đó tìm ít nhất 1 lỗi hoặc 1 điểm chưa vừa ý để prompt yêu cầu AI cải tiến qua tối thiểu 3 vòng lặp. Tôi sẽ quan sát và hỗ trợ các bạn ngay lập tức qua khung chat."*
-
-### Slide 10: Trình bày sản phẩm & Giải đáp thắc mắc
-* **Ý tưởng trực quan**: Biểu tượng micro và quả cầu thảo luận, hình ảnh các bạn học sinh vui vẻ chia sẻ sản phẩm.
-* **Nội dung hiển thị**:
-  * **Chia sẻ nhanh sản phẩm của bạn (1 phút/bạn)**:
-    * Tên ứng dụng và mục tiêu của nó.
-    * Lỗi gì bạn đã gặp và AI đã sửa như thế nào?
-    * Bạn đã lặp prompt mấy lần để hoàn thiện?
-  * **Q&A**: Giải đáp các lỗi cài đặt hoặc chạy file ban đầu.
-* **Lời thoại giảng viên**: 
-  > *"Thời gian thực hành đã hết. Tôi muốn mời một vài bạn chia sẻ nhanh màn hình ứng dụng của mình. Hãy nói rõ bạn đã yêu cầu AI làm gì, bạn phát hiện lỗi gì và đã lặp prompt như thế nào để sửa nó. Đây là lúc chúng ta học hỏi lẫn nhau từ những lỗi thực tế."*
-
-### Slide 11: Bài tự luyện trong tuần & Tổng kết
-* **Ý tưởng trực quan**: Hình ảnh quyển sổ bài tập kèm icon ngôi nhà. Checklist các đầu việc cần làm ở nhà.
-* **Nội dung hiển thị**:
-  * **Bài tự luyện**:
-    * Chọn lại hoặc tiếp tục phát triển sản phẩm của bạn.
-    * Áp dụng trọn vẹn quy trình Vibe Coding 5 bước.
-    * Tinh chỉnh giao diện đẹp hơn (ví dụ: đổi tông màu, thêm hiệu ứng hover cho các nút).
-    * Chuẩn bị sẵn thư mục code để buổi sau chúng ta đưa vào Cursor IDE.
-* **Lời thoại giảng viên**: 
-  > *"Chúc mừng các bạn đã hoàn thành buổi học đầu tiên! Bài tập về nhà của các bạn là tiếp tục hoàn thiện ứng dụng này, trau chuốt giao diện cho thật bắt mắt và lưu giữ thư mục code này cẩn thận. Tuần sau chúng ta sẽ nâng cấp lên một công cụ cực kỳ mạnh mẽ: Cursor IDE. Hẹn gặp lại các bạn!"*
+| Slide & Vai trò | Tiêu đề & Ý chính | Ý tưởng trực quan & Bố cục | Minh họa, Ví dụ & Case Study | Lời thoại & Hướng dẫn Giảng dạy (Online/Offline) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Slide 1**<br>*(Mở đầu)* | **Tiêu đề & Chào mừng**<br>- Giới thiệu khóa học Vibe Coding 101.<br>- Giới thiệu giảng viên & thông tin liên hệ.<br>- Mục tiêu cốt lõi: Giúp học viên tự tạo ứng dụng cá nhân đơn giản bằng AI mà không cần nền tảng lập trình trước đó. | - Slide bìa tối giản, hiện đại (Dark Mode).<br>- Minh họa kết nối giữa bộ não người và robot AI thân thiện.<br>- Bố cục thoáng, chữ lớn, dễ nhìn từ xa. | *Không có (Slide chào mừng).* | **Lời thoại:** "Chào mừng các bạn đến với khóa học Vibe Coding 101! Tôi là [Tên GV], người sẽ đồng hành cùng các bạn trong hành trình 3 buổi sắp tới..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Yêu cầu học viên gõ "Hi" hoặc thả emoji vào chatbox để khởi động.<br>- *Offline:* Hướng dẫn học viên kết nối Wi-Fi và chuẩn bị máy tính trước khi bắt đầu. |
+| **Slide 2**<br>*(Mở đầu)* | **Agenda & Nguyên tắc lớp học**<br>- Lộ trình 3 phần hôm nay (Làm sai điều gì -> GV Demo -> Thực hành tự tạo app).<br>- Nguyên tắc tham gia: Tương tác tích cực, không sợ làm sai (AI luôn sẵn sàng sửa lỗi). | - Bố cục chia 2 cột:<br>  - Cột trái: Mốc thời gian (Agenda) kèm các icon đồng hồ.<br>  - Cột phải: Nguyên tắc học tập kèm các nút tick xanh. | - Sơ đồ thời gian biểu 2 tiếng rõ ràng:<br>  - 40 phút đầu: Vibe Coding là gì?<br>  - 30 phút giữa: GV Demo Pomodoro.<br>  - 50 phút cuối: Thực hành & Trình bày. | **Lời thoại:** "Hôm nay chúng ta sẽ đi qua 3 phần chính. Chúng ta sẽ cùng làm rõ xem thế nào là Vibe Coding đúng nghĩa, xem tôi demo trực tiếp và cuối cùng tự tay làm..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Hướng dẫn học viên cách dùng tính năng giơ tay (Raise Hand) và chatbox.<br>- *Offline:* Viết khung thời gian thực tế lên góc bảng để học viên dễ theo dõi. |
+| **Slide 3**<br>*(Mở đầu - Khơi gợi vấn đề)* | **Bạn đang làm sai điều gì khi dùng AI?**<br>- Chỉ ra các sai lầm phổ biến khi mới bắt đầu phối hợp với AI.<br>- Phân tích 3 lỗi điển hình khiến việc code bằng AI không hiệu quả. | - Bảng so sánh tương phản rõ rệt:<br>  - Cột Đỏ (❌ Sai lầm phổ biến): *Prompt-and-forget*, Phó mặc cho AI, Tự sửa thủ công.<br>  - Cột Xanh lá (✅ Giải pháp): Lặp từng bước, Kiểm duyệt, Hỏi AI sửa. | **Case study:** Học viên viết câu prompt dài 5 trang yêu cầu AI tạo game Flappy Bird hoàn chỉnh ngay lập tức. Kết quả: game bị lỗi import, học viên cố gắng tự sửa tay vào code làm ứng dụng lỗi chồng lỗi và crash hoàn toàn. | **Lời thoại:** "Nhiều bạn nói với tôi rằng: 'Em nhờ AI viết code nhưng nó chạy không đúng, hoặc sửa lỗi này lại đẻ ra lỗi khác'. Lý do phổ biến nhất là chúng ta đang làm theo kiểu 'Prompt-and-forget'..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Tạo khảo sát nhanh (Poll) trên Zoom/Meet xem học viên đã từng gặp lỗi này chưa.<br>- *Offline:* Hỏi nhanh bằng cách giơ tay: "Có bao nhiêu bạn ở đây từng bị AI sửa lỗi này đẻ ra lỗi khác?". |
+| **Slide 4**<br>*(Phát triển - Định nghĩa)* | **Vibe Coding là gì và không là gì?**<br>- Định nghĩa rõ bản chất của Vibe Coding.<br>- Phân vai trò giữa người điều phối và AI.<br>- Đặt kỳ vọng thực tế (không phóng đại). | - Sơ đồ phân vai trò trực quan:<br>  - Người: Đội mũ "Kiến trúc sư/Người kiểm duyệt" cầm bản vẽ điều khiển.<br>  - AI: Mặc áo "Công nhân thực thi" cầm búa gạch để viết code. | **Bảng ranh giới sản phẩm:**<br>- *Làm được:* App tính chia tiền, Habit Tracker, LingoCard chạy trên trình duyệt.<br>- *Không nên:* Hệ thống ngân hàng, mạng xã hội, app có database phức tạp. | **Lời thoại:** "Vibe Coding thực chất là mô hình phát triển phần mềm mà con người giữ vai trò Kiến trúc sư và Người kiểm duyệt, còn AI là người viết code thực thi..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Yêu cầu học viên thả tim nếu đã hiểu rõ vai trò Kiến trúc sư của mình.<br>- *Offline:* Dùng phấn vẽ sơ đồ phân vai trò lên bảng để nhấn mạnh con người luôn giữ quyền quyết định. |
+| **Slide 5**<br>*(Phát triển - Phương pháp)* | **Vòng lặp 5 bước của Vibe Coding**<br>- Giới thiệu quy trình cốt lõi để phát triển ứng dụng cùng AI.<br>- Nhấn mạnh tính lặp đi lặp lại của quy trình. | - Sơ đồ vòng tròn khép kín gồm 5 bước được đánh số từ 1 đến 5.<br>- Các mũi tên chuyển động mượt mà thể hiện chu kỳ lặp lại liên tục. | **Tóm tắt 5 bước:**<br>1. Ý tưởng & Phác thảo.<br>2. Prompt khởi tạo.<br>3. Trải nghiệm chạy thử.<br>4. Prompt phản hồi sửa lỗi.<br>5. Đánh giá & Lặp lại. | **Lời thoại:** "Đây chính là quy trình cốt lõi của khóa học: Vòng lặp 5 bước. Hãy nhớ rằng không bao giờ có chuyện prompt một lần là xong. Một ứng dụng tốt được sinh ra qua nhiều vòng lặp..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Sử dụng slide động hiển thị từng bước một kèm giải thích ngắn gọn.<br>- *Offline:* Yêu cầu học viên mở sổ ghi chép nhanh 5 bước này vì sẽ dùng suốt khóa. |
+| **Slide 6**<br>*(Phát triển - Ví dụ/Minh họa)* | **Phân tích dự án Habit Tracker thô**<br>- Cách phác thảo ý tưởng trước khi prompt.<br>- Xác định các thành phần giao diện (UI) và logic cơ bản. | - Chụp ảnh màn hình giao diện Habit Tracker cực kỳ thô (HTML/CSS cơ bản).<br>- Có mũi tên chú thích chỉ vào từng phần của giao diện. | **Luồng logic mẫu:**<br>- *Phần nhập:* Ô trống + nút "Thêm".<br>- *Phần hiển thị:* Danh sách thói quen.<br>- *Phần tương tác:* Checkbox (tích chọn -> gạch ngang chữ), nút "Xóa" (xóa thói quen). | **Lời thoại:** "Trước khi prompt, bạn phải phác thảo trong đầu hoặc ra giấy: Nó gồm những gì? Ô nhập, nút Thêm, danh sách. Đây chính là bước 1 - Ý tưởng & Phác thảo..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Dùng công cụ vẽ (Annotate) của Zoom để khoanh tròn các khu vực UI trên màn hình.<br>- *Offline:* GV vẽ khung giao diện thô lên bảng, mời học viên chỉ ra đâu là phần nhập, đâu là phần hiển thị. |
+| **Slide 7**<br>*(Phát triển - Live Demo)* | **Demo GV: Khởi tạo Pomodoro Focus**<br>- Trình diễn các bước 1 & 2 của vòng lặp Vibe Coding.<br>- Cách viết prompt khởi tạo ứng dụng đơn giản bằng tiếng Việt. | - Bố cục chia đôi màn hình máy chiếu:<br>  - Bên trái: Đoạn prompt khởi tạo mẫu bằng chữ lớn.<br>  - Bên phải: Màn hình trình duyệt chạy ứng dụng Pomodoro. | **Prompt mẫu:** "Tôi muốn làm một ứng dụng Pomodoro Timer chạy trên trình duyệt web. Ứng dụng này chỉ dùng một file HTML duy nhất chứa giao diện và logic. Yêu cầu: Có giao diện hiện đại tối giản (dark mode), một đồng hồ đếm ngược từ 25 phút, nút Start/Pause và Reset. Hãy viết toàn bộ code trong một khối duy nhất." | **Lời thoại:** "Bây giờ, tôi sẽ thị phạm trực tiếp cho các bạn xem. Tôi sẽ gửi câu prompt này vào Claude Web UI. Tôi yêu cầu viết tất cả trong một file HTML duy nhất..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Chia sẻ toàn màn hình (Desktop) để học viên thấy cả cửa sổ AI (Claude) và Trình duyệt Chrome.<br>- *Offline:* GV thao tác chậm rãi, phóng to chữ trên màn hình để học viên dễ nhìn. |
+| **Slide 8**<br>*(Phát triển - Live Demo)* | **Demo GV: Sửa lỗi & Lặp lại**<br>- Trình diễn các bước 3, 4 & 5 của vòng lặp Vibe Coding.<br>- Cách trải nghiệm, tìm lỗi và gửi phản hồi cho AI để sửa lỗi. | - Ảnh chụp màn hình console báo lỗi đỏ (nếu có).<br>- Hoặc ảnh so sánh prompt sửa lỗi cũ và kết quả sau khi sửa. | **Prompt sửa lỗi mẫu:** "Khi đồng hồ về 00:00, nó phải tự phát âm thanh bíp và chuyển sang đếm ngược 5 phút nghỉ ngơi. Hãy cập nhật lại code HTML của tôi." | **Lời thoại:** "Bước 3 là trải nghiệm thực tế. Tôi thấy đồng hồ chạy về 0 nhưng im lặng. Tôi thực hiện bước 4: mô tả lỗi bằng tiếng Việt rõ ràng cho AI..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Hướng dẫn học viên cách reload trang (Ctrl+R / Cmd+R) sau khi ghi đè file code.<br>- *Offline:* Chỉ cho học viên thấy sự thay đổi của đồng hồ trên màn hình máy chiếu sau khi áp dụng code mới. |
+| **Slide 9**<br>*(Phát triển - Thực hành)* | **Thực hành: Dự án cá nhân đầu tiên**<br>- Học viên tự xây dựng ứng dụng của riêng mình dựa trên danh sách ý tưởng mẫu.<br>- Yêu cầu lặp qua tối thiểu 3 vòng prompt để cải tiến sản phẩm. | - Danh sách 5 ý tưởng mẫu kèm các icon sinh động.<br>- Có góc hiển thị đồng hồ đếm ngược 30 phút để học viên căn chỉnh thời gian. | **5 ý tưởng mẫu chuẩn hóa:**<br>1. Flashcard Học Từ Vựng (LingoCard)<br>2. Tiện Ích Đếm Ngược Năng Suất (Pomodoro Focus)<br>3. Bảng Tính Chia Tiền Nhóm (BillSplitter)<br>4. Nhật Ký Tâm Trạng Hàng Ngày (MoodJournal)<br>5. Tiện Ích Dự Báo Thời Tiết Giả Lập (QuickWeather) | **Lời thoại:** "Bây giờ đến lượt các bạn. Hãy chọn 1 trong 5 ý tưởng mẫu trên màn hình. Hãy viết prompt khởi tạo, chạy thử trên máy, tìm lỗi hoặc điểm chưa đẹp và prompt yêu cầu AI sửa..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* GV và trợ giảng túc trực trong chatbox hoặc phòng chờ (breakout rooms) để hỗ trợ khẩn cấp.<br>- *Offline:* GV di chuyển liên tục quanh lớp, hỗ trợ các học viên gặp khó khăn khi tạo hoặc mở file HTML. |
+| **Slide 10**<br>*(Phát triển - Tương tác)* | **Trình bày & Phản hồi**<br>- Học viên chia sẻ nhanh về sản phẩm của mình.<br>- Tương tác thảo luận, giải đáp thắc mắc và định hướng cải tiến sản phẩm. | - Biểu tượng micro và quả cầu thảo luận.<br>- Hình ảnh các bạn học viên vui vẻ chia sẻ sản phẩm. | **Khung sườn chia sẻ (1 phút/bạn):**<br>- Tên ứng dụng và mục tiêu.<br>- Lỗi gặp phải và cách AI đã sửa.<br>- Số lần lặp prompt để hoàn thiện. | **Lời thoại:** "Thời gian thực hành đã hết. Tôi muốn mời một vài bạn chia sẻ nhanh màn hình ứng dụng của mình. Hãy nói rõ bạn đã yêu cầu AI làm gì, bạn phát hiện lỗi gì..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Mời học viên share screen ứng dụng và demo trực tiếp các tính năng đã làm được.<br>- *Offline:* Mời 2-3 học viên lên bục giảng kết nối máy tính của mình với máy chiếu để trình bày. |
+| **Slide 11**<br>*(Kết luận)* | **Bài tự luyện & Tổng kết**<br>- Hướng dẫn bài tập về nhà giúp học viên củng cố quy trình Vibe Coding.<br>- Chuẩn bị cho buổi học tiếp theo. | - Hình ảnh quyển sổ bài tập kèm icon ngôi nhà.<br>- Checklist các đầu việc cần làm ở nhà rõ ràng. | **Nội dung bài tập:**<br>- Tiếp tục phát triển sản phẩm đã chọn.<br>- Áp dụng trọn vẹn quy trình 5 bước.<br>- Tinh chỉnh giao diện đẹp hơn (đổi màu, thêm hiệu ứng hover cho các nút).<br>- Lưu giữ thư mục code để buổi sau. | **Lời thoại:** "Chúc mừng các bạn đã hoàn thành buổi học đầu tiên! Bài tập về nhà của các bạn là tiếp tục hoàn thiện ứng dụng này, trau chuốt giao diện cho thật bắt mắt..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Gửi link tài liệu hướng dẫn bài tập về nhà vào nhóm chat Zalo/Discord của lớp.<br>- *Offline:* Phát phiếu bài tập hoặc yêu cầu học viên chụp ảnh lại slide này. |
 
 ---
 
 ## 🟨 BUỔI 2: WORKFLOW CHUYÊN NGHIỆP VỚI IDE (VC2)
 
-### Slide 1: Tiêu đề & Agenda Buổi 2
-* **Ý tưởng trực quan**: Slide bìa tông màu xanh dương đậm hoặc tím neon. Hình ảnh giao diện làm việc của Cursor IDE hiện đại với Chat Panel mở bên phải.
-* **Nội dung hiển thị**:
-  * **VIBE CODING 101**
-  * Buổi 2: Workflow chuyên nghiệp với IDE
-  * *Làm chủ Cursor, Ask vs Agent Mode và Context Tag*
-* **Lời thoại giảng viên**: 
-  > *"Chào mừng các bạn quay lại với Buổi 2! Ở buổi 1, chúng ta đã làm quen với việc prompt trên web và chạy file đơn lẻ. Hôm nay chúng ta sẽ bước lên một tầm cao mới: Làm việc trực tiếp trong một thư mục dự án chuyên nghiệp bằng Cursor IDE - công cụ đang thay đổi cách thế giới phát triển phần mềm."*
-
-### Slide 2: Review bài tự luyện & Chia sẻ kinh nghiệm
-* **Ý tưởng trực quan**: Biểu tượng các thắc mắc (dấu chấm hỏi) và các nút tick xanh hoàn thành.
-* **Nội dung hiển thị**:
-  * **Các vấn đề tuần trước bạn gặp phải?**
-    * Có bạn nào bị kẹt khi AI sửa lỗi này ra lỗi khác không?
-    * Có ứng dụng nào bị phình to tính năng (scope creep) khiến AI viết sai không?
-  * Chia sẻ kinh nghiệm lặp prompt thành công từ các bạn.
-* **Lời thoại giảng viên**: 
-  > *"Trước khi học bài mới, tôi muốn dành ít phút rà soát bài tập về nhà. Có bạn nào gặp tình trạng AI sửa lỗi này lại đẻ ra lỗi khác và bị kẹt không? Lát nữa chúng ta sẽ học cách giải quyết triệt để tình huống này bằng Cursor IDE."*
-
-### Slide 3: Bản đồ công cụ Vibe Coding
-* **Ý tưởng trực quan**: Sơ đồ phân vùng các công cụ phổ biến hiện nay, mỗi công cụ đặt trong một bong bóng chức năng cụ thể.
-* **Nội dung hiển thị**:
-  * **Chọn đúng công cụ cho đúng việc**:
-    * **Cursor**: Tốt nhất để code trực tiếp trên dự án, sửa lỗi, chạy lệnh terminal.
-    * **Claude (Web UI)**: Tốt nhất để giải thích thuật toán, lên ý tưởng, viết tài liệu.
-    * **v0 / Lovable**: Tốt nhất để tạo nhanh giao diện (UI Prototype) hiện đại, cực đẹp.
-    * **GitHub Copilot**: Tốt nhất để tự động điền dòng code tiếp theo khi đang gõ thủ công.
-* **Lời thoại giảng viên**: 
-  > *"Hiện nay có rất nhiều công cụ AI hỗ trợ viết code. Điểm mấu chốt là bạn phải biết chọn đúng công cụ cho đúng việc. Chúng ta dùng v0 hay Lovable khi cần thiết kế giao diện cực đẹp trong 5 giây. Chúng ta dùng Claude Web để hỏi đáp lý thuyết rộng. Và chúng ta dùng Cursor khi cần làm việc trực tiếp trên các file mã nguồn của dự án."*
-
-### Slide 4: Cursor IDE là gì? Tại sao chọn IDE thay vì Web UI?
-* **Ý tưởng trực quan**: So sánh hình ảnh so sánh việc copy-paste thủ công giữa trình duyệt và Notepad (bên trái) vs Thao tác một chạm của Cursor tự động sửa file (bên phải).
-* **Nội dung hiển thị**:
-  * **Tại sao nên dùng Cursor IDE?**:
-    * **Không cần copy-paste**: AI tự tìm file và sửa trực tiếp từng dòng code cho bạn.
-    * **Đọc hiểu cả thư mục**: AI hiểu mối liên kết giữa các file trong dự án.
-    * **Tích hợp Terminal**: AI tự chạy các lệnh khởi chạy ứng dụng khi được duyệt.
-* **Lời thoại giảng viên**: 
-  > *"Tại sao chúng ta phải cài Cursor? Khi dự án có nhiều file, việc copy-paste thủ công từ Web UI vào máy tính rất mất thời gian và dễ lỗi. Cursor giúp AI đọc hiểu toàn bộ cấu trúc dự án của bạn và tự động chỉnh sửa trực tiếp vào mã nguồn. Bạn chỉ cần nhấn nút duyệt mà thôi."*
-
-### Slide 5: Trái tim của Cursor: Ask Mode vs Agent Mode
-* **Ý tưởng trực quan**: Hình ảnh nút toggle chọn giữa Ask và Agent trong Chat Panel của Cursor, có bảng phân tích so sánh 2 chế độ.
-* **Nội dung hiển thị**:
-  * **Ask Mode (Chế độ Hỏi)**:
-    * AI đóng vai trò: Người hướng dẫn / Tư vấn.
-    * Hành động: Giải thích code, tìm nguyên nhân lỗi, trả lời câu hỏi lý thuyết.
-    * Tác động: **Không** thay đổi mã nguồn.
-  * **Agent Mode (Chế độ Người thực thi)**:
-    * AI đóng vai trò: Lập trình viên thực thụ.
-    * Hành động: Tự mở file, tự sửa code, tự chạy terminal.
-    * Tác động: **Chỉnh sửa trực tiếp** vào dự án (chờ người dùng duyệt).
-* **Lời thoại giảng viên**: 
-  > *"Trong Chat Panel của Cursor, bạn sẽ thấy hai chế độ rất rõ ràng: Ask và Agent. Hãy nhớ: Khi nào muốn tìm hiểu nguyên nhân lỗi hoặc hỏi cách làm, hãy dùng Ask Mode. Khi nào muốn ra lệnh cho AI viết code, sửa file hay cài đặt, hãy bật Agent Mode. Dùng sai chế độ sẽ khiến dự án dễ bị xáo trộn."*
-
-### Slide 6: Context Tag (@) — Dẫn đường cho AI không "ảo tưởng"
-* **Ý tưởng trực quan**: Hình ảnh menu thả xuống xuất hiện khi gõ ký tự `@` trong Cursor chat, hiển thị các lựa chọn Files, Folders, Web.
-* **Nội dung hiển thị**:
-  * **Cách cung cấp ngữ cảnh chính xác**:
-    * Gõ `@Files` để nạp file cụ thể cần chỉnh sửa (ví dụ: `@App.tsx`).
-    * Gõ `@Folders` để AI đọc cấu trúc một thư mục.
-    * Gõ `@Web` để AI tìm kiếm tài liệu mới nhất trên Internet.
-  * *Tác dụng*: Tiết kiệm dung lượng chat, giúp AI phản hồi cực kỳ chính xác.
-* **Lời thoại giảng viên**: 
-  > *"Để AI sửa đúng file mà không bị nhầm lẫn hay tự nghĩ ra code linh tinh, chúng ta sử dụng thẻ Context Tag bằng cách gõ ký tự @. Khi bạn nói 'Hãy sửa file này', hãy nhớ tag chính xác file đó vào chat. AI sẽ đọc đúng file được tag và đưa ra câu trả lời chuẩn xác nhất."*
-
-### Slide 7: Demo: Khởi tạo Habit Tracker bằng Cursor Agent
-* **Ý tưởng trực quan**: Ảnh minh họa các bước khởi tạo dự án: (1) Mở folder trống -> (2) Bật Chat Agent -> (3) Gửi prompt -> (4) Nhấn Approve cho Terminal chạy.
-* **Nội dung hiển thị**:
-  * **Các bước Demo thực tế**:
-    * Mở thư mục trống trong Cursor.
-    * Mở Chat Panel (`Cmd + L`), bật chế độ **Agent**.
-    * Gửi Prompt:
-      > *"Hãy khởi tạo một dự án React + TypeScript sử dụng Vite trong thư mục này. Hãy chạy lệnh cần thiết và tạo các file cấu trúc cơ bản."*
-    * Click **Approve** để phê duyệt lệnh chạy trong Terminal.
-* **Lời thoại giảng viên**: 
-  > *"Bây giờ, tôi sẽ demo trực tiếp. Tôi mở một folder trống bằng Cursor. Tôi bật chế độ Agent và yêu cầu nó tạo dự án React bằng Vite. Nhìn xem, Agent đề xuất chạy lệnh terminal khởi tạo dự án. Tôi chỉ cần nhấn Approve. Hệ thống tự động cài đặt và tạo ra các file cấu trúc chỉ trong chốc lát."*
-
-### Slide 8: Nguyên tắc vàng: Dữ liệu tạm thời In-Memory State
-* **Ý tưởng trực quan**: Một hình ảnh ẩn dụ: Dữ liệu lưu trên bảng phấn (bị xóa sạch khi lau bảng / reload trang) vs Dữ liệu khắc trên đá (Database).
-* **Nội dung hiển thị**:
-  * **In-Memory State**:
-    * Dữ liệu được lưu trong bộ nhớ RAM của trình duyệt thông qua **React State**.
-    * Khi reload trang (F5): Dữ liệu biến mất, ứng dụng quay về danh sách mặc định.
-    * **Tại sao không dùng LocalStorage/Database?**:
-      * Tránh làm phức tạp hóa bài học với việc parse/stringify chuỗi JSON.
-      * Giúp học viên tập trung 100% vào logic tương tác giao diện và điều phối AI.
-* **Lời thoại giảng viên**: 
-  > *"Một lưu ý cực kỳ quan trọng: Trong khóa học này, chúng ta lưu dữ liệu hoàn toàn trong bộ nhớ tạm thời của React (In-Memory State). Khi bạn tải lại trang, dữ liệu sẽ mất đi. Nhiều bạn sẽ hỏi sao không dùng LocalStorage hay cơ sở dữ liệu? Câu trả lời là chúng ta muốn loại bỏ mọi phức tạp kỹ thuật để bạn tập trung cao nhất vào tư duy giao tiếp với AI. Khi đã giỏi quy trình, việc yêu cầu AI tích hợp Database ở các buổi sau sẽ rất dễ dàng."*
-
-### Slide 9: Thực hành Phần 1: 3 tình huống căn bản với Cursor
-* **Ý tưởng trực quan**: 3 cột tương ứng với 3 bài tập thực hành nhỏ, có đồng hồ đếm ngược 20 phút.
-* **Nội dung hiển thị**:
-  * **Thực hành 3 kỹ năng cơ bản**:
-    1. **Thêm tính năng nhỏ**: Thêm nút "Reset" (Thiết lập lại) cho danh sách thói quen (Sử dụng `@App.tsx` + Agent Mode).
-    2. **Sửa lỗi logic**: Ngăn chặn người dùng thêm thói quen trùng tên.
-    3. **Giải thích code**: Dùng **Ask Mode** bôi đen một đoạn hàm xử lý thói quen và yêu cầu AI giải thích bằng tiếng Việt.
-* **Lời thoại giảng viên**: 
-  > *"Bây giờ các bạn hãy mở Cursor lên và thực hành 3 tình huống cơ bản này. Hãy bắt đầu từ việc thêm nút Reset, sau đó sửa logic không cho nhập trùng tên và cuối cùng dùng Ask Mode để tự học, hiểu xem AI đã viết đoạn code đó như thế nào. Tôi sẽ hỗ trợ các bạn ngay khi có câu hỏi."*
-
-### Slide 10: Thực hành Phần 2: Tự build Habit Tracker hoàn chỉnh
-* **Ý tưởng trực quan**: Hình ảnh sơ đồ luồng dữ liệu thói quen: Nhập -> Lưu State -> Đánh dấu hoàn thành -> Hiển thị danh sách. Đếm ngược 30 phút.
-* **Nội dung hiển thị**:
-  * **Phát triển Habit Tracker chuyên nghiệp**:
-    * Sử dụng thư mục mẫu **starter-template** của khóa học.
-    * Sử dụng **Agent Mode** để phát triển các tính năng hoàn chỉnh của Habit Tracker.
-    * Áp dụng chính xác Context Tag `@App.tsx` khi yêu cầu AI chỉnh sửa.
-    * Yêu cầu giao diện: Định dạng tối giản (dark mode), bo góc hiện đại (glassmorphic style).
-* **Lời thoại giảng viên**: 
-  > *"Tiếp theo, hãy sử dụng thư mục starter-template đã được thiết lập sẵn trong máy của bạn. Hãy bật Agent Mode trong Cursor và yêu cầu AI phát triển ứng dụng Habit Tracker hoàn chỉnh của riêng bạn từ giao diện đến tính năng. Hãy chú ý xem AI chỉnh sửa file và nhớ đọc qua trước khi nhấn Accept nhé!"*
-
-### Slide 11: Trình bày sản phẩm & Review cùng giảng viên
-* **Ý tưởng trực quan**: Màn hình Zoom/Meet hiển thị sản phẩm của học viên, các ghi chú sửa lỗi nhanh.
-* **Nội dung hiển thị**:
-  * **Showcase & Feedback**:
-    * Học viên chia sẻ màn hình Cursor và ứng dụng chạy trên trình duyệt.
-    * Giảng viên trực tiếp chỉnh sửa hoặc gợi ý prompt tối ưu hóa ngay tại lớp.
-  * **Bài tự luyện tuần này**:
-    * Mở rộng Habit Tracker: Thêm tính năng phân loại nhóm thói quen (Sức khỏe, Học tập, Công việc).
-* **Lời thoại giảng viên**: 
-  > *"Hãy trình bày sản phẩm của bạn nào. Hãy chia sẻ cách bạn dùng Cursor để viết tính năng. Bài tập tuần này của các bạn là mở rộng thêm tính năng phân loại nhóm thói quen. Buổi tới chúng ta sẽ học cách viết đặc tả sản phẩm chuyên nghiệp để build các tính năng phức tạp hơn mà không bị lỗi."*
+| Slide & Vai trò | Tiêu đề & Ý chính | Ý tưởng trực quan & Bố cục | Minh họa, Ví dụ & Case Study | Lời thoại & Hướng dẫn Giảng dạy (Online/Offline) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Slide 1**<br>*(Mở đầu)* | **Tiêu đề & Agenda Buổi 2**<br>- Giới thiệu Buổi 2: Làm việc trực tiếp trong thư mục dự án với Cursor IDE.<br>- Lộ trình: Phân biệt Ask/Agent Mode, sử dụng Context Tag, lưu dữ liệu in-memory. | - Slide bìa tông màu xanh dương/tím neon.<br>- Hình ảnh giao diện làm việc của Cursor IDE hiện đại với Chat Panel mở bên phải. | *Không có.* | **Lời thoại:** "Chào mừng các bạn quay lại với Buổi 2! Hôm nay chúng ta sẽ bước lên một tầm cao mới: Làm việc trực tiếp trong một thư mục dự án chuyên nghiệp bằng Cursor IDE..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Yêu cầu học viên mở sẵn phần mềm Cursor đã cài trên máy.<br>- *Offline:* Hướng dẫn học viên ổn định chỗ ngồi, mở laptop và khởi động Cursor. |
+| **Slide 2**<br>*(Mở đầu - Kết nối)* | **Khởi động & Review bài tự luyện**<br>- Rà soát khó khăn học viên gặp phải ở nhà.<br>- Ghi nhận các vấn đề khi copy-paste thủ công và ứng dụng bị phình to tính năng. | - Biểu tượng các thắc mắc (dấu chấm hỏi đỏ lớn) và các nút tick xanh hoàn thành. | **Vấn đề điển hình:** Học viên muốn thêm quá nhiều nút tính năng vào app Pomodoro khiến file HTML bị rối và mất logic đếm ngược. | **Lời thoại:** "Trước khi học bài mới, tôi muốn dành ít phút rà soát bài tập về nhà. Có bạn nào gặp tình trạng AI sửa lỗi này lại đẻ ra lỗi khác và bị kẹt không?..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Sử dụng bảng trắng (Whiteboard) để học viên gõ nhanh các khó khăn họ đã gặp lên màn hình.<br>- *Offline:* Gọi ngẫu nhiên 2-3 học viên chia sẻ nhanh về trải nghiệm làm app ở nhà. |
+| **Slide 3**<br>*(Phát triển - Phân tích)* | **Bản đồ công cụ Vibe Coding**<br>- Nhận biết thế mạnh của từng công cụ AI phổ biến.<br>- Chọn đúng công cụ cho đúng việc (không dùng một cái cho mọi thứ). | - Sơ đồ phân vùng các công cụ phổ biến hiện nay, mỗi công cụ đặt trong một bong bóng chức năng cụ thể kèm logo. | **Phân chia vai trò:**<br>- **Cursor:** Sửa file trực tiếp, chạy lệnh terminal.<br>- **Claude Web:** Hỏi lý thuyết, lên ý tưởng, viết tài liệu.<br>- **v0 / Lovable:** Tạo nhanh giao diện (UI Prototype) đẹp mắt.<br>- **GitHub Copilot:** Gợi ý dòng code tiếp theo khi gõ tay. | **Lời thoại:** "Hiện nay có rất nhiều công cụ AI hỗ trợ viết code. Điểm mấu chốt là bạn phải biết chọn đúng công cụ cho đúng việc. Chúng ta dùng v0 khi cần thiết kế..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Chiếu slide so sánh chi tiết tính năng của từng công cụ.<br>- *Offline:* GV vẽ sơ đồ tư duy lên bảng, đặt câu hỏi nhanh cho học viên chọn công cụ phù hợp với từng nhiệm vụ cụ thể. |
+| **Slide 4**<br>*(Phát triển - So sánh)* | **Cursor IDE là gì? Tại sao chọn IDE thay vì Web UI?**<br>- So sánh sự khác biệt lớn giữa lập trình trên web và lập trình bằng IDE.<br>- Lợi ích của việc cho AI đọc hiểu toàn bộ thư mục dự án. | - Hình ảnh so sánh việc copy-paste thủ công rườm rà (bên trái) vs Thao tác một chạm của Cursor tự động sửa file (bên phải). | **Ví dụ trực quan:** Sửa lỗi 1 dòng code trong file 500 dòng:<br>- *Web UI:* Phải copy toàn bộ 500 dòng code mới ghi đè lên file.<br>- *Cursor:* AI tự tìm và chỉ thay đổi đúng 1 dòng bị lỗi. | **Lời thoại:** "Tại sao chúng ta phải cài Cursor? Khi dự án có nhiều file, việc copy-paste thủ công rất mất thời gian và dễ lỗi. Cursor giúp AI tự động chỉnh sửa..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Show nhanh giao diện Cursor trên màn hình share để học viên thấy sự trực quan.<br>- *Offline:* Hướng dẫn học viên nhìn vào giao diện Cursor trên máy của mình. |
+| **Slide 5**<br>*(Phát triển - Khái niệm)* | **Trái tim Cursor: Ask Mode vs Agent Mode**<br>- Phân biệt rõ hai chế độ tương tác cốt lõi trong Chat Panel của Cursor.<br>- Hướng dẫn sử dụng đúng chế độ để bảo vệ mã nguồn. | - Ảnh chụp nút toggle chọn giữa Ask và Agent trong Chat Panel của Cursor.<br>- Bảng phân tích so sánh 2 chế độ. | **Bảng so sánh hành vi:**<br>- **Ask Mode:** Hỏi giải thích code, tìm nguyên nhân lỗi -> *Không* thay đổi file.<br>- **Agent Mode:** Viết code, tự mở file, sửa code trực tiếp -> *Thay đổi* file (cần duyệt). | **Lời thoại:** "Trong Chat Panel của Cursor, bạn sẽ thấy hai chế độ rất rõ ràng: Ask và Agent. Hãy nhớ: Khi nào muốn tìm hiểu nguyên nhân lỗi hãy dùng Ask Mode..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Thực hiện thao tác chuyển đổi qua lại giữa Ask và Agent trên màn hình để học viên thấy.<br>- *Offline:* GV viết to từ khóa "ASK = HỎI" và "AGENT = LÀM" lên bảng để học viên khắc sâu. |
+| **Slide 6**<br>*(Phát triển - Kỹ thuật)* | **Context Tag (@) — Dẫn đường cho AI**<br>- Hướng dẫn cách cung cấp ngữ cảnh chính xác cho AI.<br>- Hạn chế tối đa hiện tượng AI bị "ảo tưởng" (hallucination). | - Hình ảnh menu thả xuống xuất hiện khi gõ ký tự `@` trong Cursor chat.<br>- Hiển thị rõ các lựa chọn Files, Folders, Web. | **Ví dụ tag câu chat:**<br>- "Hãy thêm nút Reset vào `@App.tsx` bằng cách sử dụng logic trong `@App.css`".<br>-> AI chỉ đọc đúng 2 file được tag, tránh đọc linh tinh. | **Lời thoại:** "Để AI sửa đúng file mà không bị nhầm lẫn hay tự nghĩ ra code linh tinh, chúng ta sử dụng thẻ Context Tag bằng cách gõ ký tự @..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Gõ thử chữ `@` trực tiếp vào khung chat Cursor để học viên thấy menu hiện ra.<br>- *Offline:* GV mô tả hành động gõ `@` và nhắc học viên thực hành gõ ngay trên máy cá nhân. |
+| **Slide 7**<br>*(Phát triển - Live Demo)* | **Demo GV: Khởi tạo Habit Tracker bằng Cursor Agent**<br>- GV trình diễn quy trình khởi tạo dự án thực tế bằng Agent Mode.<br>- Cách kiểm soát và duyệt lệnh của AI trong Terminal. | - Quy trình 4 bước bằng hình ảnh: Mở folder trống -> Bật Chat Agent -> Gửi prompt khởi tạo -> Nhấn Approve cho Terminal chạy. | **Prompt mẫu:** "Hãy khởi tạo một dự án React + TypeScript sử dụng Vite trong thư mục này. Hãy chạy lệnh cần thiết và tạo các file cấu trúc cơ bản." | **Lời thoại:** "Bây giờ, tôi sẽ demo trực tiếp. Tôi mở một folder trống bằng Cursor. Tôi bật chế độ Agent và yêu cầu nó tạo dự án React bằng Vite. Nhìn xem..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Nhấn mạnh nút "Approve" khi Terminal yêu cầu quyền chạy lệnh cài đặt để học viên hiểu vai trò người duyệt.<br>- *Offline:* Yêu cầu học viên quan sát kỹ cách Terminal tự động chạy khi ta nhấn Approve trên máy chiếu. |
+| **Slide 8**<br>*(Phát triển - Logic)* | **Nguyên tắc vàng: Dữ liệu tạm thời In-Memory State**<br>- Định nghĩa ranh giới lưu trữ dữ liệu trong khóa học.<br>- Giải thích tại sao không dùng LocalStorage hoặc Database ở giai đoạn này. | - Hình ảnh ẩn dụ: Dữ liệu lưu trên bảng phấn (In-Memory - mất khi reload trang F5) vs Dữ liệu khắc trên đá (Database). | **Phân tích lý do:** Dùng LocalStorage sẽ phát sinh lỗi phân tích cú pháp JSON (JSON.parse), làm phức tạp hóa code không cần thiết cho người mới. | **Lời thoại:** "Một lưu ý cực kỳ quan trọng: Trong khóa học này, chúng ta lưu dữ liệu hoàn toàn trong bộ nhớ tạm thời của React (In-Memory State). Khi tải lại trang..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Demo F5 trình duyệt để học viên thấy danh sách quay về mặc định và giải thích tại sao điều này là bình thường ở mức độ này.<br>- *Offline:* GV vẽ sơ đồ bộ nhớ RAM và ổ đĩa cứng lên bảng để minh họa trực quan khái niệm in-memory. |
+| **Slide 9**<br>*(Phát triển - Thực hành 1)* | **Thực hành Phần 1: 3 tình huống căn bản với Cursor**<br>- Học viên làm quen với các thao tác Cursor cơ bản.<br>- Đảm bảo nắm vững kỹ năng tương tác Ask và Agent. | - Danh sách 3 thử thách nhỏ kèm các icon phím tắt tương ứng.<br>- Có góc hiển thị đồng hồ đếm ngược 20 phút. | **3 thử thách:**<br>1. **Thêm tính năng:** Thêm nút "Reset" (dùng `@App.tsx` + Agent Mode).<br>2. **Sửa lỗi:** Ngăn không cho thêm thói quen trùng tên.<br>3. **Giải thích code:** Bôi đen hàm và dùng Ask Mode yêu cầu dịch sang tiếng Việt. | **Lời thoại:** "Bây giờ các bạn hãy mở Cursor lên và thực hành 3 tình huống cơ bản này. Hãy bắt đầu từ việc thêm nút Reset, sau đó sửa logic..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Hướng dẫn học viên cách bôi đen dòng code và nhấn `Cmd+L` hoặc `Cmd+K` để hỏi AI.<br>- *Offline:* GV và trợ giảng đi từng bàn hỗ trợ học viên thao tác phím tắt trên Cursor. |
+| **Slide 10**<br>*(Phát triển - Thực hành 2)* | **Thực hành Phần 2: Tự build Habit Tracker hoàn chỉnh**<br>- Học viên tự hoàn thiện ứng dụng Habit Tracker từ mẫu có sẵn.<br>- Tự do sáng tạo giao diện và logic cơ bản của riêng mình. | - Giao diện mẫu của ứng dụng Habit Tracker đẹp mắt trên trình duyệt.<br>- Có góc hiển thị đồng hồ đếm ngược 30 phút. | - Sử dụng thư mục mẫu **starter-template** của khóa học.<br>- Sử dụng **Agent Mode** để phát triển các tính năng hoàn chỉnh.<br>- Áp dụng Context Tag `@App.tsx`. | **Lời thoại:** "Tiếp theo, hãy sử dụng thư mục starter-template đã được thiết lập sẵn trong máy của bạn. Hãy bật Agent Mode trong Cursor và yêu cầu AI phát triển..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Nhắc nhở học viên kiểm tra kỹ các file AI sửa trước khi bấm Accept.<br>- *Offline:* Khuyến khích học viên trao đổi, hỗ trợ nhau nếu ngồi cạnh nhau trong phòng máy. |
+| **Slide 11**<br>*(Kết luận)* | **Trình bày sản phẩm & Bài tự luyện tuần này**<br>- Chia sẻ sản phẩm thực tế chạy trên trình duyệt.<br>- Giao bài tập mở rộng tính năng để chuẩn bị cho buổi sau. | - Màn hình Zoom/Meet hiển thị sản phẩm của học viên, các ghi chú sửa lỗi nhanh.<br>- Checklist bài tập về nhà rõ ràng. | **Bài tập về nhà:** Mở rộng Habit Tracker: Thêm tính năng phân loại nhóm thói quen (Sức khỏe, Học tập, Công việc) sử dụng dropdown chọn phân loại. | **Lời thoại:** "Hãy trình bày sản phẩm của bạn nào. Hãy chia sẻ cách bạn dùng Cursor để viết tính năng. Bài tập tuần này của các bạn là mở rộng thêm..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Hướng dẫn học viên cách nén thư mục code lại gửi lên hệ thống hoặc gửi cho GV.<br>- *Offline:* Hướng dẫn học viên lưu trữ code vào thư mục riêng trên máy để chuẩn bị cho buổi 3. |
 
 ---
 
 ## 🟦 BUỔI 3: TƯ DUY SẢN PHẨM & WORKFLOW 4 LỚP (VC3)
 
-### Slide 1: Tiêu đề & Agenda Buổi 3
-* **Ý tưởng trực quan**: Slide bìa tông màu tối kết hợp với các đường line neon tạo cảm giác chuyên nghiệp. Hình ảnh minh họa một bản vẽ thiết kế kỹ thuật (Blueprint) chuyển dịch dần thành các dòng code sạch sẽ.
-* **Nội dung hiển thị**:
-  * **VIBE CODING 101**
-  * Buổi 3: Tư duy sản phẩm & Workflow 4 lớp
-  * *PRD, Plan Mode, CLAUDE.md và Đọc duyệt Diff code*
-* **Lời thoại giảng viên**: 
-  > *"Chào mừng các bạn đến với Buổi 3 - buổi cuối cùng của khóa học! Hôm nay chúng ta sẽ tìm hiểu quy trình mà các kỹ sư phần mềm chuyên nghiệp đang dùng để build sản phẩm thực tế cùng AI. Chúng ta sẽ học cách lập kế hoạch trước khi code để làm chủ hoàn toàn mã nguồn của mình."*
-
-### Slide 2: Tại sao chúng ta cần một quy trình làm việc chuẩn hóa?
-* **Ý tưởng trực quan**: Một hình ảnh đối lập: Một phòng làm việc bừa bộn, hỗn loạn (Vibe tự do không quy trình) vs Một dây chuyền sản xuất lắp ráp tự động ngăn nắp (Quy trình 4 lớp).
-* **Nội dung hiển thị**:
-  * **Khi ứng dụng phình to (Scale-up)**:
-    * ❌ **Không quy trình**: AI tự ý sửa tùm lum các file, gây xung đột lỗi import, làm hỏng các tính năng cũ.
-    * ❌ **Mất bộ nhớ**: AI quên mất quy ước đặt tên và các lệnh quan trọng của dự án.
-    * ❌ **Mất kiểm soát**: Nhấn "Accept All" mù quáng dẫn đến ứng dụng bị crash hoàn toàn và không biết sửa từ đâu.
-* **Lời thoại giảng viên**: 
-  > *"Khi làm app lớn có nhiều file, nếu bạn chỉ vibe tự do mà không có quy trình, dự án sẽ nhanh chóng rơi vào trạng thái hỗn loạn. AI sẽ tự ý sửa lung tung, làm hỏng tính năng cũ. Hôm nay chúng ta sẽ giải quyết triệt để vấn đề này bằng Workflow 4 lớp chuyên nghiệp."*
-
-### Slide 3: Giới thiệu Workflow 4 lớp chuyên nghiệp
-* **Ý tưởng trực quan**: Sơ đồ 4 tầng xếp chồng lên nhau từ dưới lên trên: Tầng 1: PRD/Spec -> Tầng 2: Plan -> Tầng 3: Context -> Tầng 4: Review & Iterate.
-* **Nội dung hiển thị**:
-  * **Quy trình 4 lớp điều khiển AI**:
-    1. **PRD/Spec (Lớp Thiết kế)**: Viết đặc tả ngắn bằng tiếng Việt trước khi code.
-    2. **Plan (Lớp Kế hoạch)**: AI vạch kế hoạch các file cần sửa trước khi viết code thực tế.
-    3. **Context (Lớp Ngữ cảnh)**: Duy trì file bộ nhớ dự án (`CLAUDE.md`).
-    4. **Review & Iterate (Lớp Kiểm soát)**: Đọc hiểu và phê duyệt từng thay đổi nhỏ thông qua Diff.
-* **Lời thoại giảng viên**: 
-  > *"Đây là quy trình 4 lớp. Đầu tiên bạn viết tài liệu mô tả yêu cầu tính năng (PRD). Sau đó yêu cầu AI lập kế hoạch triển khai (Plan). Tiếp theo cung cấp đúng tệp ngữ cảnh bộ nhớ dự án (Context). Và cuối cùng là so sánh, kiểm soát kỹ từng dòng code trước khi đồng ý lưu (Review & Iterate). Chúng ta sẽ đi chi tiết vào từng lớp."*
-
-### Slide 4: Lớp 1: PRD/Spec (Viết đặc tả tính năng ngắn)
-* **Ý tưởng trực quan**: Hình ảnh một file markdown `PRD-Chart.md` đơn giản với cấu trúc rõ ràng: Mục tiêu, Giao diện, Logic hoạt động.
-* **Nội dung hiển thị**:
-  * **Cách viết PRD ngắn gọn**:
-    * **Mục tiêu**: Tính năng này giúp giải quyết vấn đề gì?
-    * **Giao diện (UI)**: Nút bấm đặt ở đâu? Có màu gì? Hiển thị thế nào?
-    * **Tương tác & Logic**: Khi bấm nút thì dữ liệu thay đổi ra sao? Trường hợp đặc biệt (Edge Cases) xử lý thế nào?
-  * *Nguyên tắc*: Viết bằng tiếng Việt tự nhiên, súc tích, không dùng thuật ngữ code phức tạp.
-* **Lời thoại giảng viên**: 
-  > *"Lớp thứ nhất là PRD. Trước khi code bất cứ thứ gì, bạn hãy tự tạo một file text ngắn mô tả tính năng. Ví dụ bạn muốn thêm một biểu đồ thống kê thói quen, hãy viết rõ: biểu đồ hình gì, nằm ở đâu dưới danh sách, cập nhật khi nào. Khi mọi thứ rõ ràng bằng văn bản, AI sẽ hiểu chính xác và làm đúng ngay từ lần đầu tiên."*
-
-### Slide 5: Lớp 2: Kế hoạch (Implementation Plan) trước khi code
-* **Ý tưởng trực quan**: Đoạn chat yêu cầu AI lập kế hoạch và câu trả lời của AI liệt kê các file: `[MODIFY] App.tsx`, `[NEW] Chart.tsx` kèm các gạch đầu dòng giải thích.
-* **Nội dung hiển thị**:
-  * **Tại sao phải bắt AI lập kế hoạch trước?**:
-    * Giúp bạn biết rõ AI định sửa những file nào, tránh AI tự ý ghi đè file bừa bãi.
-    * **Prompt yêu cầu lập kế hoạch**:
-      > *"Đọc file `@PRD-Chart.md` và lập kế hoạch sửa đổi mã nguồn chi tiết. Hãy chỉ liệt kê các file cần sửa đổi và giải thích logic, TUYỆT ĐỐI không viết code ngay. Chờ tôi duyệt kế hoạch."*
-* **Lời thoại giảng viên**: 
-  > *"Lớp thứ hai là Kế hoạch (Plan). Thay vì để AI tự động nhảy vào sửa code ngay, bạn hãy ép nó phải dừng lại và viết ra kế hoạch chi tiết. Bạn sẽ đọc xem nó định sửa file nào, tạo file mới nào. Nếu thấy nó định xóa file quan trọng của bạn, bạn có thể ngăn chặn ngay lập tức trước khi code bị hỏng."*
-
-### Slide 6: Lớp 3: Ngữ cảnh dài hạn (CLAUDE.md)
-* **Ý tưởng trực quan**: Cấu trúc mẫu của file `CLAUDE.md` hiển thị trực quan các phần: Commands (Lệnh chạy), Folder Structure (Cấu trúc thư mục) và Coding Guidelines (Quy tắc viết code).
-* **Nội dung hiển thị**:
-  * **CLAUDE.md - Bộ nhớ dài hạn của dự án**:
-    * Được lưu ở thư mục gốc của dự án.
-    * Chứa các lệnh chạy dev, build nhanh.
-    * Định nghĩa rõ quy tắc viết code (ví dụ: dùng TypeScript, thiết kế dark mode, lưu dữ liệu in-memory state).
-    * AI luôn tự động đọc file này đầu tiên ở mỗi phiên làm việc mới.
-* **Lời thoại giảng viên**: 
-  > *"Lớp thứ ba là bộ nhớ dài hạn - file CLAUDE.md. Khi bạn tắt Cursor và mở lại vào hôm sau, AI sẽ quên sạch những gì đã thảo luận. File CLAUDE.md nằm ở thư mục gốc chứa các quy tắc thiết kế, các câu lệnh chạy ứng dụng và cấu trúc folder của bạn để AI đọc vào và nhớ ngay lập tức trạng thái của dự án."*
-
-### Slide 7: Lớp 4: Review & Iterate (Đọc duyệt Diff code)
-* **Ý tưởng trực quan**: Giao diện so sánh Diff của Cursor với hai mảng màu đỏ (code bị xóa) và xanh lá (code được thêm). Nút Accept và Reject được làm nổi bật.
-* **Nội dung hiển thị**:
-  * **Cách kiểm duyệt code AI sinh ra**:
-    * 🔴 **Dòng màu đỏ**: Code cũ sắp bị xóa đi.
-    * 🟢 **Dòng màu xanh**: Code mới chuẩn bị được ghi vào.
-    * **Hành động**:
-      * Đọc kỹ xem AI có xóa nhầm code cũ đang chạy tốt không.
-      * Nếu đúng -> Bấm **Accept/Approve**.
-      * Nếu sai -> Bấm **Reject** và prompt yêu cầu sửa lại.
-* **Lời thoại giảng viên**: 
-  > *"Lớp cuối cùng là kiểm duyệt. Khi AI viết code xong, Cursor sẽ hiển thị mã nguồn dưới dạng so sánh Diff màu đỏ và xanh lá. Đây là bộ lọc cuối cùng của bạn. Đừng bao giờ nhắm mắt nhấn Accept All. Hãy cuộn qua từng file, xem AI có xóa nhầm chức năng cũ nào của bạn không rồi mới bấm chấp nhận."*
-
-### Slide 8: Demo: Áp dụng quy trình 4 lớp vẽ biểu đồ thống kê
-* **Ý tưởng trực quan**: Chia đôi màn hình: Bên trái là file `PRD-Chart.md`, bên phải là màn hình Cursor Agent đang hiển thị kế hoạch sửa đổi code và cài đặt thư viện biểu đồ `recharts`.
-* **Nội dung hiển thị**:
-  * **Các bước Giảng viên demo trực tiếp**:
-    1. Tạo file `PRD-Chart.md` trong dự án Habit Tracker.
-    2. Bật Cursor Agent, yêu cầu đọc PRD và lập kế hoạch.
-    3. Đọc và duyệt kế hoạch (Approve lệnh cài đặt thư viện biểu đồ).
-    4. AI sinh code -> Giảng viên kiểm tra Diff (chỉ ra chỗ AI chèn component biểu đồ) -> Nhấn Accept.
-    5. Chạy thử ứng dụng hoàn chỉnh có biểu đồ cập nhật thời gian thực.
-* **Lời thoại giảng viên**: 
-  > *"Bây giờ, tôi sẽ demo trực tiếp toàn bộ quy trình 4 lớp này. Tôi muốn app Habit Tracker của tôi hiển thị một biểu đồ thống kê tỷ lệ hoàn thành thói quen hôm nay. Tôi viết PRD ngắn, yêu cầu Agent lập kế hoạch, chỉ duyệt cho cài thư viện Recharts và sửa đúng file HabitTracker.tsx. Nhìn xem, biểu đồ hình tròn tuyệt đẹp đã xuất hiện và tự động thay đổi mỗi khi tôi tích thói quen!"*
-
-### Slide 9: Thực hành: Áp dụng quy trình 4 lớp vào dự án
-* **Ý tưởng trực quan**: Checklist các bước thực hành của học viên, đếm ngược 30 phút.
-* **Nội dung hiển thị**:
-  * **Nhiệm vụ thực hành**:
-    * Viết một bản PRD ngắn cho tính năng mới của bạn (ví dụ: Thêm tính năng ghi chú nhanh cho từng thói quen, hoặc lọc thói quen theo nhóm).
-    * Bắt AI lập kế hoạch sửa đổi.
-    * Đọc kỹ kế hoạch và duyệt.
-    * Đọc kỹ màn hình so sánh Diff trước khi nhấn Accept.
-    * Tạo file `CLAUDE.md` cho dự án dựa trên template mẫu.
-* **Lời thoại giảng viên**: 
-  > *"Đến lượt các bạn thực hành quy trình chuyên nghiệp này. Hãy viết một PRD ngắn cho tính năng bạn muốn thêm vào ứng dụng Habit Tracker của mình. Yêu cầu AI lập kế hoạch trước rồi mới thực thi. Cuối cùng, hãy khởi tạo file CLAUDE.md để dự án có bộ nhớ dài hạn. Tôi sẽ hỗ trợ các bạn ngay tại chỗ."*
-
-### Slide 10: Trình diễn sản phẩm & Lễ tốt nghiệp ngắn
-* **Ý tưởng trực quan**: Hình ảnh pháo hoa chúc mừng sinh động, các học viên vui mừng chụp ảnh cùng sản phẩm của mình trên màn hình.
-* **Nội dung hiển thị**:
-  * **Trình diễn sản phẩm quy trình 4 lớp**:
-    * Học viên giới thiệu ứng dụng đã hoàn thiện theo đúng quy trình.
-    * Giảng viên đánh giá và vinh danh các sản phẩm xuất sắc.
-  * **Bạn đã đạt được gì sau khóa học?**:
-    * 🏆 Hiểu rõ bản chất Vibe Coding.
-    * 🏆 Nắm vững quy trình làm việc với Cursor IDE.
-    * 🏆 Thành thạo Workflow 4 lớp chuyên nghiệp.
-* **Lời thoại giảng viên**: 
-  > *"Chúc mừng tất cả các bạn đã hoàn thành xuất sắc các sản phẩm cá nhân của mình! Từ chỗ chưa biết một dòng code nào, các bạn đã tự tin điều khiển AI, viết PRD, duyệt kế hoạch và kiểm soát mã nguồn để tạo ra các app chạy mượt mà. Đây là thành quả vô cùng tự hào của các bạn!"*
-
-### Slide 11: Q&A & Lộ trình tự học nâng cao
-* **Ý tưởng trực quan**: Bản đồ lộ trình phát triển kỹ năng (Advanced Learning Path) gồm 4 cột mốc rõ rệt hướng tới sản phẩm thực tế chạy trên Internet.
-* **Nội dung hiển thị**:
-  * **Lộ trình tự học tiếp theo**:
-    1. **Git & GitHub cơ bản**: Để lưu trữ và quản lý phiên bản code trực tuyến.
-    2. **Đưa ứng dụng lên Internet (Deploy)**: Cách dùng Vercel/Netlify miễn phí để chia sẻ link app cho bạn bè.
-    3. **Hiểu cơ bản về CSS/Tailwind**: Để tự tay tinh chỉnh màu sắc, giao diện tinh tế hơn.
-    4. **Nâng cao kỹ năng viết PRD**: Thiết kế các hệ thống ứng dụng lớn và phức tạp hơn cùng AI.
-* **Lời thoại giảng viên**: 
-  > *"Khóa học 3 buổi đã khép lại, nhưng hành trình Vibe Coding của các bạn chỉ mới bắt đầu. Để đưa sản phẩm cá nhân lên internet chạy thực tế, các bạn hãy tiếp tục tự học theo lộ trình: học Git cơ bản để lưu code, học cách deploy lên Vercel/Netlify miễn phí, học thêm một chút CSS để tùy biến giao diện và nâng cao kỹ năng viết PRD. Cảm ơn các bạn rất nhiều và chúc các bạn luôn giữ vững ngọn lửa đam mê sáng tạo cùng AI!"*
+| Slide & Vai trò | Tiêu đề & Ý chính | Ý tưởng trực quan & Bố cục | Minh họa, Ví dụ & Case Study | Lời thoại & Hướng dẫn Giảng dạy (Online/Offline) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Slide 1**<br>*(Mở đầu)* | **Tiêu đề & Agenda Buổi 3**<br>- Giới thiệu Buổi 3: Quy trình phát triển app lớn không lỗi cùng AI.<br>- Agenda: Học quy trình 4 lớp (PRD, Plan, Context, Review & Iterate). | - Slide bìa tông màu tối kết hợp với các đường line neon tạo cảm giác hiện đại.<br>- Hình ảnh bản vẽ thiết kế kỹ thuật chuyển dịch dần thành code sạch. | *Không có.* | **Lời thoại:** "Chào mừng các bạn đến với Buổi 3 - buổi cuối cùng của khóa học! Hôm nay chúng ta sẽ tìm hiểu quy trình mà các kỹ sư phần mềm chuyên nghiệp đang dùng..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Khảo sát nhanh tâm lý học viên trước buổi cuối qua biểu tượng cảm xúc.<br>- *Offline:* Hướng dẫn học viên mở dự án Habit Tracker đã làm ở buổi trước lên Cursor. |
+| **Slide 2**<br>*(Mở đầu - Khơi gợi)* | **Tại sao cần một quy trình làm việc chuẩn hóa?**<br>- Các rủi ro lớn khi ứng dụng phình to (Scale-up) mà không có quy trình kiểm soát.<br>- Hậu quả của việc phó mặc cho AI tự ý sửa code. | - Một hình ảnh đối lập:<br>  - Bên trái: Phòng làm việc bừa bộn, hỗn loạn (Vibe tự do).<br>  - Bên phải: Dây chuyền sản xuất lắp ráp tự động ngăn nắp (Quy trình 4 lớp). | **Case study:** Một dự án thêm tính năng biểu đồ, AI tự ý sửa file import chính khiến toàn bộ trang web bị trắng xóa (White Screen of Death) và không chạy được nữa. | **Lời thoại:** "Khi làm app lớn có nhiều file, nếu bạn chỉ vibe tự do mà không có quy trình, dự án sẽ nhanh chóng rơi vào trạng thái hỗn loạn. AI sẽ tự ý sửa lung tung..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Hỏi học viên trong chatbox: "Có ai từng bấm Accept All rồi app lăn quay ra lỗi không?".<br>- *Offline:* GV tương tác trực tiếp: "Lớp mình có ai từng phải xóa thư mục đi làm lại từ đầu vì AI sửa hỏng hết code chưa?". |
+| **Slide 3**<br>*(Phát triển - Tổng quan)* | **Giới thiệu Workflow 4 lớp chuyên nghiệp**<br>- Giới thiệu khung tư duy 4 lớp điều khiển AI.<br>- Giải thích ý nghĩa của từng lớp trong việc bảo vệ mã nguồn. | - Sơ đồ 4 tầng xếp chồng lên nhau từ dưới lên trên:<br>  - Tầng 1: PRD/Spec.<br>  - Tầng 2: Plan.<br>  - Tầng 3: Context.<br>  - Tầng 4: Review & Iterate. | **Bảng ví dụ vai trò:**<br>- **PRD:** Bản vẽ kiến trúc.<br>- **Plan:** Kế hoạch thi công.<br>- **Context:** Nội quy công trường.<br>- **Review:** Nghiệm thu chất lượng. | **Lời thoại:** "Đây là quy trình 4 lớp. Đầu tiên bạn viết đặc tả yêu cầu (PRD). Sau đó yêu cầu AI lập kế hoạch (Plan). Tiếp theo cung cấp ngữ cảnh (Context)..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Chiếu slide động giới thiệu tuần tự từng lớp từ dưới lên.<br>- *Offline:* GV vẽ 4 tầng này lên bảng bằng các phấn màu khác nhau để nhấn mạnh tính hệ thống. |
+| **Slide 4**<br>*(Phát triển - Lớp 1)* | **Lớp 1: PRD/Spec (Viết đặc tả tính năng ngắn)**<br>- Định nghĩa PRD ngắn trong Vibe Coding.<br>- Cách viết đặc tả bằng tiếng Việt rõ ràng để AI không đoán mò giao diện. | - Hình ảnh một file markdown `PRD-Chart.md` đơn giản.<br>- Các mục chính: Mục tiêu, Giao diện (UI), Logic hoạt động được phóng to. | **Ví dụ PRD thực tế:**<br>- *Mục tiêu:* Thêm biểu đồ tròn hiển thị tỷ lệ thói quen đã làm hôm nay.<br>- *Giao diện:* Nằm dưới danh sách thói quen.<br>- *Logic:* Tự cập nhật khi tích/hủy tích thói quen. | **Lời thoại:** "Lớp thứ nhất là PRD. Trước khi code bất cứ thứ gì, bạn hãy tự tạo một file text ngắn mô tả tính năng. Ví dụ bạn muốn thêm một biểu đồ thống kê..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Gửi link file mẫu PRD ngắn gọn vào chatbox để học viên tải về tham khảo.<br>- *Offline:* GV hướng dẫn học viên cách tạo file `.md` mới trực tiếp trong Cursor để viết PRD. |
+| **Slide 5**<br>*(Phát triển - Lớp 2)* | **Lớp 2: Kế hoạch (Implementation Plan) trước khi code**<br>- Tại sao phải ép AI lập kế hoạch trước khi chỉnh sửa file.<br>- Câu prompt rào trước để "khóa chân" AI không tự ý viết code ngay. | - Đoạn chat yêu cầu AI lập kế hoạch.<br>- Phản hồi của AI liệt kê các file cần sửa: `[MODIFY] App.tsx`, `[NEW] Chart.tsx` kèm gạch đầu dòng giải thích. | **Prompt "khóa chân" AI:** "Hãy đọc file `@PRD-Chart.md` và lập kế hoạch sửa đổi. Hãy liệt kê các file cần sửa và giải thích logic, TUYỆT ĐỐI không viết code ngay. Chờ tôi duyệt." | **Lời thoại:** "Lớp thứ hai là Kế hoạch (Plan). Thay vì để AI tự động nhảy vào sửa code ngay, bạn hãy ép nó phải dừng lại và viết ra kế hoạch chi tiết..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Chiếu slide minh họa câu prompt "khóa chân" AI không cho code ngay.<br>- *Offline:* GV nhấn mạnh từ khóa "TUYỆT ĐỐI không viết code" để học viên ghi nhớ câu prompt rào trước. |
+| **Slide 6**<br>*(Phát triển - Lớp 3)* | **Lớp 3: Ngữ cảnh dài hạn (CLAUDE.md)**<br>- Vai trò của file `CLAUDE.md` làm bộ nhớ dài hạn cho dự án.<br>- Cách giữ cho AI không quên quy tắc dự án giữa các phiên làm việc. | - Cấu trúc mẫu của file `CLAUDE.md` hiển thị trực quan các phần:<br>  - Commands (Lệnh chạy).<br>  - Folder Structure (Cấu trúc).<br>  - Coding Guidelines (Quy tắc code). | **Mẫu CLAUDE.md thực tế:**<br>- Lệnh chạy: `npm run dev`.<br>- Quy tắc: "Không sử dụng LocalStorage, luôn duy trì dữ liệu in-memory state trong React State." | **Lời thoại:** "Lớp thứ ba là bộ nhớ dài hạn - file CLAUDE.md. Khi bạn tắt Cursor và mở lại vào hôm sau, AI sẽ quên sạch những gì đã thảo luận. File CLAUDE.md giúp..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Hướng dẫn học viên cách tạo file `CLAUDE.md` để Cursor Agent tự động đọc.<br>- *Offline:* Hướng dẫn học viên kéo file `CLAUDE.md` mẫu từ tài liệu lớp học vào dự án của mình. |
+| **Slide 7**<br>*(Phát triển - Lớp 4)* | **Lớp 4: Review & Iterate (Đọc duyệt Diff code)**<br>- Cách đọc hiểu màn hình so sánh mã nguồn (Diff) trong Cursor.<br>- Hướng dẫn khôi phục mã nguồn (Git Rollback) bằng giao diện đồ họa. | - Giao diện so sánh Diff của Cursor với hai mảng màu đỏ (code bị xóa) và xanh lá (code được thêm).<br>- Nút Accept/Reject và nút Discard Changes trên Git UI Panel của Cursor. | **Tình huống thực tế:** AI định xóa mất hàm xử lý xóa thói quen cũ khi thêm tính năng mới. GV chỉ ra dòng đỏ bị xóa oan và cách bấm Reject. | **Lời thoại:** "Lớp cuối cùng là kiểm duyệt. Khi AI viết code xong, Cursor sẽ hiển thị mã nguồn dưới dạng so sánh Diff màu đỏ và xanh lá. Hãy cuộn qua từng file..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Chỉ rõ vị trí nút Discard Changes trên màn hình chia sẻ để học viên biết cách khôi phục khi gặp lỗi.<br>- *Offline:* GV đi vòng quanh lớp, chỉ tay trực tiếp vào màn hình máy học viên để hướng dẫn cách đọc Diff. |
+| **Slide 8**<br>*(Phát triển - Live Demo)* | **Demo GV: Áp dụng quy trình 4 lớp vẽ biểu đồ thống kê**<br>- GV thực hiện trọn vẹn workflow 4 lớp trên dự án Habit Tracker.<br>- Cài đặt thư viện biểu đồ đơn giản và xem kết quả chạy thực tế. | - Chia đôi màn hình máy chiếu:<br>  - Bên trái: File `PRD-Chart.md`.<br>  - Bên phải: Cửa sổ Cursor Agent đang thực thi các bước theo kế hoạch. | **Tính năng demo:** Thêm biểu đồ hình tròn hiển thị tỷ lệ hoàn thành thói quen. Tích chọn thói quen -> Biểu đồ tự động thay đổi theo thời gian thực. | **Lời thoại:** "Bây giờ, tôi sẽ demo trực tiếp toàn bộ quy trình 4 lớp này. Tôi muốn app Habit Tracker của tôi hiển thị một biểu đồ thống kê tỷ lệ hoàn thành..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Thực hiện live demo chậm rãi, giải thích từng hành động duyệt kế hoạch và đọc Diff.<br>- *Offline:* Yêu cầu học viên ghi chép lại các bước GV thao tác để làm theo trong phần thực hành. |
+| **Slide 9**<br>*(Phát triển - Thực hành)* | **Thực hành: Áp dụng quy trình 4 lớp vào dự án**<br>- Học viên tự viết PRD và triển khai tính năng mới cho dự án của mình.<br>- Áp dụng trọn vẹn quy trình kiểm duyệt kế hoạch và Diff code. | - Checklist các bước thực hành hiển thị rõ ràng trên slide.<br>- Có góc hiển thị đồng hồ đếm ngược 30 phút. | **Nhiệm vụ thực hành:**<br>1. Viết bản PRD ngắn cho tính năng mới (ví dụ: Thêm ghi chú nhanh cho từng thói quen).<br>2. Bắt AI lập kế hoạch và duyệt.<br>3. Kiểm tra Diff kỹ trước khi nhấn Accept.<br>4. Tạo file `CLAUDE.md` cho dự án. | **Lời thoại:** "Đến lượt các bạn thực hành quy trình chuyên nghiệp này. Hãy viết một PRD ngắn cho tính năng bạn muốn thêm vào ứng dụng Habit Tracker của mình..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Nhắc học viên chụp ảnh màn hình file PRD và ứng dụng hoàn thành gửi vào nhóm chat.<br>- *Offline:* GV và trợ giảng kiểm tra trực tiếp từng máy của học viên, đảm bảo họ viết PRD và tạo file `CLAUDE.md` đúng cách. |
+| **Slide 10**<br>*(Kết luận)* | **Trình diễn sản phẩm & Tổng kết khóa học**<br>- Trình diễn các sản phẩm được phát triển theo quy trình 4 lớp.<br>- Đánh giá năng lực thực hành thực tế và ghi nhận sự tiến bộ của học viên. | - Hình ảnh chúc mừng, pháo hoa sinh động.<br>- Danh sách các kỹ năng học viên đã đạt được sau khóa học (được trình bày khiêm tốn, thực tế). | **Kỹ năng đạt được:**<br>- Hiểu rõ bản chất Vibe Coding.<br>- Biết cách sử dụng Cursor IDE ở mức cơ bản.<br>- Biết cách lặp và sửa lỗi qua prompt.<br>- Có quy trình làm việc rõ ràng hơn (PRD, Plan, CLAUDE.md). | **Lời thoại:** "Chúc mừng tất cả các bạn đã hoàn thành xuất sắc các sản phẩm cá nhân của mình! Từ chỗ chưa biết một dòng code nào, các bạn đã tự tin điều khiển AI..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Bật nhạc chúc mừng nền nhẹ nhàng, tạo không khí hân hoan trực tuyến.<br>- *Offline:* GV cùng cả lớp vỗ tay chúc mừng, chụp ảnh lưu niệm cả lớp cùng các sản phẩm trên màn hình. |
+| **Slide 11**<br>*(Kết luận)* | **Q&A & Lộ trình tự học tiếp theo**<br>- Định hướng các bước phát triển kỹ năng lập trình tiếp theo sau khóa học.<br>- Giải đáp các thắc mắc cuối khóa. | - Sơ đồ lộ trình phát triển kỹ năng (Advanced Learning Path) gồm 4 cột mốc rõ rệt.<br>- Thông tin liên hệ hỗ trợ của giảng viên. | **Lộ trình tự học nâng cao:**<br>1. Git & GitHub cơ bản (Lưu code online).<br>2. Đưa ứng dụng lên Internet (Deploy qua Vercel/Netlify miễn phí).<br>3. Hiểu cơ bản về CSS/Tailwind (Tinh chỉnh giao diện).<br>4. Nâng cao kỹ năng viết PRD. | **Lời thoại:** "Khóa học 3 buổi đã khép lại, nhưng hành trình Vibe Coding của các bạn chỉ mới bắt đầu. Để đưa sản phẩm cá nhân lên internet chạy thực tế..."<br><br>**Tối ưu hóa trình chiếu:**<br>- *Online:* Gửi các liên kết tài liệu tự học và thông tin liên hệ hỗ trợ của giảng viên vào chatbox.<br>- *Offline:* Phát tờ rơi lộ trình tự học hoặc chiếu thông tin liên hệ lên bảng để học viên lưu lại. |
