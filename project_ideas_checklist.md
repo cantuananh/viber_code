@@ -1,81 +1,95 @@
-# DANH SÁCH Ý TƯỞNG & BẢNG KIỂM DỰ ÁN (PROJECT IDEAS & CHECKLIST)
+# DANH SÁCH Ý TƯỞNG & BẢNG KIỂM DỰ ÁN (PROJECT CHECKLIST) — VIBE CODING 101
 
-Tài liệu này cung cấp **5 ý tưởng sản phẩm chuẩn hóa (Approved Templates)** có giới hạn phạm vi (scoped) rõ ràng và **Bảng kiểm thực hiện dự án (Project Checklist)** giúp học viên tự tin hoàn thành sản phẩm trong khóa học.
-
----
-
-## 💡 5 Ý TƯỞNG SẢN PHẨM MẪU CHUẨN HÓA
-
-### 1. Flashcard Học Từ Vựng (LingoCard)
-* **Lĩnh vực ứng dụng thực tế (AI Agent Use Case)**: **Education** (Giáo dục / Trợ lý học tập thông minh).
-* **Mô tả**: Ứng dụng giúp học viên tạo và ôn tập từ vựng thông qua các thẻ flashcard lật mặt.
-* **Đặc tả tính năng (PRD)**:
-  * Hiển thị danh sách từ vựng hiện tại (Từ tiếng Anh, nghĩa tiếng Việt, trạng thái: "Đã thuộc" hoặc "Chưa thuộc").
-  * Nhấn vào thẻ để lật mặt xem nghĩa/từ.
-  * Form thêm từ vựng mới (gồm ô nhập Từ mới và ô nhập Nghĩa).
-  * Nút tích đánh dấu từ đã thuộc để lọc bớt từ trong danh sách.
-* **Cơ chế lưu trữ (In-memory)**: Lưu trong danh sách mảng React State (`useState`). Khi reload trang sẽ reset về danh sách từ vựng mặc định ban đầu.
-
-### 2. Tiện Ích Đếm Ngược Năng Suất (Pomodoro Focus)
-* **Lĩnh vực ứng dụng thực tế (AI Agent Use Case)**: **Supply Chain / Personal Productivity** (Chuỗi cung ứng & Quản lý hiệu suất lao động).
-* **Mô tả**: Đồng hồ đếm ngược giúp tập trung làm việc và nghỉ ngơi theo phương pháp Pomodoro.
-* **Đặc tả tính năng (PRD)**:
-  * Màn hình hiển thị thời gian đếm ngược (phút:giây) cỡ lớn.
-  * Nút "Bắt đầu/Tạm dừng" (Start/Pause) và "Thiết lập lại" (Reset).
-  * Toggle chuyển đổi giữa 2 chế độ: Làm việc (25 phút) và Nghỉ ngơi (5 phút).
-  * Nhạc chuông thông báo (tiếng beep bíp) hoặc thông báo pop-up khi thời gian đếm ngược kết thúc.
-* **Cơ chế lưu trữ (In-memory)**: Lưu trữ trạng thái thời gian chạy bằng các biến số nguyên (`useState`) và xử lý bằng `setInterval` trong React.
-
-### 3. Bảng Tính Chia Tiền Nhóm (BillSplitter)
-* **Lĩnh vực ứng dụng thực tế (AI Agent Use Case)**: **Finance** (Tài chính / Trợ lý quản lý chi tiêu nhóm).
-* **Mô tả**: Công cụ tính toán nhanh số tiền mỗi thành viên nhóm cần đóng khi đi ăn uống chung.
-* **Đặc tả tính năng (PRD)**:
-  * Nhập tổng số tiền hóa đơn.
-  * Nhập số lượng người tham gia chia tiền.
-  * Tùy chọn nhập tỷ lệ phần trăm tiền tip (phục vụ) hoặc tiền thuế VAT (10%).
-  * Nút "Tính toán" hiển thị kết quả: Số tiền mỗi người phải trả kèm số tiền lẻ làm tròn đến hàng nghìn đồng.
-* **Cơ chế lưu trữ (In-memory)**: Không cần lưu mảng, chỉ tính toán tức thì dựa trên dữ liệu nhập vào ô Input.
-
-### 4. Nhật Ký Tâm Trạng Hàng Ngày (MoodJournal)
-* **Lĩnh vực ứng dụng thực tế (AI Agent Use Case)**: **Healthcare / Mental Wellbeing** (Y tế & Trợ lý theo dõi chăm sóc sức khỏe tinh thần).
-* **Mô tả**: Ứng dụng giúp người dùng ghi chép nhanh tâm trạng kèm một dòng ghi chú ngắn mỗi ngày.
-* **Đặc tả tính năng (PRD)**:
-  * Chọn tâm trạng bằng emoji (Vui 😊, Bình thường 😐, Buồn 😢, Tức giận 😡).
-  * Ô viết ghi chú ngắn (tối đa 100 ký tự) về lý do cảm thấy như vậy.
-  * Nút "Ghi lại" để đưa dòng nhật ký vào danh sách hiển thị bên dưới.
-  * Danh sách hiển thị lịch sử ghi chép tâm trạng theo thứ tự thời gian.
-* **Cơ chế lưu trữ (In-memory)**: Lưu mảng nhật ký trong React State.
-
-### 5. Tiện Ích Dự Báo Thời Tiết Đơn Giản (QuickWeather)
-* **Lĩnh vực ứng dụng thực tế (AI Agent Use Case)**: **Agriculture / Transportation** (Nông nghiệp & Vận tải / Hỗ trợ lập kế hoạch theo dõi điều kiện thời tiết).
-* **Mô tả**: Ứng dụng xem thời tiết tại các thành phố lớn sử dụng dữ liệu giả lập (mock data) để tránh tích hợp API phức tạp.
-* **Đặc tả tính năng (PRD)**:
-  * Danh sách thả xuống (Dropdown) chứa các thành phố lớn (Hà Nội, Đà Nẵng, TP.HCM, Tokyo, Paris).
-  * Khi chọn một thành phố, hiển thị: Nhiệt độ, Độ ẩm, Trạng thái thời tiết (Nắng, Mưa, Nhiều mây) bằng hình ảnh/icon minh họa sinh động.
-  * Ô tìm kiếm thành phố (nếu gõ thành phố ngoài danh sách thì hiển thị thông báo giả lập ngẫu nhiên).
-* **Cơ chế lưu trữ (In-memory)**: Sử dụng một mảng tĩnh chứa thông tin thời tiết giả lập của các thành phố làm dữ liệu nguồn.
+Tài liệu này cung cấp danh sách ý tưởng dự án thực hành và **Bảng kiểm thực hiện dự án (Project Checklist)** dành cho học viên theo dõi tiến độ hoàn thành sản phẩm trong khóa học **Vibe Coding 101**.
 
 ---
 
-## 🎯 BẢNG KIỂM THỰC HIỆN DỰ ÁN (PROJECT CHECKLIST FOR STUDENTS)
+## 💡 1. DANH SÁCH 5 DỰ ÁN CỐT LÕI (Khóa 3 Buổi - In-memory / Local Storage)
 
-Học viên sử dụng bảng kiểm này để tự theo dõi tiến độ hoàn thành sản phẩm cá nhân:
+Học viên chọn 1 trong 5 ý tưởng dưới đây để xây dựng làm dự án tốt nghiệp cốt lõi:
 
-### 🟩 Bước 1: Ý tưởng & Phác thảo (Ideation)
-* [ ] Chọn 1 trong 5 ý tưởng mẫu ở trên (hoặc đã được giảng viên thông qua ý tưởng ngoài).
-* [ ] Phác thảo nhanh ra giấy hoặc file text: Giao diện gồm những phần nào? Có những nút bấm nào? Bấm vào nút đó thì điều gì xảy ra?
+### Dự án A: LingoCard (Học từ vựng thông minh)
+*   **Mô tả**: Ứng dụng lật thẻ (flashcards) giúp học từ mới hiệu quả.
+*   **Tính năng chính**:
+    *   Hiển thị danh sách từ vựng dưới dạng các thẻ lật (mặt trước là từ mới, mặt sau là định nghĩa/ví dụ).
+    *   Form cho phép người dùng tự thêm từ vựng mới (tự động lưu vào **Local Storage** để tải lại trang không bị mất).
+    *   Đánh dấu từ đã thuộc để lọc ẩn/hiện.
 
-### 🟨 Bước 2: Prompting & Khởi tạo (First Build)
-* [ ] Mở AI (Claude/ChatGPT/Cursor) và viết prompt đầu tiên mô tả rõ cấu trúc giao diện và tính năng cốt lõi.
-* [ ] Copy code đầu tiên do AI sinh ra và mở chạy thử trên trình duyệt/IDE.
-* [ ] Xác nhận giao diện chính đã hiển thị đúng và nút bấm cơ bản hoạt động được.
+### Dự án B: Pomodoro Focus (Đồng hồ tập trung)
+*   **Mô tả**: Công cụ đếm ngược thời gian hỗ trợ làm việc tập trung.
+*   **Tính năng chính**:
+    *   Đồng hồ đếm ngược 25 phút (hoặc tùy chỉnh) có nút Start/Pause/Reset.
+    *   Tự động chuyển đổi giữa phiên làm việc và phiên nghỉ ngơi (Short Break/Long Break).
+    *   Lưu lịch sử số phiên đã hoàn thành trong ngày vào **Local Storage** và hiển thị biểu đồ thống kê thô.
 
-### 🟧 Bước 3: Sửa lỗi & Lặp prompt (Iteration)
-* [ ] Chạy thử ứng dụng từ đầu đến cuối và ghi lại ít nhất 1 lỗi hoặc 1 điểm chưa vừa ý (ví dụ: căn chỉnh nút chưa cân, thiếu nút Reset...).
-* [ ] Copy thông báo lỗi từ console hoặc mô tả rõ điểm chưa vừa ý gửi lại cho AI sửa.
-* [ ] Cập nhật code mới và kiểm tra xem lỗi đã được khắc phục hoàn toàn chưa.
+### Dự án C: BillSplitter (Chia tiền nhóm tiện lợi)
+*   **Mô tả**: Ứng dụng tính hóa đơn và chia tiền cho nhóm bạn đi ăn uống.
+*   **Tính năng chính**:
+    *   Nhập tổng số tiền hóa đơn, chọn tỷ lệ % Tip hoặc thuế VAT.
+    *   Nhập danh sách tên thành viên và tích chọn ai tham gia món ăn nào để chia tiền chính xác.
+    *   Xuất danh sách kết quả chi tiết số tiền từng người phải chuyển khoản.
 
-### 🟦 Bước 4: Hoàn thiện & Review (Review & Accept)
-* [ ] Kiểm tra lại xem ứng dụng có bị mất tính năng cũ nào sau khi sửa lỗi không.
-* [ ] Nếu mọi thứ chạy mượt mà, sẵn sàng trình bày trước lớp trong 1 phút.
-* [ ] (Chỉ dành cho Buổi 3) Tạo file `CLAUDE.md` ghi nhận thông tin dự án.
+### Dự án D: MoodJournal (Nhật ký cảm xúc)
+*   **Mô tả**: Ứng dụng ghi chép tâm trạng hàng ngày kèm biểu cảm.
+*   **Tính năng chính**:
+    *   Chọn cảm xúc trong ngày (Vui, Bình thường, Buồn, Giận dữ...) qua các icon.
+    *   Viết một đoạn nhật ký ngắn lưu giữ suy nghĩ.
+    *   Hiển thị dòng thời gian nhật ký đã viết, lưu trữ lâu dài trên trình duyệt bằng **Local Storage**.
+
+### Dự án E: QuickWeather (Tra cứu thời tiết mô phỏng)
+*   **Mô tả**: Ứng dụng tra cứu thời tiết và đề xuất trang phục/hoạt động.
+*   **Tính năng chính**:
+    *   Nhập tên thành phố để tra cứu (sử dụng danh sách dữ liệu thời tiết mô phỏng sẵn).
+    *   Hiển thị nhiệt độ, trạng thái trời (Nắng, Mưa, Tuyết, Nhiều mây).
+    *   Đưa ra lời khuyên tương ứng (Ví dụ: "Hôm nay trời mưa, bạn nên mang theo ô và hạn chế hoạt động ngoài trời").
+
+### Dự án F: DeepStudy (Trợ lý học tập cá nhân hóa)
+*   **Mô tả**: Lấy cảm hứng từ dự án mã nguồn mở **HKUDS/DeepTutor**, đây là ứng dụng giúp người dùng tự tạo một trợ lý học tập cá nhân với tài liệu học tập của riêng mình.
+*   **Tính năng chính**:
+    *   Nhập hoặc tải lên tài liệu học tập (lưu văn bản mô phỏng hoặc tài liệu vào Local Storage).
+    *   AI tự động sinh các bộ câu hỏi ôn tập (Quiz Generator) trắc nghiệm ngẫu nhiên dựa trên tài liệu đã cung cấp.
+    *   Đếm ngược thời gian làm bài ôn tập, tính điểm số và lưu lịch sử điểm số ôn tập của người dùng vào Local Storage.
+
+---
+
+## 🎁 2. DANH SÁCH BÀI LAB QUÀ TẶNG NÂNG CAO (E-learning Bonus Labs)
+
+Dành cho học viên tự học e-learning muốn thử sức nâng cấp năng lực:
+
+### Canva Code Lab (Phần 2)
+*   Dựng MVP app lật card học tập hoặc biểu đồ cột tương tác báo cáo dữ liệu trực tiếp trên Canva.
+
+### Google Stitch & Studio Lab — AR Nutrition (Phần 3)
+*   Phác thảo wireframe giao diện di động trong **Google Stitch** và chuyển sang **Google Studio** sinh code app đo calo dinh dưỡng, cấu hình PWA để cài lên điện thoại.
+
+### Nano Banana Lab (Phần 4-5)
+*   Tạo AI Storyboard phân cảnh giới thiệu sản phẩm, Banner quảng cáo và truyện tranh Comic AI phục vụ marketing.
+
+### Supabase Database & Auth Lab — Mini CMS & Landing Page (Phần 8-9)
+*   Xây dựng hệ thống quản trị Admin CMS kết nối **Supabase Cloud Database** để CRUD dữ liệu thật thay thế Local Storage, đồng thời thiết lập đăng nhập bảo mật bằng **Supabase Auth**.
+
+---
+
+## 🎯 BẢNG KIỂM TIẾN ĐỘ DỰ ÁN CỐT LÕI (Khóa 3 Buổi)
+
+Học viên sử dụng bảng kiểm này để theo dõi tiến độ hoàn thiện sản phẩm tốt nghiệp của mình:
+
+### 🟩 Bước 1: Ý tưởng, PRD & Phân rã Issue (Buổi 1)
+*   [ ] Sử dụng kỹ năng `/to-prd` (lệnh `to-prd` từ bộ `mattpocock/skills`) để sinh tự động tài liệu đặc tả PRD mô tả các tính năng. Lưu tài liệu đặc tả này vào thư mục `/docs` của dự án dưới dạng file đơn (`/docs/PRD.md`) hoặc chia nhỏ theo tính năng (ví dụ: `/docs/prd-auth.md`).
+*   [ ] Sử dụng kỹ năng `/to-issues` (lệnh `to-issues` từ bộ `mattpocock/skills`) để tự động phân rã PRD lớn thành danh sách ít nhất 3 issue độc lập dạng lát cắt dọc (Tracer Bullets) có tiêu chí nghiệm thu rõ ràng.
+*   [ ] Xác định rõ cấu trúc dữ liệu Local Storage cần lưu (Ví dụ: danh sách từ vựng gồm: `id`, `word`, `meaning`, `isLearned`).
+
+### 🟨 Bước 2: Dựng giao diện & Logic cơ bản (Buổi 1 - 2)
+*   [ ] Sử dụng **Excalidraw MCP** trong Cursor để vẽ phác thảo cấu trúc wireframe/layout giao diện cho từng issue/nhiệm vụ trước khi triển khai.
+*   [ ] Nạp PRD từ thư mục `/docs` vào **v0.dev** hoặc **Lovable.dev** để sinh nhanh giao diện.
+*   [ ] Tải mã nguồn về máy hoặc copy vào Cursor IDE để chuẩn bị code logic.
+
+### 🟧 Bước 3: Lập trình Logic & Quản lý ngữ cảnh (Buổi 2)
+*   [ ] Tạo file **`CLAUDE.md`** lưu trữ lệnh chạy dev và quy chuẩn của dự án để làm bộ nhớ dài hạn cho AI.
+*   [ ] Prompt Cursor Composer (`Cmd+I`) lập trình các tính năng tương tác chính.
+*   [ ] Tích hợp tính năng lưu dữ liệu vào trình duyệt qua **Local Storage** để tải lại trang dữ liệu vẫn còn.
+
+### 🟦 Bước 4: Kiểm duyệt & Cứu hộ mã nguồn (Buổi 2 - 3)
+*   [ ] Đọc kỹ màn hình so sánh **Diff** trước khi nhấn **Accept** phê duyệt code của AI.
+*   [ ] Khi xảy ra bẫy lỗi (Fix Loop), biết dừng lại và bấm **Discard Changes** (Git rollback) trên tab Source Control của Cursor để quay về phiên bản ổn định gần nhất.
+*   [ ] Deploy ứng dụng thành công trực tuyến lên v0/Lovable hoặc hosting công khai và gửi link chạy thử cho Mentor.

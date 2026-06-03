@@ -118,6 +118,15 @@
       border-color: rgba(0, 238, 255, 0.25);
     }
 
+    .glass-panel.bonus-gift {
+      border-color: rgba(255, 0, 127, 0.3);
+      background: rgba(45, 15, 30, 0.65);
+    }
+    .glass-panel.bonus-gift:hover {
+      box-shadow: 0 12px 40px rgba(255, 0, 127, 0.2);
+      border-color: rgba(255, 0, 127, 0.5);
+    }
+
     .glass-panel.danger {
       border-color: rgba(239, 68, 68, 0.25);
       background: rgba(45, 15, 25, 0.65);
@@ -227,11 +236,6 @@
       border-color: var(--green);
       color: #b2f2bb;
     }
-    .callout.pink {
-      background: rgba(255, 0, 127, 0.08);
-      border-color: var(--pink);
-      color: #ffdeeb;
-    }
 
     /* Code Block Formatting */
     .reveal pre {
@@ -254,8 +258,8 @@
 
     /* Animations */
     @keyframes pulse {
-      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 15px rgba(255, 0, 127, 0.3)); }
-      50% { transform: scale(1.05); filter: drop-shadow(0 0 25px rgba(255, 0, 127, 0.6)); }
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 15px rgba(0, 238, 255, 0.3)); }
+      50% { transform: scale(1.05); filter: drop-shadow(0 0 25px rgba(0, 238, 255, 0.6)); }
     }
     @keyframes float {
       0%, 100% { transform: translateY(0); }
@@ -283,915 +287,401 @@
   <div class="reveal">
     <div class="slides">
 
-      <!-- ======================================================================
-           SESSION 1 — TỪ Ý TƯỞNG ĐẾN SẢN PHẨM ĐẦU TIÊN (VC1)
-           ====================================================================== -->
-      
       <!-- Slide 1: Cover -->
       <section data-background-gradient="linear-gradient(to bottom right, #100b26, #04020a)">
         <div class="flex-center">
-          <span class="float" style="font-size: 3.2em; margin-bottom: 20px;">🧠🚀🤖</span>
+          <span class="float" style="font-size: 3.2em; margin-bottom: 20px;">🧠🚀🛠️</span>
           <h1>VIBE CODING 101</h1>
-          <h3 style="color: var(--cyan); margin-top: 10px; font-weight: 600;">Từ ý tưởng đến sản phẩm cùng AI</h3>
-          <p style="margin-top: 30px; color: var(--text-muted); font-size: 0.7em;">Buổi 1: Từ ý tưởng đến sản phẩm đầu tiên</p>
+          <h3 style="color: var(--cyan); margin-top: 10px; font-weight: 600;">Tạo AI App Không Cần Biết Lập Trình</h3>
+          <p style="margin-top: 30px; color: var(--text-muted); font-size: 0.7em;">Lộ trình đào tạo 3 buổi học cốt lõi &amp; Quà tặng tự học E-learning 10 phần</p>
         </div>
-        <aside class="notes">
-          Chào mừng các bạn đến với khóa học Vibe Coding 101! Tôi là [Tên GV], người sẽ đồng hành cùng các bạn trong hành trình 3 buổi sắp tới. Khóa học này được thiết kế dành cho tất cả mọi người, đặc biệt là những ai chưa từng viết một dòng code nào nhưng muốn tự tay làm ra phần mềm phục vụ cho chính mình. Hãy cùng bắt đầu nhé!
-        </aside>
       </section>
 
-      <!-- Slide 2: Agenda & Rules -->
+      <!-- Slide 2: Lộ trình Tổng quan -->
       <section>
-        <h2>Agenda & Nguyên tắc lớp học</h2>
-        <div class="split-screen">
-          <div class="glass-panel">
-            <h3 style="color: var(--cyan); margin-bottom: 15px;">⏱️ Agenda hôm nay</h3>
+        <h2>Lộ trình Học Tập Vibe Coding 101</h2>
+        <div class="split-screen" style="grid-template-columns: 1.15fr 0.85fr; font-size: 0.95em;">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 10px;">🏫 Khung Cốt Lõi (Outcomes) - 3 Buổi</h3>
             <ul>
-              <li><strong>00:00 - 00:40</strong>: Bạn làm sai gì? Bản chất Vibe Coding.</li>
-              <li><strong>00:40 - 01:10</strong>: Giảng viên demo xây dựng Pomodoro Focus.</li>
-              <li><strong>01:10 - 02:00</strong>: Thực hành sản phẩm cá nhân & Trình bày.</li>
+              <li><strong>Buổi 1</strong>: Tư duy Vibe Coding, PRD &amp; Phân rã Issue &amp; Cursor IDE.</li>
+              <li><strong>Buổi 2</strong>: Quy trình 6 Lớp, CLAUDE.md &amp; Rollback.</li>
+              <li><strong>Buổi 3</strong>: Deploy sản phẩm, Clone theme &amp; Thuyết trình.</li>
+            </ul>
+            <div class="callout success" style="margin-top: 15px; padding: 6px 12px; font-size: 0.7em;">
+              <span>🏆 Đạt chứng nhận tốt nghiệp khi hoàn thành 01 app in-memory ổn định.</span>
+            </div>
+          </div>
+          <div class="glass-panel bonus-gift text-left">
+            <h3 style="color: var(--pink); margin-bottom: 10px;">🎁 Quà Tặng E-learning</h3>
+            <p style="font-size: 0.75em; margin-bottom: 10px;"><strong>10 Phần tự học nâng cao</strong> giúp tích hợp Full-stack:</p>
+            <ul style="font-size: 0.8em; padding-left: 15px;">
+              <li>Canva Code MVP</li>
+              <li>Stitch/Studio UX</li>
+              <li>PWA &amp; Nano Banana</li>
+              <li>Supabase DB &amp; Auth</li>
             </ul>
           </div>
-          <div class="glass-panel">
-            <h3 style="color: var(--pink); margin-bottom: 15px;">⚖️ Nguyên tắc lớp học</h3>
-            <ul>
-              <li>Bật camera, tương tác tích cực qua chatbox.</li>
-              <li><strong>Không sợ làm sai</strong>: AI viết code, bạn đóng vai trò điều khiển.</li>
-              <li>Lắp prompt qua nhiều vòng liên tiếp, không bỏ cuộc.</li>
+        </div>
+      </section>
+
+      <!-- BUỔI 1 -->
+      <section data-background-gradient="linear-gradient(to bottom right, #0a1128, #030712)">
+        <span style="font-size: 3em;">🏫 Buổi 1</span>
+        <h2 style="margin-top: 15px;">Tư Duy Vibe Coding &amp; Cursor IDE</h2>
+        <p style="color: var(--cyan); font-weight: bold;">Đặc tả yêu cầu &amp; Làm quen môi trường sinh mã nguồn</p>
+      </section>
+
+      <!-- Slide 3: Tư duy Vibe Coding -->
+      <section>
+        <h2>Tư duy Vibe Coding đúng chuẩn</h2>
+        <div class="split-screen" style="grid-template-columns: 1.05fr 0.95fr;">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">💡 Ai làm việc gì?</h3>
+            <p style="font-size: 0.8em; margin-bottom: 10px;">
+              - <strong>Con người (Kiến trúc sư)</strong>: Nêu ý tưởng, viết PRD đặc tả, lập kế hoạch, kiểm duyệt code.
+            </p>
+            <p style="font-size: 0.8em;">
+              - <strong>AI Agent (Thợ xây)</strong>: Viết code, cài đặt thư viện, sửa lỗi theo chỉ thị.
+            </p>
+            <div class="callout info" style="margin-top: 15px; padding: 8px 12px; font-size: 0.7em;">
+              <span><strong>Collins Word of the Year 2025</strong> đã gọi tên "Vibe Coding" như xu hướng công nghệ bùng nổ nhất.</span>
+            </div>
+          </div>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">🚫 Sai lầm cần tránh</h3>
+            <ul style="font-size: 0.8em; line-height: 1.45; margin-left: 20px;">
+              <li>Prompt "một phát ăn ngay" cả một app lớn.</li>
+              <li>Không viết tài liệu yêu cầu (PRD) làm AI đoán mò.</li>
+              <li>Phó mặc hoàn toàn cho AI mà không rà soát code.</li>
             </ul>
           </div>
         </div>
-        <aside class="notes">
-          Hôm nay chúng ta sẽ đi qua 3 phần chính. Chúng ta sẽ làm rõ xem thế nào là Vibe Coding đúng cách, xem tôi demo trực tiếp cách tạo một app từ con số 0, và sau đó chính các bạn sẽ tự làm sản phẩm đầu tiên của mình. Nguyên tắc lớn nhất của lớp chúng ta là: Đừng sợ làm sai!
-        </aside>
       </section>
 
-      <!-- Slide 3: Anti-patterns -->
+      <!-- Slide 3b: PRD & User Story là gì? -->
       <section>
-        <h2>Bạn đang làm sai điều gì khi dùng AI?</h2>
-        <div class="split-screen" style="grid-template-columns: 1.2fr 0.8fr;">
-          <div class="text-left">
-            <div class="glass-panel danger" style="margin-bottom: 15px;">
-              <h4 style="color: var(--red); font-weight: 700;">❌ Prompt-and-forget (Prompt rồi bỏ mặc)</h4>
-              <p style="font-size: 0.8em; margin-top: 5px;">Viết một prompt siêu dài, mong AI tạo 100% app hoàn hảo ngay vòng đầu tiên.</p>
-            </div>
-            <div class="glass-panel danger" style="margin-bottom: 15px;">
-              <h4 style="color: var(--red); font-weight: 700;">❌ Chấp nhận mù quáng (Accept All)</h4>
-              <p style="font-size: 0.8em; margin-top: 5px;">AI sinh code lỗi nhưng cứ nhắm mắt copy đè lên mà không chịu chạy thử nghiệm.</p>
-            </div>
-            <div class="glass-panel danger">
-              <h4 style="color: var(--red); font-weight: 700;">❌ Sa đà tự sửa code thủ công</h4>
-              <p style="font-size: 0.8em; margin-top: 5px;">Tự mò vào code sửa tay khi chưa hiểu, gây ra lỗi chồng lỗi và crash app.</p>
-            </div>
+        <h2>PRD &amp; User Story là gì?</h2>
+        <div class="split-screen" style="grid-template-columns: 0.95fr 1.05fr; font-size: 0.92em;">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">📄 PRD là gì?</h3>
+            <p style="font-size: 0.72em; line-height: 1.45; margin-bottom: 15px;">
+              <strong>Product Requirement Document</strong> - Tài liệu đặc tả yêu cầu: mô tả mục tiêu, các tính năng chính và cấu trúc dữ liệu của ứng dụng.
+            </p>
+            <h3 style="color: var(--pink); margin-bottom: 12px;">💬 User Story là gì?</h3>
+            <p style="font-size: 0.72em; line-height: 1.45;">
+              Mô tả tính năng từ góc nhìn người dùng cuối: <em>"Là một... tôi muốn... để..."</em>. Giúp cụ thể hóa nghiệp vụ mà không cần code.
+            </p>
           </div>
-          <div class="glass-panel text-center">
-            <span class="float" style="font-size: 4em; display: block; filter: drop-shadow(0 0 15px rgba(239, 68, 68, 0.3));">🤯</span>
-            <p style="margin-top: 15px; font-weight: 600; color: var(--red); font-size: 0.8em;">Case Study thực tế:</p>
-            <p style="font-size: 0.7em; color: var(--text-muted);">Học viên prompt viết Flappy Bird 5 trang ngay lập tức. Game lỗi import, học viên tự mò vào sửa làm hỏng sạch cấu trúc gốc.</p>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--green); margin-bottom: 12px;">💡 Ví dụ &amp; Luồng dòng chảy</h3>
+            <p style="font-size: 0.68em; line-height: 1.4; margin-bottom: 10px;">
+              <strong>Ví dụ User Story (LingoCard):</strong><br>
+              <em>"Là học viên, tôi muốn lật thẻ flashcard để xem nghĩa từ vựng."</em>
+            </p>
+            <div class="callout info" style="font-size: 0.65em; padding: 10px; line-height: 1.45;">
+              <strong>Dòng chảy Vibe Coding chuyên nghiệp:</strong><br>
+              Ý tưởng ➔ 📄 PRD (chứa các Stories) ➔ 🧱 Issue (Vertical Slice) ➔ 📐 Code.
+            </div>
           </div>
         </div>
-        <aside class="notes">
-          Rất nhiều bạn nói với tôi rằng: 'Em nhờ AI viết code nhưng nó chạy không đúng, hoặc nó sửa lỗi này lại đẻ ra lỗi khác'. Lý do phổ biến nhất là chúng ta đang làm theo kiểu 'Prompt-and-forget' - viết một câu prompt cực dài rồi mong ăn ngay. AI cũng giống như một trợ lý thực tập, nếu bạn giao việc quá dồn dập và mơ hồ, họ chắc chắn sẽ làm sai.
-        </aside>
       </section>
 
-      <!-- Slide 3b: Origin & Trend -->
+      <!-- Slide 4: PRD, to-issues & Modular Specs -->
       <section>
-        <h2>Nguồn gốc & Xu hướng: 'Vibe coding' - Từ của năm 2025</h2>
+        <h2>Đặc tả PRD &amp; Phân rã Issue</h2>
         <div class="split-screen" style="grid-template-columns: 1fr 1fr;">
           <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">👤 Người khai sinh thuật ngữ</h3>
-            <p style="font-size: 0.8em; line-height: 1.5; margin-bottom: 8px;">
-              Thuật ngữ <strong>"Vibe Coding"</strong> được đặt ra bởi <span class="highlight-cyan">Andrej Karpathy</span>, cựu giám đốc AI tại Tesla và kỹ sư sáng lập tại OpenAI.
-            </p>
-            <p style="font-size: 0.72em; color: var(--text-muted);">
-              Nó mô tả một trạng thái lập trình mới: Con người chỉ cần "vibe" (phiêu) và ra lệnh bằng ngôn ngữ tự nhiên, còn AI tự tay viết toàn bộ code.
-            </p>
-          </div>
-          <div class="glass-panel success text-left">
-            <h3 style="color: var(--green); margin-bottom: 12px;">📚 Collins Word of the Year 2025</h3>
-            <p style="font-size: 0.8em; line-height: 1.5; margin-bottom: 8px;">
-              Từ điển tiếng Anh nổi tiếng <strong>Collins</strong> đã chọn "vibe coding" làm <span class="highlight-green">Từ của năm 2025</span> (Word of the Year).
-            </p>
-            <p style="font-size: 0.72em; color: var(--text-muted);">
-              Sự bùng nổ của từ này báo hiệu bước chuyển dịch lịch sử từ việc lập trình thủ công sang điều khiển máy tính bằng ngôn ngữ tự nhiên.
-            </p>
-          </div>
-        </div>
-        <div class="callout info" style="margin-top: 15px; padding: 8px 14px; font-size: 0.65em;">
-          <span>📰 <strong>Dẫn chứng từ VnExpress:</strong> <em>"Việc chọn vibe coding làm Từ của năm phản ánh cách ngôn ngữ phát triển cùng công nghệ... cho thấy ngôn ngữ tự nhiên đang thay đổi căn bản cách chúng ta tương tác với máy tính."</em> <a href="https://vnexpress.net/vibe-coding-tro-thanh-tu-cua-nam-2025-4961135.html" target="_blank" style="color: var(--cyan); text-decoration: underline;">[Xem bài báo]</a></span>
-        </div>
-        <aside class="notes">
-          Một sự thật thú vị mà các bạn cần biết: Thuật ngữ 'Vibe Coding' do Andrej Karpathy - cựu Giám đốc AI của Tesla và là nhà sáng lập OpenAI - đặt ra. Từ điển tiếng Anh Collins danh tiếng cũng đã chọn 'Vibe Coding' là Từ của năm 2025. Báo VnExpress cũng đã có bài phân tích chi tiết về sự kiện này, cho thấy đây không chỉ là trào lưu nhất thời, mà là một bước chuyển dịch công nghệ thực sự.
-        </aside>
-      </section>
-
-      <!-- Slide 4: Definition -->
-      <section>
-        <h2>Vibe Coding là gì và không là gì?</h2>
-        <div class="split-screen">
-          <div class="glass-panel success">
-            <h3 style="color: var(--green); margin-bottom: 15px;">👉 Vibe Coding là:</h3>
-            <ul>
-              <li>Con người đóng vai trò <span class="highlight-green">Kiến trúc sư & Kiểm duyệt</span> (đưa ý tưởng, ra yêu cầu, duyệt kết quả).</li>
-              <li>AI đóng vai trò <span class="highlight-green">Người thực thi</span> (viết mã nguồn, sửa lỗi cú pháp).</li>
-              <li>Lập trình bằng ngôn ngữ tự nhiên (tiếng Việt).</li>
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">📝 PRD Phân Mảnh (Modular PRD)</h3>
+            <ul style="font-size: 0.7em; line-height: 1.45;">
+              <li>Không dồn tất cả vào một file PRD lớn dễ gây tràn ngữ cảnh.</li>
+              <li>Chia nhỏ PRD theo tính năng (ví dụ: <code>prd-auth.md</code>, <code>prd-cms.md</code>) trong thư mục <code>/docs</code>.</li>
+              <li>Tạo đặc tả tự động bằng lệnh <strong>/to-prd</strong>.</li>
             </ul>
           </div>
-          <div class="glass-panel danger">
-            <h3 style="color: var(--red); margin-bottom: 15px;">🚫 Vibe Coding KHÔNG phải:</h3>
-            <ul>
-              <li>Học viết cú pháp HTML, CSS, JS thủ công từ đầu.</li>
-              <li>Biến học viên thành lập trình viên chuyên nghiệp sau 3 buổi.</li>
-              <li>Xây dựng SaaS lớn, kết nối cơ sở dữ liệu hay deploy production ngay lập tức.</li>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--green); margin-bottom: 12px;">🧱 Phân rã Issue với /to-issues</h3>
+            <ul style="font-size: 0.7em; line-height: 1.45;">
+              <li>Sử dụng lệnh <strong>/to-issues</strong> để chia nhỏ PRD thành các lát cắt dọc (Tracer Bullets / Vertical Slices).</li>
+              <li>Mỗi issue là một phần việc nhỏ hoàn chỉnh chạy được (UI, logic, database).</li>
+              <li>Giúp AI giải quyết chính xác từng phần, tránh lỗi lan truyền.</li>
             </ul>
           </div>
         </div>
-        <aside class="notes">
-          Vậy Vibe Coding thực chất là gì? Đó là mô hình phát triển phần mềm mà con người giữ vai trò Kiến trúc sư và Người kiểm duyệt, còn AI là người viết code thực thi. Bạn giao tiếp hoàn toàn bằng ngôn ngữ tự nhiên, vẽ ra luồng chạy, còn AI lo việc cú pháp. Khóa học này không biến bạn thành lập trình viên, nhưng nó giúp bạn biết cách điều khiển AI tạo ra các công cụ cá nhân đơn giản hữu ích.
-        </aside>
       </section>
 
-      <!-- Slide 5: The 5-Step Loop -->
+      <!-- Slide 5: Cursor IDE & Ngữ cảnh -->
       <section>
-        <h2>Vòng lặp 5 bước của Vibe Coding</h2>
+        <h2>Làm chủ Cursor IDE &amp; Context @</h2>
         <div class="split-screen" style="grid-template-columns: 1.15fr 0.85fr;">
-          <div class="glass-panel text-left" style="display: flex; flex-direction: column; gap: 12px; justify-content: center;">
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge" style="margin-right: 0; min-width: 65px; text-align: center;">Bước 1</span>
-              <p style="margin: 0; font-size: 0.72em;"><strong class="highlight-cyan">Ý tưởng & Phác thảo</strong>: Thiết kế logic và wireframe thô.</p>
-            </div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge" style="margin-right: 0; min-width: 65px; text-align: center;">Bước 2</span>
-              <p style="margin: 0; font-size: 0.72em;"><strong class="highlight-cyan">Prompt khởi tạo</strong>: Lấy bản dựng đầu tiên từ AI.</p>
-            </div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge" style="margin-right: 0; min-width: 65px; text-align: center;">Bước 3</span>
-              <p style="margin: 0; font-size: 0.72em;"><strong class="highlight-cyan">Trải nghiệm thử</strong>: Chạy thử trên trình duyệt tìm điểm lỗi.</p>
-            </div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge pink" style="margin-right: 0; min-width: 65px; text-align: center;">Bước 4</span>
-              <p style="margin: 0; font-size: 0.72em;"><strong class="highlight-pink">Prompt phản hồi</strong>: Mô tả lỗi cụ thể cho AI sửa đổi.</p>
-            </div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge green" style="margin-right: 0; min-width: 65px; text-align: center;">Bước 5</span>
-              <p style="margin: 0; font-size: 0.72em;"><strong class="highlight-green">Đánh giá & Lặp lại</strong>: Duyệt code và tiếp tục tối ưu hóa.</p>
-            </div>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">⚙️ Chat Panel vs Composer</h3>
+            <ul style="font-size: 0.75em;">
+              <li><strong>Chat Panel (`Cmd+L` / `Ctrl+L`)</strong>: Dùng để hỏi đáp, giải thích lỗi, tìm hiểu code.</li>
+              <li><strong>Composer (`Cmd+I` / `Ctrl+I`)</strong>: Chế độ Agent đa file, tự động sửa và tạo mới file theo chỉ thị.</li>
+            </ul>
           </div>
           <div class="glass-panel text-left">
-            <h4 style="color: var(--yellow); margin-bottom: 8px;">🔄 Minh họa cụ thể (Habit Tracker):</h4>
-            <ul style="font-size: 0.68em; margin-left: 15px; line-height: 1.4;">
-              <li><strong>B1</strong>: Vẽ wireframe Habit Tracker ra giấy.</li>
-              <li><strong>B2</strong>: Prompt "Tạo danh sách thói quen bằng React".</li>
-              <li><strong>B3</strong>: Bấm thử nút thêm/xóa thói quen trên web.</li>
-              <li><strong>B4</strong>: Phản hồi "Nút xóa không chạy, hãy sửa."</li>
-              <li><strong>B5</strong>: Thay code mới và chạy thử lại.</li>
-            </ul>
-            <div class="callout info" style="margin-top: 15px; padding: 10px 14px; font-size: 0.7em;">
-              <span>🔄 <strong>Nguyên tắc:</strong> Không bao giờ prompt một lần là xong!</span>
+            <h3 style="color: var(--pink); margin-bottom: 12px;">🎯 Ngữ cảnh `@` tag</h3>
+            <p style="font-size: 0.75em;">Dùng thẻ `@` nạp đúng file/folder tham chiếu, tránh AI bị ảo tưởng hoặc sửa nhầm file không liên quan.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 6: Quà tặng E-learning Buổi 1 -->
+      <section>
+        <h2>🎁 Quà Tặng E-learning Buổi 1</h2>
+        <div class="split-screen">
+          <div class="glass-panel bonus-gift text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">📊 Canva Code MVP (Phần 2)</h3>
+            <p style="font-size: 0.8em;">Dựng mẫu thử nhanh (MVP) và biểu đồ cột tương tác báo cáo dữ liệu trực quan trên Canva mà không cần cài đặt môi trường code.</p>
+            <div style="font-size: 1.8em; text-align: center; margin-top: 15px;">🎨 ➔ 📊</div>
+          </div>
+          <div class="glass-panel bonus-gift text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">💻 Landing Page trên v0 (Phần 2)</h3>
+            <p style="font-size: 0.8em;">Nạp tài liệu PRD từ thư mục <code>/docs</code> vào v0 để sinh nhanh giao diện trang đích tuyệt đẹp chỉ trong vài phút.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUỔI 2 -->
+      <section data-background-gradient="linear-gradient(to bottom right, #1a0a2a, #090311)">
+        <span style="font-size: 3em;">🏫 Buổi 2</span>
+        <h2 style="margin-top: 15px;">Quy Trình 4 Lớp &amp; Sửa Lỗi</h2>
+        <p style="color: var(--cyan); font-weight: bold;">Kiểm soát chất lượng sinh mã nguồn &amp; Kỹ năng cứu hộ dự án</p>
+      </section>
+
+      <!-- Slide 7: Quy trình 6 lớp -->
+      <section>
+        <h2>Quy trình 6 Lớp bảo vệ dự án</h2>
+        <div class="flex-center">
+          <div class="glass-panel text-left" style="width: 100%; max-width: 800px; font-size: 0.9em;">
+            <h3 style="color: var(--cyan); text-align: center; margin-bottom: 15px;">🛡️ 6 Vòng bảo vệ chống crash dự án</h3>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; font-size: 0.72em;">
+              <div>
+                <p style="margin-bottom: 8px;"><strong>1. PRD/Spec</strong>: Viết yêu cầu rõ ràng, lưu tại <code>/docs/</code> (đơn lẻ hoặc phân mảnh theo tính năng).</p>
+                <p style="margin-bottom: 8px;"><strong>2. Phân rã Issue</strong>: Sử dụng <code>/to-issues</code> để chia nhỏ thành các lát cắt dọc độc lập.</p>
+                <p style="margin-bottom: 8px;"><strong>3. Wireframe (Excalidraw MCP)</strong>: Vẽ sơ đồ giao diện &amp; luồng dữ liệu trước khi code.</p>
+              </div>
+              <div>
+                <p style="margin-bottom: 8px;"><strong>4. Plan</strong>: Ép AI đề xuất kế hoạch sửa đổi các tệp cụ thể trước khi viết code.</p>
+                <p style="margin-bottom: 8px;"><strong>5. Context</strong>: Cung cấp đúng ngữ cảnh tham chiếu qua thẻ `@`.</p>
+                <p style="margin-bottom: 15px;"><strong>6. Review &amp; Iterate</strong>: Đọc và duyệt giao diện Diff cẩn thận trước khi Accept.</p>
+              </div>
             </div>
           </div>
         </div>
-        <aside class="notes">
-          Đây là quy trình cốt lõi của toàn bộ khóa học: Vòng lặp 5 bước. Hãy nhớ rằng không bao giờ có chuyện prompt một lần là xong. Một ứng dụng tốt được sinh ra qua nhiều vòng lặp liên tiếp: bạn chạy thử, phát hiện lỗi, yêu cầu AI sửa, rồi lại chạy thử. Chúng ta sẽ làm việc này lặp đi lặp lại.
-        </aside>
       </section>
 
-      <!-- Slide 6: Reference App Habit Tracker -->
+      <!-- Slide 8: CLAUDE.md -->
       <section>
-        <h2>Phân tích ý tưởng Habit Tracker thô</h2>
-        <div class="split-screen" style="grid-template-columns: 0.8fr 1.2fr;">
-          <div class="glass-panel">
-            <h3 style="margin-bottom: 12px;">📋 Giao diện thô</h3>
-            <ul style="margin-left: 20px; line-height: 1.5;">
-              <li><strong>Phần nhập</strong>: Ô input chữ + Nút "Thêm".</li>
-              <li><strong>Phần hiển thị</strong>: Danh sách thói quen dạng list.</li>
-              <li><strong>Phần tương tác</strong>: Checkbox hoàn thành, nút Xóa 🗑️.</li>
+        <h2>Bộ nhớ dài hạn CLAUDE.md</h2>
+        <div class="split-screen" style="grid-template-columns: 1.1fr 0.9fr;">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">🧠 File `CLAUDE.md` là gì?</h3>
+            <p style="font-size: 0.8em; line-height: 1.45;">Là file cấu hình đặt tại thư mục gốc, giúp AI ghi nhớ các thông tin quan trọng của dự án mỗi khi mở phiên chat mới:</p>
+            <ul style="font-size: 0.75em; margin-left: 20px;">
+              <li>Lệnh dev chạy app, lệnh build.</li>
+              <li>Quy chuẩn đặt tên, style thiết kế.</li>
+              <li>Cấu trúc các thư mục chính.</li>
             </ul>
           </div>
-          <div class="glass-panel text-left" style="display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <h3 style="color: var(--pink); margin-bottom: 12px;">🧠 Phác thảo luồng logic</h3>
-              <p style="margin-bottom: 6px;">1. Nhập thói quen ➔ Bấm Thêm ➔ Hiện thói quen bên dưới.</p>
-              <p style="margin-bottom: 6px;">2. Tích chọn checkbox ➔ Chữ tự gạch ngang thể hiện đã làm xong.</p>
-              <p style="margin-bottom: 6px;">3. Bấm Xóa ➔ Thói quen biến mất.</p>
-            </div>
-            <div class="callout warning" style="margin-top: 12px; padding: 10px 14px;">
-              <span>⚠️ <strong>Lỗi mẫu cần tránh:</strong> Không nhập gì vẫn bấm Thêm được ➔ AI tạo thói quen rỗng!</span>
-            </div>
-          </div>
-        </div>
-        <aside class="notes">
-          Để các bạn dễ hình dung, chúng ta hãy xem giao diện của Habit Tracker. Trước khi prompt, bạn phải phác thảo trong đầu hoặc ra giấy: Nó gồm những gì? Ô nhập, nút Thêm, danh sách. Bấm nút Thêm thì thói quen hiển thị ở dưới. Đây chính là bước 1 - Ý tưởng & Phác thảo.
-        </aside>
-      </section>
-
-      <!-- Slide 7: Instructor Demo 1 -->
-      <section>
-        <h2>Demo GV: Khởi tạo Pomodoro Focus</h2>
-        <div class="text-left">
-          <div class="glass-panel">
-            <h3 style="color: var(--cyan); margin-bottom: 5px;">💬 Prompt khởi tạo (Gửi Claude Web UI)</h3>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">📝 Mẫu CLAUDE.md</h3>
             <pre><code class="language-markdown" data-trim>
-            Tôi muốn làm một ứng dụng Pomodoro Timer chạy trên trình duyệt web.
-            Ứng dụng này chỉ dùng một file HTML duy nhất chứa giao diện và logic.
-            Yêu cầu: Có giao diện hiện đại tối giản (dark mode), một đồng hồ đếm
-            ngược từ 25 phút, nút Start/Pause và Reset. Hãy viết toàn bộ code
-            trong một khối duy nhất để tôi dễ copy.
+            # CLAUDE.md
+            ## Lệnh Run
+            - Chạy dev: npm run dev
+            ## Quy chuẩn Code
+            - Style: Tailwind CSS
+            - Font: Be Vietnam Pro
             </code></pre>
           </div>
-          <div class="callout success" style="margin-top: 10px; padding: 10px 14px;">
-            <span>👉 <strong>Hành động:</strong> Tạo file `index.html` ➔ Copy code ➔ Mở bằng Chrome chạy thử bản thô.</span>
-          </div>
         </div>
-        <aside class="notes">
-          Bây giờ, tôi sẽ thị phạm trực tiếp cho các bạn xem. Tôi sẽ gửi câu prompt này vào Claude Web UI. Tôi yêu cầu viết tất cả trong một file HTML duy nhất để chúng ta dễ chạy thử. Xem này, AI đã viết xong code. Tôi lưu lại thành index.html và mở lên trình duyệt. Giao diện tối giản hiện đại đã xuất hiện chỉ sau vài giây!
-        </aside>
       </section>
 
-      <!-- Slide 8: Instructor Demo 2 -->
+      <!-- Slide 9: Đọc lỗi Console & Sửa lỗi -->
       <section>
-        <h2>Demo GV: Sửa lỗi & Lặp lại</h2>
-        <div class="text-left">
-          <div class="glass-panel danger" style="margin-bottom: 10px;">
-            <h4>🔍 Bước 3: Phát hiện lỗi khi trải nghiệm thử</h4>
-            <p style="margin-top: 5px; font-size: 0.8em; line-height: 1.4;">Đồng hồ đếm ngược hết giờ (00:00) nhưng hoàn toàn im lặng, không phát âm thanh bíp và không tự chuyển sang thời gian nghỉ ngơi 5 phút.</p>
-          </div>
-          <div class="glass-panel" style="margin-bottom: 10px;">
-            <h4 style="color: var(--cyan);">💬 Bước 4: Prompt mô tả sửa lỗi</h4>
-            <pre><code class="language-markdown" data-trim>
-            Khi đồng hồ đếm ngược về 00:00, nó phải tự phát âm thanh bíp bíp
-            và tự động chuyển sang đếm ngược 5 phút nghỉ ngơi. Hãy viết lại
-            toàn bộ code HTML mới cho tôi.
-            </code></pre>
-          </div>
-          <div class="callout success" style="padding: 10px 14px;">
-            <span>👉 <strong>Bước 5:</strong> Thay code mới ➔ Reload trang web ➔ Xác nhận lỗi đã được sửa xong!</span>
-          </div>
-        </div>
-        <aside class="notes">
-          Bước 3 là trải nghiệm thực tế. Tôi thấy đồng hồ chạy về 0 nhưng im lặng và không chuyển chế độ nghỉ. Tôi thực hiện bước 4: mô tả lỗi này cho AI bằng tiếng Việt rõ ràng. Tôi copy code mới của AI, ghi đè lên file index.html, tải lại trang và lỗi đã được sửa xong. Đó chính là cách chúng ta hoàn thành một vòng lặp Vibe Coding!
-        </aside>
-      </section>
-
-      <!-- Slide 9: Practice -->
-      <section>
-        <h2>Thực hành: Sản phẩm cá nhân đầu tiên của bạn</h2>
-        <div class="split-screen" style="grid-template-columns: 1.2fr 0.8fr;">
-          <div class="glass-panel text-left">
-            <h3 style="margin-bottom: 10px;">💡 Hãy chọn 1 trong 5 ý tưởng mẫu</h3>
-            <ol>
-              <li><span class="highlight-cyan">LingoCard</span>: Flashcard học từ vựng đơn giản.</li>
-              <li><span class="highlight-cyan">Pomodoro Focus</span>: Đếm ngược thời gian làm việc.</li>
-              <li><span class="highlight-cyan">BillSplitter</span>: Tính toán chia tiền hóa đơn nhóm.</li>
-              <li><span class="highlight-cyan">MoodJournal</span>: Nhật ký lưu tâm trạng hàng ngày.</li>
-              <li><span class="highlight-cyan">QuickWeather</span>: Ứng dụng xem thời tiết giả lập.</li>
-            </ol>
-            <p style="margin-top: 15px; font-size: 0.72em; color: var(--yellow);">⚠️ Yêu cầu: Trải qua ít nhất **3 vòng lặp prompt** cải tiến giao diện/tính năng.</p>
-          </div>
-          <div class="glass-panel text-center">
-            <span style="font-size: 3em; display: block; animation: pulse 2s infinite;">⏱️</span>
-            <h2 style="font-size: 2.2em; border: none; margin: 10px 0; color: var(--pink);">30 PHÚT</h2>
-            <p style="font-size: 0.8em;">Bắt đầu thực hành trên trình duyệt!</p>
-          </div>
-        </div>
-        <aside class="notes">
-          Bây giờ đến lượt các bạn. Hãy chọn 1 trong 5 ý tưởng mẫu trên màn hình. Hãy viết prompt khởi tạo, chạy thử trên máy của mình, sau đó tìm ít nhất 1 lỗi hoặc 1 điểm chưa vừa ý để prompt yêu cầu AI cải tiến qua tối thiểu 3 vòng lặp. Tôi sẽ quan sát và hỗ trợ các bạn ngay lập tức qua khung chat.
-        </aside>
-      </section>
-
-      <!-- Slide 10: Show & Tell -->
-      <section>
-        <h2>Trình bày sản phẩm & Giải đáp</h2>
-        <div class="flex-center">
-          <div class="glass-panel" style="width: 100%; max-width: 700px; text-align: left;">
-            <h3 style="color: var(--cyan); margin-bottom: 10px; text-align: center;">🎤 Mẫu chia sẻ nhanh (1 phút/bạn)</h3>
-            <ul>
-              <li>Bạn chọn làm app nào? Mục tiêu ứng dụng là gì?</li>
-              <li>Lỗi nào bạn đã gặp khi chạy thử lần đầu?</li>
-              <li>Bạn đã viết câu prompt thế nào để AI sửa được lỗi đó?</li>
-              <li>Trình diễn kết quả chạy thực tế trên Chrome.</li>
-            </ul>
-          </div>
-          <p style="margin-top: 15px; font-size: 0.8em; color: var(--text-muted);">Giảng viên giải đáp thắc mắc, giúp sửa các lỗi chạy file HTML.</p>
-        </div>
-        <aside class="notes">
-          Thời gian thực hành đã hết. Tôi muốn mời một vài bạn chia sẻ nhanh màn hình ứng dụng của mình. Hãy nói rõ bạn đã yêu cầu AI làm gì, bạn phát hiện lỗi gì và đã lặp prompt như thế nào để sửa nó. Đây là lúc chúng ta học hỏi lẫn nhau từ những lỗi thực tế.
-        </aside>
-      </section>
-
-      <!-- Slide 11: Homework 1 -->
-      <section>
-        <h2>Bài tự luyện trong tuần & Tổng kết</h2>
-        <div class="split-screen">
-          <div class="glass-panel success" style="display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <h3 style="color: var(--green); margin-bottom: 15px;">🏠 Bài tự luyện tại nhà</h3>
-              <ul>
-                <li>Hoàn thiện ứng dụng cá nhân bạn đã chọn.</li>
-                <li>Thực hiện ít nhất 3 vòng prompt để cải tiến giao diện đẹp hơn (ví dụ: đổi tông màu, thêm hiệu ứng hover cho các nút).</li>
-                <li>Lưu thư mục chứa code để chuẩn bị cho buổi sau.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="glass-panel" style="display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <h3 style="color: var(--cyan); margin-bottom: 15px;">📌 Đọc trước cho buổi học 2</h3>
-              <p>Tìm hiểu và chuẩn bị cài đặt <strong>Cursor IDE</strong>. Đây là công cụ AI chỉnh sửa code trực tiếp mà chúng ta sẽ làm quen ở buổi sau.</p>
-            </div>
-            <span class="float" style="font-size: 2.5em; display: block; text-align: center; margin-top: 15px;">💻🚀</span>
-          </div>
-        </div>
-        <aside class="notes">
-          Chúc mừng các bạn đã hoàn thành buổi học đầu tiên! Bài tập về nhà của các bạn là tiếp tục hoàn thiện ứng dụng này, trau chuốt giao diện cho thật bắt mắt và lưu giữ thư mục code này cẩn thận. Tuần sau chúng ta sẽ nâng cấp lên một công cụ cực kỳ mạnh mẽ: Cursor IDE. Hẹn gặp lại các bạn!
-        </aside>
-      </section>
-
-      <!-- ======================================================================
-           SESSION 2 — WORKFLOW VỚI IDE (VC2)
-           ====================================================================== -->
-      
-      <!-- Slide 12: Cover Session 2 -->
-      <section data-background-gradient="linear-gradient(to bottom right, #090e2b, #03040f)">
-        <div class="flex-center">
-          <span class="float" style="font-size: 3em; margin-bottom: 20px;">💻👾🛠️</span>
-          <h1>WORKFLOW VỚI IDE</h1>
-          <h3 style="color: var(--pink); margin-top: 10px; font-weight: 600;">Làm quen Cursor, Chat Panel và Context Tag</h3>
-          <p style="margin-top: 30px; color: var(--text-muted); font-size: 0.7em;">Buổi 2: Vibe Coding cấp 2</p>
-        </div>
-        <aside class="notes">
-          Chào mừng các bạn quay lại với Buổi 2! Ở buổi 1, chúng ta đã làm quen với việc prompt trên web và chạy file đơn lẻ. Hôm nay chúng ta sẽ bước lên một mốc mới: Làm việc trực tiếp trong một thư mục dự án chuyên nghiệp bằng Cursor IDE - công cụ hỗ trợ phát triển ứng dụng tiện lợi.
-        </aside>
-      </section>
-
-      <!-- Slide 13: Homework review -->
-      <section>
-        <h2>Khởi động: Trải nghiệm tuần qua</h2>
+        <h2>Kịch bản đọc lỗi Console &amp; Sửa lỗi</h2>
         <div class="split-screen">
           <div class="glass-panel text-left">
-            <h3 style="color: var(--pink); margin-bottom: 10px;">🔍 Rào cản khi prompt trên Web</h3>
-            <ul>
-              <li>Phải copy-paste code thủ công qua lại rất mỏi tay?</li>
-              <li>Dễ copy nhầm, làm đè code cũ hỏng app?</li>
-              <li>Ứng dụng bị phình to tính năng (scope creep) khiến AI viết sai cú pháp?</li>
-            </ul>
-          </div>
-          <div class="glass-panel text-left" style="display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <h3 style="color: var(--cyan); margin-bottom: 10px;">💡 Cách xử lý hiệu quả</h3>
-              <p>Hôm nay chúng ta sẽ học cách giải quyết triệt để vấn đề trên bằng <strong>Cursor IDE</strong>. AI tự động đọc cấu trúc thư mục và sửa trực tiếp mã nguồn cho bạn.</p>
-            </div>
-            <span class="float" style="font-size: 2.5em; display: block; text-align: center; margin-top: 15px;">🛠️⚡</span>
-          </div>
-        </div>
-        <aside class="notes">
-          Trước khi học bài mới, tôi muốn dành ít phút rà soát bài tập về nhà. Có bạn nào gặp tình trạng AI sửa lỗi này lại đẻ ra lỗi khác và bị kẹt không? Lát nữa chúng ta sẽ học cách giải quyết triệt để tình huống này bằng Cursor IDE.
-        </aside>
-      </section>
-
-      <!-- Slide 14: Tools Map -->
-      <section>
-        <h2>Bản đồ công cụ Vibe Coding</h2>
-        <div class="flex-center">
-          <div class="glass-panel text-left" style="width: 100%; max-width: 800px;">
-            <p><span class="highlight-cyan">Cursor</span>: Tốt nhất để code trực tiếp trên dự án, sửa lỗi, chạy lệnh terminal.</p>
-            <p style="margin-top: 10px;"><span class="highlight-cyan">Claude (Web UI)</span>: Tốt nhất để lên ý tưởng, cấu trúc tài liệu, tư duy logic ban đầu.</p>
-            <p style="margin-top: 10px;"><span class="highlight-cyan">v0 / Lovable</span>: Tốt nhất để tạo nhanh giao diện (UI Prototype) hiện đại và đẹp mắt.</p>
-            <p style="margin-top: 10px;"><span class="highlight-cyan">GitHub Copilot</span>: Tốt nhất để tự động điền nhanh dòng code tiếp theo khi gõ tay.</p>
-          </div>
-          <div style="margin-top: 15px; font-size: 0.8em; color: var(--yellow); font-weight: 700; text-align: center;">💡 Bí quyết: Chọn đúng công cụ cho đúng việc, tránh dùng một thứ cho tất cả!</div>
-        </div>
-        <aside class="notes">
-          Hiện nay có rất nhiều công cụ AI hỗ trợ viết code. Điểm mấu chốt là bạn phải biết chọn đúng công cụ cho đúng việc. Chúng ta dùng v0 hay Lovable khi cần thiết kế giao diện cực đẹp trong 5 giây. Chúng ta dùng Claude Web để hỏi đáp lý thuyết rộng. Và chúng ta dùng Cursor khi cần làm việc trực tiếp trên các file mã nguồn của dự án.
-        </aside>
-      </section>
-
-      <!-- Slide 14b: AI Agent Real-World Map -->
-      <section>
-        <h2 style="font-size: 1.3em;">Bản đồ ứng dụng AI Agent trong thực tế</h2>
-        <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; font-size: 0.5em; text-align: left; margin-top: 15px;">
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">🩺 <strong>Healthcare</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Y tế & Triage</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">💬 <strong>Customer Service</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Hỗ trợ khách hàng</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">🛍️ <strong>Retail</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Bán lẻ & Đề xuất</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">🚚 <strong>Transportation</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Vận tải & Tối ưu lộ trình</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">💰 <strong>Finance</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Tài chính & Giao dịch</span></div>
-          
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">🎓 <strong>Education</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Giáo dục & Trợ lý học tập</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">🏭 <strong>Manufacturing</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Sản xuất & Vận hành</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">⚡ <strong>Energy</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Năng lượng & Điện lưới</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">🎬 <strong>Entertainment</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Giải trí & Sáng tạo</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">⚖️ <strong>Legal</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Pháp lý & Đọc hợp đồng</span></div>
-          
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">🏨 <strong>Hospitality</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Dịch vụ & Đặt phòng</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">🌾 <strong>Agriculture</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Nông nghiệp & Thời tiết</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">🛡️ <strong>Cybersecurity</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">An ninh mạng & Giám sát</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">🎮 <strong>Gaming</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Trò chơi & Điều khiển NPC</span></div>
-          <div class="glass-panel" style="padding: 10px; margin-bottom: 0;">📦 <strong>Supply Chain</strong><br><span style="color: var(--text-muted); font-size: 0.85em;">Chuỗi cung ứng & Kho bãi</span></div>
-        </div>
-        <div class="callout success" style="margin-top: 15px; padding: 10px 14px; font-size: 0.68em;">
-          <span>💡 <strong>Liên hệ thực tế:</strong> Các app mẫu bạn tự làm (Pomodoro, LingoCard, BillSplitter...) chính là phiên bản thu nhỏ của các hệ thống AI Agent công nghiệp này.</span>
-        </div>
-        <aside class="notes">
-          Chúng ta không chỉ học để làm các ứng dụng nhỏ. AI Agent hiện nay đang thay đổi toàn bộ các ngành công nghiệp lớn từ Y tế, Tài chính cho tới Nông nghiệp và Vận tải. Những dự án các bạn chuẩn bị làm như Pomodoro, LingoCard hay QuickWeather chính là phiên bản thu nhỏ của các Agent thuộc lĩnh vực Giáo dục, Chuỗi cung ứng hay Nông nghiệp.
-        </aside>
-      </section>
-
-      <!-- Slide 15: Why Cursor -->
-      <section>
-        <h2>Cursor IDE: Trợ lý tại chỗ</h2>
-        <div class="split-screen">
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 10px;">❌ Bất tiện khi dùng Web UI</h3>
-            <ul>
-              <li>Phải tự copy code rồi paste đè vào file thủ công.</li>
-              <li>Dễ dán sai chỗ làm hỏng logic cũ.</li>
-              <li>AI không biết dự án của bạn có những file nào.</li>
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">🔴 1. Tìm lỗi trình duyệt</h3>
+            <ul style="font-size: 0.8em;">
+              <li>Nhấp chuột phải -> Chọn **Inspect** (Kiểm tra).</li>
+              <li>Mở tab **Console** để xem thông báo màu đỏ.</li>
+              <li>Copy toàn bộ log lỗi bị crash.</li>
             </ul>
           </div>
           <div class="glass-panel text-left">
-            <h3 style="color: var(--green); margin-bottom: 10px;">✅ Sức mạnh của Cursor IDE</h3>
-            <ul>
-              <li>AI tự động sửa code trực tiếp vào file của bạn.</li>
-              <li>Đọc hiểu toàn bộ các file trong thư mục dự án.</li>
-              <li>Tự đề xuất chạy các câu lệnh trong terminal.</li>
-            </ul>
+            <h3 style="color: var(--green); margin-bottom: 12px;">💬 2. Prompt sửa lỗi</h3>
+            <p style="font-size: 0.8em; line-height: 1.45;">Dán lỗi vào Cursor chat và prompt bằng tiếng Việt:</p>
+            <div class="callout info" style="padding: 10px; margin-top: 5px; font-size: 0.7em;">
+              <span>*"Trình duyệt báo lỗi này: [dán lỗi]. Hãy giải thích nguyên nhân và sửa lại file @App.tsx."*</span>
+            </div>
           </div>
         </div>
-        <aside class="notes">
-          Tại sao chúng ta phải cài Cursor? Khi dự án có nhiều file, việc copy-paste thủ công từ Web UI vào máy tính rất mất thời gian và dễ lỗi. Cursor giúp AI đọc hiểu toàn bộ cấu trúc dự án của bạn và tự động chỉnh sửa trực tiếp vào mã nguồn. Bạn chỉ cần nhấn nút duyệt mà thôi.
-        </aside>
       </section>
 
-      <!-- Slide 16: Ask vs Agent -->
+      <!-- Slide 10: Git Rollback -->
       <section>
-        <h2>Phân biệt Ask Mode & Agent Mode</h2>
-        <div class="split-screen">
-          <div class="glass-panel">
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px;">
-              <h3 style="color: var(--cyan); margin: 0;">Ask Mode</h3>
-              <span class="badge">Hỏi đáp</span>
-            </div>
-            <ul style="margin-left: 20px;">
-              <li>Vai trò AI: <strong>Người hướng dẫn</strong>.</li>
-              <li>Hành động: Giải thích code, tìm lỗi logic, trả lời câu hỏi lý thuyết.</li>
-              <li>Tác động: <span class="highlight-cyan">KHÔNG thay đổi code trong file</span>.</li>
-            </ul>
-          </div>
-          <div class="glass-panel">
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px;">
-              <h3 style="color: var(--pink); margin: 0;">Agent Mode</h3>
-              <span class="badge pink">Thực thi</span>
-            </div>
-            <ul style="margin-left: 20px;">
-              <li>Vai trò AI: <strong>Lập trình viên thực thi</strong>.</li>
-              <li>Hành động: Tự tìm file, tự viết code, tự sửa lỗi, chạy terminal.</li>
-              <li>Tác động: <span class="highlight-pink">Chỉnh sửa trực tiếp mã nguồn</span> (chờ duyệt).</li>
-            </ul>
-          </div>
-        </div>
-        <aside class="notes">
-          Trong Chat Panel của Cursor, bạn sẽ thấy hai chế độ rất rõ ràng: Ask và Agent. Hãy nhớ: Khi nào muốn tìm hiểu nguyên nhân lỗi hoặc hỏi cách làm, hãy dùng Ask Mode. Khi nào muốn ra lệnh cho AI viết code, sửa file hay cài đặt, hãy bật Agent Mode. Dùng sai chế độ sẽ khiến dự án dễ bị xáo trộn.
-        </aside>
-      </section>
-
-      <!-- Slide 17: Context Tag -->
-      <section>
-        <h2>Context Tag (@) — Định vị ngữ cảnh</h2>
-        <div class="split-screen" style="grid-template-columns: 1.25fr 0.75fr;">
-          <div class="text-left" style="display: flex; flex-direction: column; justify-content: space-between;">
-            <div class="glass-panel" style="margin-bottom: 0;">
-              <h3 style="margin-bottom: 10px;">Gõ kí tự @ trong ô chat để chọn:</h3>
-              <ul style="margin-left: 20px;">
-                <li><span class="highlight-cyan">@Files</span>: Nạp file cụ thể cần sửa (Ví dụ: `@App.tsx`).</li>
-                <li><span class="highlight-cyan">@Folders</span>: Cho AI đọc cấu trúc một thư mục.</li>
-                <li><span class="highlight-cyan">@Web</span>: AI tìm tài liệu trực tuyến mới nhất.</li>
-              </ul>
-            </div>
-            <div class="callout info" style="margin-top: 10px; padding: 10px 14px;">
-              <span>💡 <strong>Ví dụ:</strong> "Thêm nút Reset vào `@App.tsx` bằng logic trong `@App.css`."</span>
-            </div>
-          </div>
-          <div class="glass-panel text-center" style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
-            <span class="float" style="font-size: 4em; display: block; margin-bottom: 10px;">🏷️</span>
-            <p style="font-weight: 600; font-size: 0.75em; line-height: 1.4; color: #ffffff;">Giúp AI đọc đúng file cần sửa, ngăn AI ảo tưởng tự vẽ code mới!</p>
-          </div>
-        </div>
-        <aside class="notes">
-          Để AI sửa đúng file mà không bị nhầm lẫn hay tự nghĩ ra code linh tinh, chúng ta sử dụng thẻ Context Tag bằng cách gõ ký tự @. Khi bạn nói 'Hãy sửa file này', hãy nhớ tag chính xác file đó vào chat. AI sẽ đọc đúng file được tag và đưa ra câu trả lời chuẩn xác nhất.
-        </aside>
-      </section>
-
-      <!-- Slide 18: Demo Session 2 -->
-      <section>
-        <h2>Demo GV: Khởi tạo dự án bằng Agent</h2>
-        <div class="text-left">
-          <div class="glass-panel">
-            <h3 style="color: var(--cyan); margin-bottom: 10px;">💬 Cách gọi Cursor Agent (Bật toggle Agent)</h3>
-            <pre><code class="language-markdown" data-trim>
-            Hãy khởi tạo một dự án React + TypeScript sử dụng Vite trong thư mục này.
-            Hãy chạy các lệnh cần thiết và tạo các file cấu trúc cơ bản.
-            </code></pre>
-          </div>
-          <div class="callout success" style="margin-top: 12px; padding: 10px 14px;">
-            <span>👉 <strong>Quy trình:</strong> Mở folder trống ➔ Gửi prompt ➔ Click **Approve** duyệt lệnh terminal ➔ Xem cấu trúc file được tạo tự động.</span>
-          </div>
-        </div>
-        <aside class="notes">
-          Bây giờ, tôi sẽ demo trực tiếp. Tôi mở một folder trống bằng Cursor. Tôi bật chế độ Agent và yêu cầu nó tạo dự án React bằng Vite. Nhìn xem, Agent đề xuất chạy lệnh terminal khởi tạo dự án. Tôi chỉ cần nhấn Approve. Hệ thống tự động cài đặt và tạo ra các file cấu trúc chỉ trong chốc lát.
-        </aside>
-      </section>
-
-      <!-- Slide 19: In-Memory State Principle -->
-      <section>
-        <h2>Nguyên tắc: Lưu dữ liệu tạm thời</h2>
-        <div class="split-screen">
-          <div class="glass-panel danger">
-            <h3 style="color: var(--red); margin-bottom: 15px;">❌ Không dùng LocalStorage / DB</h3>
-            <ul>
-              <li>Làm phức tạp hóa mã nguồn với cú pháp parse JSON.</li>
-              <li>Dễ sinh lỗi dữ liệu không đồng bộ.</li>
-              <li>Phân tâm khỏi logic giao diện chính.</li>
-            </ul>
-          </div>
-          <div class="glass-panel success">
-            <h3 style="color: var(--green); margin-bottom: 15px;">✅ Sử dụng React State</h3>
-            <ul>
-              <li>Dữ liệu lưu tạm thời trên bộ nhớ RAM trình duyệt.</li>
-              <li>Chấp nhận F5/Reload trang sẽ làm mất dữ liệu.</li>
-              <li>Giúp học viên tập trung 100% vào logic tương tác và prompt.</li>
-            </ul>
-          </div>
-        </div>
-        <aside class="notes">
-          Một lưu ý cực kỳ quan trọng: Trong khóa học này, chúng ta lưu dữ liệu hoàn toàn trong bộ nhớ tạm thời của React (In-Memory State). Khi bạn tải lại trang, dữ liệu sẽ mất đi. Nhiều bạn sẽ hỏi sao không dùng LocalStorage hay cơ sở dữ liệu? Câu trả lời là chúng ta muốn loại bỏ mọi phức tạp kỹ thuật để bạn tập trung cao nhất vào tư duy giao tiếp với AI. Khi đã giỏi quy trình, việc yêu cầu AI tích hợp Database ở các buổi sau sẽ rất dễ dàng.
-        </aside>
-      </section>
-
-      <!-- Slide 20: Cursor Practice 1 -->
-      <section>
-        <h2>Thực hành 1: Làm quen với Cursor</h2>
-        <div class="flex-center">
-          <div class="glass-panel text-left" style="width: 100%; max-width: 850px; display: flex; flex-direction: column; gap: 12px;">
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge" style="min-width: 75px; text-align: center;">Tác vụ 1</span>
-              <p style="margin: 0; font-size: 0.76em;"><strong>Thêm tính năng nhỏ</strong>: Thêm nút "Reset" (Dùng `@App.tsx` + Agent Mode).</p>
-            </div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge pink" style="min-width: 75px; text-align: center;">Tác vụ 2</span>
-              <p style="margin: 0; font-size: 0.76em;"><strong>Sửa lỗi logic</strong>: Bắt AI sửa logic, không cho phép thêm thói quen trùng tên.</p>
-            </div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge green" style="min-width: 75px; text-align: center;">Tác vụ 3</span>
-              <p style="margin: 0; font-size: 0.76em;"><strong>Giải thích code</strong>: Dùng <strong>Ask Mode</strong> bôi đen 1 hàm xử lý trong code, bắt AI giải thích bằng tiếng Việt.</p>
-            </div>
-          </div>
-          <div class="callout pink" style="margin-top: 15px; justify-content: center; font-size: 0.8em; font-weight: 700; width: 100%; max-width: 320px; padding: 10px 14px;">
-            <span>⏱️ <strong>Thời gian thực hiện:</strong> 20 Phút</span>
-          </div>
-        </div>
-        <aside class="notes">
-          Bây giờ các bạn hãy mở Cursor lên và thực hành 3 tình huống cơ bản này. Hãy bắt đầu từ việc thêm nút Reset, sau đó sửa logic không cho nhập trùng tên và cuối cùng dùng Ask Mode để tự học, hiểu xem AI đã viết đoạn code đó như thế nào. Tôi sẽ hỗ trợ các bạn ngay khi có câu hỏi.
-        </aside>
-      </section>
-
-      <!-- Slide 21: Cursor Practice 2 -->
-      <section>
-        <h2>Thực hành 2: Build Habit Tracker cá nhân</h2>
-        <div class="split-screen" style="grid-template-columns: 1.2fr 0.8fr;">
-          <div class="glass-panel text-left" style="display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <h3 style="margin-bottom: 12px;">📋 Yêu cầu thực hành</h3>
-              <ul style="margin-left: 20px; line-height: 1.55;">
-                <li>Mở thư mục <strong>starter-template</strong> của khóa học trong Cursor.</li>
-                <li>Bật <strong>Agent Mode</strong>, sử dụng Context Tag `@App.tsx`.</li>
-                <li>Yêu cầu giao diện: Định dạng tối giản (dark mode), bo góc mờ kính (glassmorphic style).</li>
-                <li>Kiểm tra kỹ các file AI sửa đổi trước khi bấm **Accept**.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="glass-panel text-center" style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
-            <span class="float" style="font-size: 3em; display: block; margin-bottom: 10px;">💻⚡</span>
-            <h2 style="font-size: 2.2em; border: none; margin: 10px 0; color: var(--pink); animation: pulse 2s infinite;">30 PHÚT</h2>
-            <p style="font-size: 0.8em; margin: 0; color: var(--text-muted);">Thực hành trực tiếp trên Cursor IDE!</p>
-          </div>
-        </div>
-        <aside class="notes">
-          Tiếp theo, hãy sử dụng thư mục starter-template đã được thiết lập sẵn trong máy của bạn. Hãy bật Agent Mode trong Cursor và yêu cầu AI phát triển ứng dụng Habit Tracker hoàn chỉnh của riêng bạn từ giao diện đến tính năng. Hãy chú ý xem AI chỉnh sửa file và nhớ đọc qua trước khi nhấn Accept nhé!
-        </aside>
-      </section>
-
-      <!-- Slide 22: Wrap-up Session 2 -->
-      <section>
-        <h2>Tổng kết & Bài tự luyện Buổi 2</h2>
-        <div class="split-screen">
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 15px;">🎤 Showcase sản phẩm</h3>
-            <ul style="line-height: 1.55;">
-              <li>Học viên chia sẻ màn hình sản phẩm Habit Tracker cá nhân.</li>
-              <li>Giảng viên nhận xét prompt, tư vấn duyệt code trực tiếp.</li>
-            </ul>
-          </div>
-          <div class="glass-panel success" style="display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <h3 style="color: var(--green); margin-bottom: 15px;">🏠 Bài tự luyện tại nhà</h3>
-              <ul style="line-height: 1.55;">
-                <li>Thêm trường phân loại (Category) cho thói quen (Sức khỏe, Học tập, Công việc).</li>
-                <li>Cho phép lọc danh sách theo nhóm phân loại.</li>
-                <li>Rèn luyện thói quen sử dụng tag `@Files` khi prompt.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <aside class="notes">
-          Hãy trình bày sản phẩm của bạn nào. Hãy chia sẻ cách bạn dùng Cursor để viết tính năng. Bài tập tuần này của các bạn là mở rộng thêm tính năng phân loại nhóm thói quen. Buổi tới chúng ta sẽ học cách viết đặc tả sản phẩm để build các tính năng phức tạp hơn mà không bị lỗi.
-        </aside>
-      </section>
-
-      <!-- ======================================================================
-           SESSION 3 — TƯ DUY SẢN PHẨM & WORKFLOW 4 LỚP (VC3)
-           ====================================================================== -->
-      
-      <!-- Slide 23: Cover Session 3 -->
-      <section data-background-gradient="linear-gradient(to bottom right, #1a0a20, #08030a)">
-        <div class="flex-center">
-          <span class="float" style="font-size: 3em; margin-bottom: 20px;">📋🛠️🏆</span>
-          <h1>TƯ DUY SẢN PHẨM & WORKFLOW 4 LỚP</h1>
-          <h3 style="color: var(--cyan); margin-top: 10px; font-weight: 600;">PRD, Plan Mode, CLAUDE.md và Đọc duyệt Diff code</h3>
-          <p style="margin-top: 30px; color: var(--text-muted); font-size: 0.7em;">Buổi 3: Vibe Coding cấp 3</p>
-        </div>
-        <aside class="notes">
-          Chào mừng các bạn đến với Buổi 3 - buổi cuối cùng của khóa học! Hôm nay chúng ta sẽ tìm hiểu quy trình mà các kỹ sư phần mềm đang dùng để build sản phẩm thực tế cùng AI. Chúng ta sẽ học cách lập kế hoạch trước khi code để kiểm soát mã nguồn tốt hơn.
-        </aside>
-      </section>
-
-      <!-- Slide 24: Why Workflow -->
-      <section>
-        <h2>Khi dự án phình to (Scale-up)</h2>
-        <div class="split-screen">
+        <h2>Git Rollback - Phao cứu sinh dự án</h2>
+        <div class="split-screen" style="grid-template-columns: 1.05fr 0.95fr;">
           <div class="glass-panel danger text-left">
-            <h3 style="color: var(--red); margin-bottom: 12px;">❌ Vibe tự do không quy trình</h3>
-            <ul style="margin-left: 20px; line-height: 1.5;">
-              <li>AI tự ý sửa nhiều file lung tung, gây lỗi import làm trắng trang web.</li>
-              <li>AI bị mất bộ nhớ dự án giữa các phiên chat mới.</li>
-              <li>Bấm "Accept All" mù quáng làm đè hỏng tính năng cũ đang chạy tốt.</li>
+            <h3 style="color: var(--red); margin-bottom: 12px;">🚨 Bẫy sửa lỗi (Fix Loop)</h3>
+            <p style="font-size: 0.8em;">Khi AI sửa lỗi này lại đẻ ra lỗi khác làm app hỏng nặng hơn. Nếu sửa liên tiếp quá 3 lần vẫn lỗi: <strong>HÃY DỪNG LẠI NGAY</strong>.</p>
+          </div>
+          <div class="glass-panel success text-left">
+            <h3 style="color: var(--green); margin-bottom: 12px;">🛡️ Discard Changes</h3>
+            <p style="font-size: 0.8em;">Mở tab **Source Control** trong Cursor ➔ Chọn file bị hỏng ➔ Click biểu tượng xoay ngược **Discard Changes** ➔ Đưa dự án về phiên bản chạy tốt gần nhất.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 11: Quà tặng E-learning Buổi 2 -->
+      <section>
+        <h2>🎁 Quà Tặng E-learning Buổi 2</h2>
+        <div class="split-screen">
+          <div class="glass-panel bonus-gift text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">🎨 Sơ đồ &amp; Thiết kế (Phần 3)</h3>
+            <p style="font-size: 0.74em;">- <strong>Excalidraw MCP</strong>: Ra lệnh cho AI trực tiếp vẽ wireframe và flow dữ liệu trên bảng vẽ trực quan.</p>
+            <p style="font-size: 0.74em;">- <strong>Google Stitch &amp; Studio</strong>: Thiết kế wireframe và tự động sinh code chạy được từ layout.</p>
+          </div>
+          <div class="glass-panel bonus-gift text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">📸 Nano Banana &amp; PWA (Phần 3-5)</h3>
+            <p style="font-size: 0.74em;">Tạo phân cảnh Storyboard minh họa ứng dụng, làm Banner quảng cáo, truyện tranh Comic AI và cài đặt app chạy PWA mượt trên điện thoại.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUỔI 3 -->
+      <section data-background-gradient="linear-gradient(to bottom right, #051d15, #010705)">
+        <span style="font-size: 3em;">🏫 Buổi 3</span>
+        <h2 style="margin-top: 15px;">Deploy &amp; Thuyết Trình Sản Phẩm</h2>
+        <p style="color: var(--green); font-weight: bold;">Đưa ứng dụng lên Internet &amp; Tổng kết dự án cuối khóa</p>
+      </section>
+
+      <!-- Slide 12: Deploy online -->
+      <section>
+        <h2>Deploy &amp; Publish dự án trực tuyến</h2>
+        <div class="split-screen">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">🚀 Đưa app lên Internet</h3>
+            <ul style="font-size: 0.8em;">
+              <li>Sử dụng chức năng Publish trên v0/Lovable để xuất bản ứng dụng.</li>
+              <li>Nhận đường dẫn (link) công khai chia sẻ cho người khác dùng thử.</li>
+              <li>Kiểm tra app chạy mượt mà trên môi trường trực tuyến.</li>
             </ul>
           </div>
           <div class="glass-panel success text-left">
-            <h3 style="color: var(--green); margin-bottom: 12px;">✅ Áp dụng quy trình 4 lớp</h3>
-            <ul style="margin-left: 20px; line-height: 1.5;">
-              <li>Kiểm soát chính xác AI sửa đổi những file nào.</li>
-              <li>Giữ quy định lập kế hoạch rõ ràng trước khi code.</li>
-              <li>Lưu lại quy tắc cốt lõi của dự án vào tệp bộ nhớ dài hạn.</li>
-            </ul>
+            <h3 style="color: var(--green); margin-bottom: 12px;">📱 Kiểm tra đa thiết bị</h3>
+            <p style="font-size: 0.8em; line-height: 1.45;">Mở liên kết ứng dụng trên điện thoại di động và các máy tính khác để kiểm tra khả năng hiển thị tương thích (Responsive layout).</p>
           </div>
         </div>
-        <aside class="notes">
-          Khi làm app lớn có nhiều file, nếu bạn chỉ vibe tự do mà không có quy trình, dự án sẽ nhanh chóng rơi vào trạng thái hỗn loạn. AI sẽ tự ý sửa lung tung, làm hỏng tính năng cũ. Hôm nay chúng ta sẽ giải quyết triệt để vấn đề này bằng Workflow 4 lớp.
-        </aside>
       </section>
 
-      <!-- Slide 25: The 4-Layer Workflow -->
+      <!-- Slide 13: Tích hợp Supabase Database & Auth -->
       <section>
-        <h2>Workflow 4 lớp điều khiển AI</h2>
-        <div class="flex-center">
-          <div class="glass-panel text-left" style="width: 100%; max-width: 800px; display: flex; flex-direction: column; gap: 8px;">
-            <p class="fragment" style="margin: 0;"><span class="highlight-cyan">1. PRD/Spec (Lớp Thiết kế)</span>: Viết đặc tả tính năng ngắn gọn bằng tiếng Việt trước khi code.</p>
-            <p class="fragment" style="margin: 0;"><span class="highlight-cyan">2. Kế hoạch (Lớp Plan)</span>: Ép AI đề xuất kế hoạch sửa file trước, cấm viết code ngay.</p>
-            <p class="fragment" style="margin: 0;"><span class="highlight-cyan">3. Ngữ cảnh (Lớp Context)</span>: Lưu quy ước, lệnh chạy dự án vào file bộ nhớ `CLAUDE.md`.</p>
-            <p class="fragment" style="margin: 0;"><span class="highlight-cyan">4. Kiểm duyệt (Lớp Review & Iterate)</span>: Đọc kỹ Diff màu để duyệt code, rollback nếu bị lỗi.</p>
-          </div>
-          <div class="fragment callout pink" style="margin-top: 15px; width: 100%; max-width: 800px; justify-content: center; padding: 10px 14px;">
-            <span>💡 <strong>Quy tắc Kiến trúc sư:</strong> Giữ quyền quyết định tối cao, tuyệt đối không phụ thuộc hoàn toàn vào AI!</span>
-          </div>
-        </div>
-        <aside class="notes">
-          Đây là quy trình 4 lớp. Đầu tiên bạn viết tài liệu mô tả yêu cầu tính năng (PRD). Sau đó yêu cầu AI lập kế hoạch triển khai (Plan). Tiếp theo cung cấp đúng tệp ngữ cảnh bộ nhớ dự án (Context). Và cuối cùng là so sánh, kiểm soát kỹ từng dòng code trước khi đồng ý lưu (Review & Iterate). Chúng ta sẽ đi chi tiết vào từng lớp.
-        </aside>
-      </section>
-
-      <!-- Slide 26: Layer 1 PRD -->
-      <section>
-        <h2>Lớp 1: PRD/Spec — Bản vẽ thiết kế</h2>
-        <div class="split-screen" style="grid-template-columns: 1.25fr 0.75fr;">
+        <h2>Tích hợp Supabase Database &amp; Auth</h2>
+        <div class="split-screen" style="font-size: 0.9em;">
           <div class="glass-panel text-left">
-            <h3 style="margin-bottom: 10px;">📝 File PRD-Chart.md mẫu:</h3>
-            <pre><code class="language-markdown" data-trim>
-            # PRD: Biểu đồ thống kê thói quen
-            - Mục tiêu: Hiển thị tỷ lệ hoàn thành thói quen.
-            - Giao diện: Đặt biểu đồ tròn bên dưới danh sách.
-            - Logic: Tự động cập nhật khi tích/hủy thói quen.
-            </code></pre>
+            <h3 style="color: var(--green); margin-bottom: 10px;">💾 Bước 1: Thiết lập Database</h3>
+            <ul style="font-size: 0.75em; line-height: 1.4;">
+              <li>Đăng ký tài khoản Supabase và tạo Project mới.</li>
+              <li>Mở **SQL Editor**, chạy **SQL Script** mẫu tạo bảng <code>cards</code> và các chính sách bảo mật RLS công khai.</li>
+            </ul>
           </div>
-          <div class="glass-panel text-left" style="display: flex; flex-direction: column; justify-content: center;">
-            <h3 style="color: var(--cyan); margin-bottom: 10px;">📌 Viết PRD bằng tiếng Việt:</h3>
-            <p style="margin-bottom: 6px;">1. **Mục tiêu**: Nêu rõ tính năng này giải quyết vấn đề gì.</p>
-            <p style="margin-bottom: 6px;">2. **Giao diện**: Vị trí nút bấm/biểu đồ, màu sắc, bo góc.</p>
-            <p style="margin-bottom: 0;">3. **Logic hoạt động**: Dữ liệu thay đổi ra sao. Các trường hợp đặc biệt (Edge Cases).</p>
-          </div>
-        </div>
-        <aside class="notes">
-          Lớp thứ nhất là PRD. Trước khi code bất cứ thứ gì, bạn hãy tự tạo một file text ngắn mô tả tính năng. Ví dụ bạn muốn thêm một biểu đồ thống kê thói quen, hãy viết rõ: biểu đồ hình gì, nằm ở đâu dưới danh sách, cập nhật khi nào. Khi mọi thứ rõ ràng bằng văn bản, AI sẽ hiểu chính xác và làm đúng ngay từ lần đầu tiên.
-        </aside>
-      </section>
-
-      <!-- Slide 27: Layer 2 Plan -->
-      <section>
-        <h2>Lớp 2: Lập kế hoạch trước khi code</h2>
-        <div class="text-left">
-          <div class="glass-panel">
-            <h3 style="color: var(--pink); margin-bottom: 5px;">💬 Prompt bắt AI dừng lại lập kế hoạch:</h3>
-            <pre><code class="language-markdown" data-trim>
-            Hãy đọc file @PRD-Chart.md và lập kế hoạch sửa đổi mã nguồn chi tiết.
-            Hãy chỉ liệt kê các file cần sửa đổi và giải thích logic, TUYỆT ĐỐI
-            không viết code ngay lúc này. Chờ tôi phê duyệt kế hoạch trước.
-            </code></pre>
-          </div>
-          <div class="callout success" style="margin-top: 12px; padding: 10px 14px;">
-            <span>👉 <strong>Hành động:</strong> Đọc danh sách file AI định sửa (ví dụ: `[MODIFY] App.tsx`). Xem AI có định xóa bừa bãi code cũ không. Kế hoạch chuẩn ➔ Duyệt: *"Kế hoạch tốt, hãy thực thi."*</span>
-          </div>
-        </div>
-        <aside class="notes">
-          Lớp thứ hai là Kế hoạch (Plan). Thay vì để AI tự động nhảy vào sửa code ngay, bạn hãy ép nó phải dừng lại và viết ra kế hoạch chi tiết. Bạn sẽ đọc xem nó định sửa file nào, tạo file mới nào. Nếu thấy nó định xóa file quan trọng của bạn, bạn có thể ngăn chặn ngay lập tức trước khi code bị hỏng.
-        </aside>
-      </section>
-
-      <!-- Slide 28: Layer 3 Context -->
-      <section>
-        <h2>Lớp 3: CLAUDE.md — Bộ nhớ dài hạn</h2>
-        <div class="split-screen" style="grid-template-columns: 0.85fr 1.15fr;">
-          <div class="glass-panel text-left" style="display: flex; flex-direction: column; justify-content: center;">
-            <h3 style="margin-bottom: 12px;">📁 Nội dung CLAUDE.md</h3>
-            <p style="margin-bottom: 6px;">1. **Commands**: Các lệnh dev, build (ví dụ: `npm run dev`).</p>
-            <p style="margin-bottom: 6px;">2. **Folder Structure**: Cấu trúc thư mục chính.</p>
-            <p style="margin-bottom: 0;">3. **Guidelines**: Quy tắc code (ví dụ: "Chỉ lưu in-memory React State").</p>
-          </div>
-          <div class="glass-panel text-left" style="display: flex; flex-direction: column; justify-content: center;">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">🧠 Tác dụng cốt lõi:</h3>
-            <ul style="margin-left: 20px; line-height: 1.5;">
-              <li>Được tạo ở thư mục gốc dự án.</li>
-              <li>AI của Cursor tự động đọc tệp này đầu tiên ở mỗi phiên chat mới.</li>
-              <li>Giúp AI luôn ghi nhớ các quy định, lệnh chạy của dự án mà không bị quên.</li>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 10px;">⚡ Bước 2: Cursor Composer</h3>
+            <ul style="font-size: 0.75em; line-height: 1.4;">
+              <li>Composer cài <code>@supabase/supabase-js</code> và cấu hình API Keys trong <code>.env</code>.</li>
+              <li>Prompt AI kết nối DB, chuyển đổi lưu trữ Local Storage sang DB và tích hợp Auth đăng ký/đăng nhập.</li>
             </ul>
           </div>
         </div>
-        <aside class="notes">
-          Lớp thứ ba là bộ nhớ dài hạn - file CLAUDE.md. Khi bạn tắt Cursor và mở lại vào hôm sau, AI sẽ quên sạch những gì đã thảo luận. File CLAUDE.md nằm ở thư mục gốc chứa các quy tắc thiết kế, các câu lệnh chạy ứng dụng và cấu trúc folder của bạn để AI đọc vào và nhớ ngay lập tức trạng thái của dự án.
-        </aside>
       </section>
 
-      <!-- Slide 29: Layer 4 Review -->
+      <!-- Slide 14: Thuyết trình sản phẩm -->
       <section>
-        <h2>Lớp 4: Kiểm duyệt Diff & Rollback</h2>
-        <div class="split-screen" style="grid-template-columns: 1.25fr 0.75fr;">
-          <div class="glass-panel text-left" style="display: flex; flex-direction: column; gap: 8px; justify-content: center;">
-            <h3 style="color: var(--cyan); margin-bottom: 6px;">🔍 So sánh mã nguồn (Diff) trong Cursor:</h3>
-            <p style="margin: 0;">🔴 <span style="background: rgba(239, 68, 68, 0.2); color: var(--red); padding: 1px 6px; border-radius: 4px; font-weight: 600;">Dòng màu đỏ</span>: Code cũ sắp bị AI xóa bỏ.</p>
-            <p style="margin: 0;">🟢 <span style="background: rgba(16, 185, 129, 0.2); color: var(--green); padding: 1px 6px; border-radius: 4px; font-weight: 600;">Dòng màu xanh</span>: Code mới AI chuẩn bị thêm vào.</p>
-            <div class="callout warning" style="margin-top: 8px; padding: 8px 12px; font-size: 0.68em;">
-              <span>⚠️ <strong>Quy tắc:</strong> Cuộn qua kiểm duyệt. Nếu AI lỡ tay xóa nhầm tính năng đang chạy ➔ Bấm **Reject** và bắt AI sửa lại.</span>
-            </div>
-            <div class="callout pink" style="margin-top: 4px; padding: 8px 12px; font-size: 0.68em;">
-              <span>↩️ <strong>Khôi phục code:</strong> Bấm nút **Discard Changes** (mũi tên xoay ngược) trong Git UI Panel của Cursor nếu lỡ bấm nhầm.</span>
-            </div>
+        <h2>Trình bày dự án &amp; Đọc hiểu code</h2>
+        <div class="split-screen">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">🎤 Học viên trình bày gì?</h3>
+            <ul style="font-size: 0.75em;">
+              <li><strong>Demo sản phẩm</strong>: Giới thiệu tính năng app, luồng hoạt động.</li>
+              <li><strong>Quy trình kiểm soát AI</strong>: Trình diễn tài liệu PRD, tệp CLAUDE.md và nhật ký sửa lỗi.</li>
+            </ul>
           </div>
-          <div class="glass-panel text-center" style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
-            <span class="float" style="font-size: 4em; display: block; margin-bottom: 10px;">👀</span>
-            <p style="font-weight: 600; font-size: 0.76em; line-height: 1.4; color: #ffffff;">"Đừng bao giờ nhấn Accept All mù quáng!"</p>
-          </div>
-        </div>
-        <aside class="notes">
-          Lớp cuối cùng là kiểm duyệt. Khi AI viết code xong, Cursor sẽ hiển thị mã nguồn dưới dạng so sánh Diff màu đỏ và xanh lá. Đây là bộ lọc cuối cùng của bạn. Đừng bao giờ nhắm mắt nhấn Accept All. Hãy cuộn qua từng file, xem AI có xóa nhầm chức năng cũ nào của bạn không rồi mới bấm chấp nhận.
-        </aside>
-      </section>
-
-      <!-- Slide 30: Instructor Demo Session 3 -->
-      <section>
-        <h2>Demo GV: Áp dụng quy trình 4 lớp</h2>
-        <div class="text-left">
-          <div class="glass-panel">
-            <h3 style="color: var(--cyan); margin-bottom: 10px;">🛠️ Các bước demo thêm Biểu đồ thống kê:</h3>
-            <ol style="line-height: 1.55;">
-              <li>Tạo file `PRD-Chart.md` trong thư mục dự án Habit Tracker.</li>
-              <li>Bật Cursor Agent, yêu cầu đọc PRD và lập kế hoạch sửa đổi.</li>
-              <li>Duyệt kế hoạch, cho phép AI chạy lệnh Terminal cài thư viện `recharts`.</li>
-              <li>AI viết code ➔ GV kiểm tra Diff tránh xóa nhầm hàm ➔ Nhấn **Accept**.</li>
-              <li>Chạy thử ứng dụng: Biểu đồ cập nhật tỷ lệ hoàn thành theo thời gian thực.</li>
-            </ol>
-          </div>
-        </div>
-        <aside class="notes">
-          Bây giờ, tôi sẽ demo trực tiếp toàn bộ quy trình 4 lớp này. Tôi muốn app Habit Tracker của tôi hiển thị một biểu đồ thống kê tỷ lệ hoàn thành thói quen hôm nay. Tôi viết PRD ngắn, yêu cầu Agent lập kế hoạch, chỉ duyệt cho cài thư viện Recharts và sửa đúng file HabitTracker.tsx. Nhìn xem, biểu đồ hình tròn tuyệt đẹp đã xuất hiện và tự động thay đổi mỗi khi tôi tích thói quen!
-        </aside>
-      </section>
-
-      <!-- Slide 31: Session 3 Practice -->
-      <section>
-        <h2>Thực hành: Áp dụng quy trình 4 lớp</h2>
-        <div class="split-screen" style="grid-template-columns: 1.25fr 0.75fr;">
-          <div class="glass-panel text-left" style="display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <h3 style="margin-bottom: 12px;">📋 Các bước thực hành</h3>
-              <ul style="margin-left: 20px; line-height: 1.55;">
-                <li>Viết PRD ngắn cho tính năng mới (ví dụ: Thêm ghi chú nhanh thói quen).</li>
-                <li>Bắt AI lập kế hoạch sửa đổi, tuyệt đối không code ngay.</li>
-                <li>Đọc kỹ kế hoạch và duyệt.</li>
-                <li>Duyệt màn hình so sánh Diff trước khi nhấn Accept.</li>
-                <li>Tạo file `CLAUDE.md` cho dự án của bạn.</li>
-              </ul>
-            </div>
-          </div>
-          <div class="glass-panel text-center" style="display: flex; flex-direction: column; justify-content: center; align-items: center;">
-            <span class="float" style="font-size: 3em; display: block; margin-bottom: 10px;">🔥</span>
-            <h2 style="font-size: 2.2em; border: none; margin: 10px 0; color: var(--pink); animation: pulse 2s infinite;">30 PHÚT</h2>
-            <p style="font-size: 0.8em; margin: 0; color: var(--text-muted);">Thực hành quy trình 4 lớp kiểm soát AI!</p>
-          </div>
-        </div>
-        <aside class="notes">
-          Đến lượt các bạn thực hành quy trình chuyên nghiệp này. Hãy viết một PRD ngắn cho tính năng bạn muốn thêm vào ứng dụng Habit Tracker của mình. Yêu cầu AI lập kế hoạch trước rồi mới thực thi. Cuối cùng, hãy khởi tạo file CLAUDE.md để dự án có bộ nhớ dài hạn. Tôi sẽ hỗ trợ các bạn ngay tại chỗ.
-        </aside>
-      </section>
-
-      <!-- Slide 32: Final Graduation -->
-      <section data-background-gradient="linear-gradient(to bottom right, #25091a, #0c0308)">
-        <h2>Tổng kết khóa học Vibe Coding 101</h2>
-        <div class="flex-center">
-          <span class="float" style="font-size: 3.5em; margin-bottom: 10px;">🏆🎉✨</span>
-          <div class="glass-panel success" style="width: 100%; max-width: 650px; text-align: left;">
-            <h3 style="color: var(--green); text-align: center; margin-bottom: 12px;">🎓 Các kết quả học viên đạt được:</h3>
-            <ul style="line-height: 1.5;">
-              <li>Hiểu bản chất Vibe Coding & Vòng lặp 5 bước.</li>
-              <li>Biết cách dùng Cursor IDE ở mức cơ bản (Ask/Agent Mode, Context Tag).</li>
-              <li>Hiểu và áp dụng quy trình 4 lớp (PRD, Plan, CLAUDE.md, Review).</li>
-              <li>Tự phát triển được tối thiểu 1 ứng dụng tiện ích cá nhân đơn giản.</li>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">🔍 Giảng viên đánh giá gì?</h3>
+            <ul style="font-size: 0.75em;">
+              <li>Khả năng giải thích cấu trúc code do AI sinh ra.</li>
+              <li>Thói quen rà soát Diff và kỹ năng rollback khi lỗi.</li>
+              <li>Không đánh giá cú pháp code viết tay.</li>
             </ul>
           </div>
         </div>
-        <aside class="notes">
-          Chúc mừng tất cả các bạn đã hoàn thành xuất sắc các sản phẩm cá nhân của mình! Từ chỗ chưa biết một dòng code nào, các bạn đã tự tin điều khiển AI, viết PRD, duyệt kế hoạch và kiểm soát mã nguồn để tạo ra các app chạy mượt mà. Đây là thành quả vô cùng tự hào của các bạn!
-        </aside>
       </section>
 
-      <!-- Slide 33: Advanced Path -->
+      <!-- Slide 15: Quà tặng E-learning Buổi 3 -->
       <section>
-        <h2>Lộ trình tự học nâng cao</h2>
-        <div class="flex-center">
-          <div class="glass-panel text-left" style="width: 100%; max-width: 850px; display: flex; flex-direction: column; gap: 12px;">
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge" style="min-width: 75px; text-align: center;">Mốc 1</span>
-              <p style="margin: 0; font-size: 0.76em;"><strong>Git & GitHub cơ bản</strong>: Để lưu trữ mã nguồn trực tuyến và quản lý lịch sử chỉnh sửa.</p>
-            </div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge pink" style="min-width: 75px; text-align: center;">Mốc 2</span>
-              <p style="margin: 0; font-size: 0.76em;"><strong>Deploy lên Internet</strong>: Đưa ứng dụng lên mạng miễn phí qua Vercel/Netlify để gửi link chia sẻ.</p>
-            </div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge green" style="min-width: 75px; text-align: center;">Mốc 3</span>
-              <p style="margin: 0; font-size: 0.76em;"><strong>Hiểu cơ bản CSS / Tailwind</strong>: Tự chỉnh sửa màu sắc, giao diện tinh tế hơn.</p>
-            </div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="badge yellow" style="min-width: 75px; text-align: center;">Mốc 4</span>
-              <p style="margin: 0; font-size: 0.76em;"><strong>Nâng cao kỹ năng viết PRD</strong>: Thiết kế cấu trúc các hệ thống ứng dụng lớn và phức tạp hơn.</p>
+        <h2>🎁 Quà Tặng E-learning Buổi 3</h2>
+        <div class="split-screen" style="grid-template-columns: 1.05fr 0.95fr;">
+          <div class="glass-panel bonus-gift text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">📸 Mẹo Clone Theme Thiết Kế</h3>
+            <p style="font-size: 0.75em; line-height: 1.4;">Chụp ảnh màn hình giao diện Notion/Linktree bất kỳ ➔ Tải lên v0 ➔ Prompt AI tái lập giao diện và bố cục chỉ trong vài giây.</p>
+          </div>
+          <div class="glass-panel bonus-gift text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">🌐 Custom Domain &amp; SEO</h3>
+            <p style="font-size: 0.75em; line-height: 1.45;">Cấu hình trỏ tên miền riêng cho app và tối ưu hóa SEO để ứng dụng dễ dàng được tìm kiếm trên Google.</p>
+            <div class="callout success" style="margin-top: 8px; padding: 6px; font-size: 0.65em;">
+              <span>🏆 Đạt chứng nhận loại <strong>Xuất Sắc</strong> khi hoàn thiện Supabase DB &amp; Auth!</span>
             </div>
           </div>
-          <p class="float" style="margin-top: 15px; font-size: 0.9em; color: var(--cyan); font-weight: 700;">🚀 Cảm ơn các bạn đã tham gia khóa học Vibe Coding 101!</p>
         </div>
-        <aside class="notes">
-          Khóa học 3 buổi đã khép lại, nhưng hành trình Vibe Coding của các bạn chỉ mới bắt đầu. Để đưa sản phẩm cá nhân lên internet chạy thực tế, các bạn hãy tiếp tục tự học theo lộ trình: học Git cơ bản để lưu code, học cách deploy lên Vercel/Netlify miễn phí, học thêm một chút CSS để tùy biến giao diện và nâng cao kỹ năng viết PRD. Cảm ơn các bạn rất nhiều và chúc các bạn luôn giữ vững ngọn lửa đam mê sáng tạo cùng AI!
-        </aside>
+      </section>
+
+      <!-- Slide 16: Tổng kết & Tốt nghiệp -->
+      <section data-background-gradient="linear-gradient(to bottom right, #100b26, #04020a)">
+        <h2>Tiêu chuẩn Tốt Nghiệp Vibe Coding 101</h2>
+        <div class="split-screen" style="grid-template-columns: 1fr 1fr;">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--green); margin-bottom: 10px;">✅ Loại ĐẠT (Standard)</h3>
+            <ul style="font-size: 0.7em; line-height: 1.4;">
+              <li>01 hoặc nhiều tài liệu PRD sinh bằng kỹ năng /to-prd (lưu tại thư mục <span class="highlight-green">/docs</span>).</li>
+              <li>Phân rã PRD thành các issue nhỏ bằng kỹ năng /to-issues.</li>
+              <li>01 App in-memory hoạt động tốt trên Frontend (Pomodoro, Habit Tracker, LingoCard...).</li>
+              <li>Sản phẩm đã deploy online.</li>
+              <li>Hiểu cách dùng CLAUDE.md &amp; Git rollback.</li>
+            </ul>
+          </div>
+          <div class="glass-panel text-left" style="border-color: rgba(245, 158, 11, 0.3);">
+            <h3 style="color: var(--yellow); margin-bottom: 10px;">🌟 Loại XUẤT SẮC (Excellence)</h3>
+            <p style="font-size: 0.7em; margin-bottom: 5px;">Đầy đủ các tiêu chuẩn loại Đạt, đồng thời hoàn thành bài Lab E-learning nâng cao:</p>
+            <ul style="font-size: 0.68em; line-height: 1.4; padding-left: 15px;">
+              <li>Tích hợp Supabase Database lưu dữ liệu CMS.</li>
+              <li>Tích hợp Supabase Auth đăng nhập bảo mật.</li>
+              <li>Cấu hình tên miền cá nhân (custom domain).</li>
+              <li>Ấn phẩm Storyboard/Ads từ Nano Banana.</li>
+            </ul>
+          </div>
+        </div>
       </section>
 
     </div>
   </div>
 
-  <!-- Reveal.js JavaScript and plugins -->
+  <!-- Reveal.js Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/reveal.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/reveal.js@4/plugin/notes/notes.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4/plugin/markdown/markdown.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/reveal.js@4/plugin/highlight/highlight.js"></script>
   <script>
-    // Khởi tạo Reveal.js với các thiết lập tối ưu
+    // Initialize Reveal.js
     Reveal.initialize({
       hash: true,
       slideNumber: 'c/t',
-      controls: true,
-      progress: true,
-      keyboard: true,
-      overview: true,
-      center: true,
-      touch: true,
-      
-      // Cấu hình kích thước slide chuẩn
-      width: 1150,
-      height: 850,
-      margin: 0.04,
-      minScale: 0.2,
-      maxScale: 2.0,
-
-      // Cấu hình hiệu ứng chuyển slide
-      transition: 'slide', // none/fade/slide/convex/concave/zoom
-      transitionSpeed: 'default',
-
-      // Tích hợp plugins cho code syntax và kịch bản giảng viên (notes)
-      plugins: [ RevealHighlight, RevealNotes ]
+      transition: 'slide',
+      plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
     });
   </script>
 </body>

@@ -1,65 +1,86 @@
 # TRANG TRA CỨU NHANH (STUDENT CHEAT SHEET) — VIBE CODING 101
 
-Tài liệu bỏ túi giúp bạn tra cứu nhanh các phím tắt, mẫu prompt và nguyên tắc cốt lõi khi thực hành Vibe Coding cùng AI. Hãy mở sẵn tệp này trên màn hình khi làm bài tập!
+Tài liệu bỏ túi giúp bạn tra cứu nhanh các phím tắt, mẫu prompt và nguyên tắc cốt lõi khi thực hành Vibe Coding phối hợp bộ công cụ **AI Agent Squad**.
 
 ---
 
-## ⌨️ 1. BẢNG PHÍM TẮT CURSOR IDE THÔNG DỤNG
+## ⌨️ 1. BẢNG PHÍM TẮT CURSOR IDE CỐT LÕI
 
-| Thao tác | Phím tắt trên macOS | Phím tắt trên Windows/Linux | Tác dụng |
+| Thao tác | Phím tắt macOS | Phím tắt Windows/Linux | Tác dụng |
 | :--- | :--- | :--- | :--- |
-| **Mở Chat Panel** | `Cmd + L` | `Ctrl + L` | Mở khung chat với AI bên phải màn hình để hỏi hoặc code. |
-| **Inline Edit (Sửa trực tiếp)** | `Cmd + K` | `Ctrl + K` | Bôi đen đoạn code cần sửa và nhấn tổ hợp phím để AI sửa ngay tại dòng đó. |
-| **Nạp Context (Ngữ cảnh)** | Gõ `@` | Gõ `@` | Tag tên file, folder hoặc web để AI đọc dữ liệu chính xác. |
-| **Chuyển chế độ Ask/Agent** | `Cmd + .` | `Ctrl + .` | Toggle nhanh giữa chế độ Ask (Hỏi đáp) và Agent (Tự động chạy/sửa). |
-| **Xem toàn bộ file dự án** | `Cmd + P` | `Ctrl + P` | Tìm kiếm và mở nhanh các file trong dự án bằng cách gõ tên. |
+| **Mở Chat Panel** | `Cmd + L` | `Ctrl + L` | Khung chat với AI bên phải để hỏi đáp hoặc viết code. |
+| **Sửa code tại dòng** | `Cmd + K` | `Ctrl + K` | Bôi đen đoạn code cần sửa và yêu cầu AI sửa trực tiếp. |
+| **Mở Composer** | `Cmd + I` | `Ctrl + I` | Khung Agent Mode thông minh sửa đổi đồng loạt nhiều file. |
+| **Nạp Context (Ngữ cảnh)** | Gõ `@` trong chat | Gõ `@` trong chat | Tag nhanh tệp tin (`@Files`), thư mục (`@Folders`), trang web (`@Web`). |
+| **Mở File nhanh** | `Cmd + P` | `Ctrl + P` | Tìm kiếm và mở nhanh các file trong dự án bằng cách gõ tên. |
+| **Đọc lỗi Console** | `Cmd + Option + I` | `Ctrl + Shift + I` | Mở tab Inspect F12 của Chrome, chọn tab **Console** xem lỗi đỏ. |
 
 ---
 
-## 🔄 2. SƠ ĐỒ VÒNG LẶP 5 BƯỚC (QUY TRÌNH PROMPT)
+## 💬 2. MẪU PROMPT CỐT LÕI (COPY & PASTE)
 
-Khi làm một tính năng hay sửa lỗi, hãy lặp lại vòng tròn sau:
+### 📝 Lớp 1: Khởi tạo PRD (Sử dụng kỹ năng `/to-prd` từ `mattpocock/skills`)
+> Gõ lệnh `/to-prd` vào khung chat AI sau khi đã thảo luận xong ý tưởng thô của bạn:
+> *"Tôi muốn làm một ứng dụng [Tên ứng dụng]. Hãy hỗ trợ tôi chuyển đổi ý tưởng thô và bối cảnh trao đổi hiện tại thành tài liệu đặc tả yêu cầu sản phẩm (PRD) chi tiết."*
+> *(Sau khi Agent sinh xong, file PRD sẽ tự động được viết và lưu vào thư mục `/docs/`, có thể là `/docs/PRD.md` hoặc chia nhỏ theo tính năng như `/docs/prd-auth.md`)*
 
-```
-[Bước 1: Ý TƯỞNG] ──> [Bước 2: PROMPT ĐẦU TIÊN] ──> [Bước 3: TRẢI NGHIỆM THỬ]
-      ^                                                      │
-      │                                                      v
-[Bước 5: DUYỆT / HOÀN THÀNH] <── [Bước 4: PROMPT SỬA LỖI] ◄───┘
-```
+### 🧱 Lớp 2: Phân rã thành các Issue nhỏ (Sử dụng kỹ năng `/to-issues` từ `mattpocock/skills`)
+> Gõ lệnh `/to-issues` trong khung chat sau khi đã chốt tài liệu PRD:
+> *"Hãy đọc các tài liệu PRD của tôi tại thư mục `@docs` và dùng kỹ năng /to-issues để phân tách thành các issue độc lập, dạng lát cắt dọc (Tracer Bullets) có tiêu chí Acceptance Criteria chi tiết cho từng phần."*
 
-1. **Ý tưởng**: Xác định giao diện có gì, nút bấm gì, bấm vào thì ra cái gì.
-2. **Prompt đầu tiên**: Mô tả cho AI sinh ra bản dựng thô đầu tiên.
-3. **Trải nghiệm thử**: Tự tay click, nhập thử trên web để tìm điểm lỗi/điểm chưa đẹp.
-4. **Prompt sửa lỗi**: Chỉ ra điểm chưa đúng (hoặc dán lỗi console) để AI sửa từng chút một.
-5. **Duyệt**: Thấy chạy đúng như ý $\rightarrow$ Chuyển sang tính năng tiếp theo.
+### 📐 Lớp 3: Vẽ phác thảo giao diện & Luồng đi (Sử dụng Excalidraw MCP)
+> *"Hãy sử dụng công cụ Excalidraw MCP để vẽ phác thảo cấu trúc giao diện (Wireframe) cho màn hình chính của ứng dụng [Tên app], tương ứng với Issue [tên issue]..."*
+> hoặc:
+> *"Hãy dùng Excalidraw MCP vẽ sơ đồ luồng dữ liệu di chuyển từ Form nhập liệu của người dùng, đi qua Local Storage và hiển thị ngược lại lên giao diện (User Flow Diagram) để tôi dễ hình dung."*
 
----
+### 📋 Lớp 4: Lập kế hoạch (Gửi Cursor Composer / v0 / Lovable)
+> *"Hãy đọc các tài liệu đặc tả PRD và danh sách issue trong thư mục `@docs` này và lập kế hoạch sửa đổi (Implementation Plan) chi tiết cho [tên issue/tính năng]. Hãy liệt kê các file sẽ tạo mới, các file cần chỉnh sửa và các thay đổi logic. TUYỆT ĐỐI không viết code ngay. Chờ tôi duyệt."*
 
-## 💬 3. MẪU PROMPT CHUẨN (COPY & PASTE)
+### 💾 Lớp 5: Tích hợp Local Storage lưu trữ (Gửi Cursor Composer)
+> *"Hãy sửa logic lưu trữ dữ liệu trong `@App.tsx`. Chuyển đổi từ React State thông thường sang lưu dữ liệu vào Local Storage của trình duyệt, để khi người dùng nhấn F5 reload trang, toàn bộ thông tin đã nhập vẫn được giữ nguyên."*
 
-### ✍️ Lớp 1: Khởi tạo & Viết Đặc tả (PRD)
-Dùng khi bạn có ý tưởng nhưng chưa biết bắt đầu thế nào:
-> *"Tôi muốn làm một ứng dụng `[Tên ứng dụng, ví dụ: Nhật ký tâm trạng]`. Chức năng chính gồm: `[Chức năng 1, ví dụ: Chọn emoji]` và `[Chức năng 2, ví dụ: Viết ghi chú]`. Hãy viết cho tôi một bản mô tả PRD ngắn gọn bằng tiếng Việt dưới dạng Markdown và đề xuất cấu trúc giao diện phù hợp."*
-
-### 📋 Lớp 2: Lập kế hoạch (Plan Mode)
-Luôn yêu cầu AI lên kế hoạch trước khi code (tránh AI tự ý sửa phá cấu trúc):
-> *"Hãy đọc file `@PRD.md` này và lập kế hoạch (Implementation Plan) chi tiết. Hãy chỉ ra bạn định sửa những file nào và thêm những component nào. **Chờ tôi duyệt kế hoạch, không được tự ý sửa file ngay**."*
-
-### 📁 Lớp 3: Nạp Context (Cung cấp ngữ cảnh)
-Khi muốn AI chỉnh sửa hoặc tham chiếu một file cụ thể:
-> *"Hãy đọc file `@App.tsx` và `@index.css` để hiểu cấu trúc hiện tại. Sau đó, chèn thêm nút Reset dữ liệu vào ngay bên dưới nút Submit. Hãy giữ nguyên các class CSS glassmorphism có sẵn."*
-
-### 🛠️ Lớp 4: Sửa lỗi (Fixing Bug)
-Khi chạy thử bị lỗi màn hình trắng hoặc nút bấm không hoạt động:
-> *"Ứng dụng đang gặp lỗi: `[Mô tả lỗi, ví dụ: Nút Reset bấm vào không reset được số đếm về 0]`. Đây là thông báo lỗi trên Console trình duyệt: `[Dán dòng chữ màu đỏ ở F12 Console vào đây]`. Hãy đọc các file liên quan và sửa lại logic này."*
+### 🛠️ Lớp 6: Gỡ lỗi Console (Gửi Cursor Chat - Ask Mode)
+> *"Trình duyệt báo lỗi màu đỏ này trong Inspect Console: [dán lỗi]. Hãy đọc file `@App.tsx` và giải thích nguyên nhân gây ra lỗi, sau đó đề xuất phương án sửa lỗi."*
 
 ---
 
-## 🏆 4. BA NGUYÊN TẮC VÀNG ĐỂ VIBE THÀNH CÔNG
+## 🏆 3. BA NGUYÊN TẮC VÀNG ĐỂ VIBE THÀNH CÔNG
 
-* **Nguyên tắc 1: Không chấp nhận mù quáng (Đọc Diff trước khi Accept)**
-  Khi AI viết code xong, luôn bấm vào để xem phần code thay đổi (màu xanh/đỏ). Nếu AI lỡ tay xóa mất tính năng cũ $\rightarrow$ Nhấn nút **Reject (Từ chối)** ngay và bắt đầu prompt lại yêu cầu AI bảo toàn code cũ.
-* **Nguyên tắc 2: Nút "Hủy thay đổi" (Git Discard) là cứu cánh**
-  Nếu AI sửa lòng vòng làm ứng dụng lỗi nặng hơn lúc đầu $\rightarrow$ Hãy mở tab **Source Control (biểu tượng nhánh cây bên trái)** và bấm nút **Discard Changes (Mũi tên xoay ngược)** ở các file bị hỏng để đưa dự án về trạng thái chạy được gần nhất. Không cố gắng prompt tiếp trên code đã nát.
-* **Nguyên tắc 3: Dữ liệu tạm thời (In-memory State) là bạn tốt**
-  Hãy nhớ rằng dữ liệu sẽ mất khi bạn tải lại trang (reload). Đừng cố cài đặt Database hay lưu file phức tạp. Tập trung 100% vào việc hoàn thiện logic giao diện và các nút bấm tương tác.
+### 🌟 Nguyên tắc 1: Không bao giờ bấm "Accept All" mù quáng
+AI rất giỏi phác thảo cấu trúc lớn nhưng hay mắc các lỗi chi tiết ngớ ngẩn (viết sai tên biến, sai định dạng dữ liệu). Luôn cuộn qua màn hình so sánh **Diff** của Cursor để xem các dòng chữ màu đỏ (code cũ bị xóa) và xanh lá (code mới thêm) trước khi bấm **Accept**.
+
+### 🌟 Nguyên tắc 2: Rollback (Khôi phục) là phao cứu sinh
+Khi AI đi vào vòng lặp lỗi (sửa lỗi này đẻ ra lỗi khác làm crash ứng dụng):
+*   **Trong Cursor**: Vào tab **Source Control** (bên trái), di chuột vào các file bị lỗi và nhấn nút mũi tên xoay ngược (**Discard Changes**) để đưa code về trạng thái hoạt động tốt gần nhất.
+*   **Trong v0 / Lovable**: Sử dụng tính năng **History / Versions** trên giao diện web để revert (khôi phục) về bản dựng chạy tốt trước đó.
+*   *Tuyệt đối không cố gắng prompt sửa tiếp trên đống code đã bị hỏng.*
+
+### 🌟 Nguyên tắc 3: Lựa chọn đúng AI Agent cho đúng việc
+Không bắt một công cụ làm tất cả. Hãy nhớ bản đồ phối hợp: Kỹ năng `/to-prd` viết đặc tả ➔ Kỹ năng `/to-issues` phân rã thành các issue nhỏ dạng lát cắt dọc ➔ Excalidraw MCP vẽ phác thảo ➔ v0/Lovable dựng giao diện nhanh ➔ Cursor lập trình logic chi tiết.
+
+---
+
+## 📙 4. PHỤ LỤC: PROMPT NÂNG CAO CHO QUÀ TẶNG E-LEARNING (Tự học Supabase)
+
+### 🗄️ Mẫu prompt kết nối database Supabase (Gửi Cursor Composer)
+> *"Hãy đọc file `@App.tsx` và `@.env`. Hãy cài đặt thư viện `@supabase/supabase-js` thông qua terminal của Cursor. Viết logic kết nối ứng dụng với dự án Supabase dựa trên URL và Anon Key trong `.env`, sau đó chuyển đổi logic lưu dữ liệu từ Local Storage sang lưu dữ liệu lâu dài vào database Supabase."*
+
+### 🔐 Mẫu prompt khắc phục lỗi bảo mật Supabase RLS (Gửi Cursor / Ask Mode)
+> *"Khi thực hiện ghi dữ liệu, console trình duyệt báo lỗi `403 Forbidden` từ API Supabase. Hãy giải thích nguyên nhân và hướng dẫn tôi cách kiểm tra policy hoặc tắt RLS trên Supabase console."*
+
+---
+
+## 🤖 5. PHƯƠNG PHÁP PROMPT NÂNG CAO (Lấy cảm hứng từ cộng đồng AI toàn cầu)
+
+### 🧐 Kỹ thuật "Grill-Me" (Lấy cảm hứng từ `mattpocock/skills`)
+Trước khi bắt đầu sửa đổi một tính năng lớn hoặc phức tạp, hãy sử dụng prompt này để bắt AI đóng vai trò kỹ sư phỏng vấn ngược lại bạn nhằm làm rõ nghiệp vụ:
+> *"Tôi muốn xây dựng tính năng [tên tính năng]. Hãy đóng vai trò là một Kỹ sư phần mềm cao cấp, sử dụng kỹ thuật 'Grill-me' để hỏi tôi một loạt câu hỏi nhằm làm rõ các điểm mơ hồ về mặt logic, nghiệp vụ và giao diện. Hãy hỏi từng câu một và TUYỆT ĐỐI không viết code ngay cho đến khi tôi trả lời hết các câu hỏi của bạn."*
+
+### 🧱 Cấu trúc prompt chịu lực (Load-bearing Prompts - Lấy cảm hứng từ `nidhinjs/prompt-master`)
+Tránh các prompt quá ngắn hoặc mơ hồ dẫn đến AI sinh code sai gây lãng phí token/credits. Hãy thiết kế prompt theo cấu trúc 4 phần chuẩn:
+1.  **Role (Vai trò)**: *"Bạn là một chuyên gia lập trình Frontend..."*
+2.  **Context (Ngữ cảnh)**: *"Tôi đang phát triển dự án React. Hãy tham chiếu file `@App.tsx` và tài liệu PRD tại `@docs/PRD.md`..."*
+3.  **Objective & Constraints (Mục tiêu & Ràng buộc)**: *"Hãy tích hợp thêm tính năng lọc từ đã thuộc... Lưu ý không được làm thay đổi cấu trúc của Local Storage hiện tại..."*
+4.  **Output Format (Định dạng đầu ra)**: *"Chỉ hiển thị vùng code cần thay đổi dưới dạng Diff hoặc khối code hoàn chỉnh, kèm giải thích ngắn."*
+
+

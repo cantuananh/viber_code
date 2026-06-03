@@ -1,137 +1,92 @@
-# VIBE CODING 101: TỪ Ý TƯỞNG ĐẾN SẢN PHẨM CÙNG AI
+# VIBE CODING 101: TẠO AI APP KHÔNG CẦN BIẾT LẬP TRÌNH
 
-Chào mừng bạn đến với khóa học **Vibe Coding 101**. Khóa học này không tập trung vào việc dạy bạn viết từng dòng code (HTML, CSS, JS) hay quản lý hạ tầng phức tạp (Git, Deploy, Databases). Thay vào đó, khóa học trang bị cho bạn **quy trình và tư duy làm việc chuyên nghiệp với AI** để tự tin biến ý tưởng thành sản phẩm thực tế.
-
----
-
-## 🎯 LEARNING OUTCOMES ROADMAP
-
-### VC1 – Từ ý tưởng đến sản phẩm đầu tiên
-Sau buổi học này, học viên có thể:
-* **Hiểu bản chất**: Phân biệt được Vibe Coding là gì và các hiểu lầm/anti-pattern phổ biến.
-* **Quy trình chuẩn**: Nắm vững và áp dụng vòng lặp 5 bước của Vibe Coding vào thực tế.
-* **Sản phẩm đầu tiên**: Tự tay tạo ra và hoàn thiện sản phẩm cá nhân đầu tiên.
-* **Lặp prompt**: Biết cách dẫn dắt AI cải tiến sản phẩm qua nhiều vòng prompt liên tiếp thay vì chỉ prompt một lần.
-
-### VC2 – Workflow chuyên nghiệp với IDE
-Sau buổi học này, học viên có thể:
-* **Định vị hiệu quả**: Biết rõ khi nào Vibe Coding hiệu quả, khi nào gặp khó khăn và rủi ro.
-* **Bản đồ công cụ**: Phân biệt vai trò của các công cụ AI phổ biến (Cursor, Claude, v0, Lovable...).
-* **Làm chủ Cursor**: Thành thạo các tính năng cốt lõi của Cursor (Chat Panel, Agent Mode, Context Tag).
-* **Ask vs Agent**: Phân biệt và áp dụng đúng lúc hai chế độ Ask Mode và Agent Mode.
-* **Xây dựng ứng dụng**: Tạo được một công cụ hỗ trợ công việc (Productivity Tool) đơn giản.
-
-### VC3 – Tư duy sản phẩm & Workflow 4 lớp
-Sau buổi học này, học viên có thể:
-* **Quy trình 4 lớp**: Thấu hiểu và thực hành workflow 4 lớp chuyên nghiệp (PRD/Spec, Plan, Context, Review & Iterate).
-* **Thiết lập đặc tả**: Viết được tài liệu mô tả sản phẩm (PRD) ngắn gọn, súc tích.
-* **Quản lý dự án**: Biết sử dụng Plan Mode và tạo file cấu hình dự án (`CLAUDE.md` hoặc `Cursor Rules`) để làm bộ nhớ dài hạn.
-* **Kiểm soát chất lượng**: Biết cách đọc hiểu, đánh giá và review plan/code do AI sinh ra trước khi chấp nhận.
-* **Định hướng tương lai**: Hiểu rõ lộ trình nâng cấp kỹ năng tiếp theo để đi từ "sản phẩm cá nhân" lên "sản phẩm thực tế".
+Chào mừng bạn đến với khóa học **Vibe Coding 101: Build Your First AI App**. Khóa học này được thiết kế nhằm trang bị cho bạn **tư duy sản phẩm và quy trình phối hợp các công cụ AI (AI Agent Squad)** để tự tay xây dựng, vận hành và đưa ứng dụng thực tế lên Internet mà không cần kỹ năng lập trình chuyên sâu.
 
 ---
 
-## 📅 LESSON PLAN OVERVIEW
+## 🎯 LỘ TRÌNH NĂNG LỰC CỐT LÕI (Core Outcomes - 3 Buổi Trực Tiếp)
 
-| Buổi | Chủ đề | Loại hoạt động | Mô tả chi tiết |
-| :---: | :--- | :---: | :--- |
-| **1** | Bạn đang làm sai điều gì? | **INTRO** | Chỉ ra những hiểu lầm và anti-pattern phổ biến khi mới bắt đầu Vibe Coding. |
-| **1** | Vibe Coding là gì? | **A1** | Định nghĩa Vibe Coding và chi tiết vòng lặp 5 bước. |
-| **1** | Demo build sản phẩm | **A2** | Giảng viên thị phạm quy trình prompt tốt và cách lặp 5 bước trực tiếp. |
-| **1** | Thực hành sản phẩm đầu tiên | **B1** | Học viên tự chọn ý tưởng và build sản phẩm cá nhân đầu tiên. |
-| **1** | Trình bày sản phẩm | **PROJECT** | Chia sẻ nhanh, nhận phản hồi, giải đáp thắc mắc và cải tiến sản phẩm. |
-| **2** | Bản đồ Vibe Coding & Công cụ | **A1** | Phân tích ưu/nhược điểm và vai trò của từng công cụ AI phổ biến. |
-| **2** | Demo Cursor nâng cao | **A2** | Giảng viên hướng dẫn Chat Panel, Agent/Ask Mode và Context Tag trong Cursor. |
-| **2** | Thực hành cơ bản với Cursor | **B1** | Thực hành 3 tình huống căn bản: Thêm tính năng, sửa lỗi, giải thích code. |
-| **2** | Build Productivity Tool | **PROJECT** | Tự tay phát triển một công cụ hỗ trợ công việc cá nhân có ghi nhớ thông tin. |
-| **2** | Trình bày sản phẩm & Review | **REVIEW** | Trình bày công cụ, tối ưu hóa workflow và sửa lỗi cùng AI. |
-| **3** | Workflow 4 lớp chuyên nghiệp | **A1** | Tìm hiểu quy trình 4 lớp: PRD $\rightarrow$ Plan $\rightarrow$ Context $\rightarrow$ Review & Iterate. |
-| **3** | Demo quy trình 4 lớp | **A2** | So sánh chất lượng code & cấu trúc dự án khi làm theo quy trình và làm tự do. |
-| **3** | Áp dụng vào dự án | **B1** | Thực hành viết PRD ngắn, tạo `CLAUDE.md`/`Cursor Rules` và dùng Plan Mode. |
-| **3** | Trình bày sản phẩm | **PROJECT** | Trình diễn sản phẩm hoàn thiện theo quy trình 4 lớp. |
-| **3** | Q&A và lộ trình tiếp theo | **FINAL** | Giải đáp thắc mắc và định hướng lộ trình nâng cấp kỹ năng dài hạn. |
+Khóa học trực tiếp/online 3 buổi (mỗi buổi 2 giờ) tập trung hoàn toàn vào việc xây dựng năng lực cốt lõi để bạn làm chủ Cursor IDE, quy trình kiểm soát AI và tạo ra sản phẩm hoàn chỉnh:
 
----
-
-## 📝 LEARNING OUTCOMES CHI TIẾT
-
-### 🟩 VC1: Từ ý tưởng đến sản phẩm đầu tiên
-
-#### 🧠 Understanding
-* **Bản chất Vibe Coding**: Vibe Coding là sự kết hợp giữa tư duy thiết kế hệ thống và khả năng dẫn dắt AI, không phải là việc phó mặc hoàn toàn cho AI viết code.
-* **Anti-patterns**: Nhận diện các lỗi phổ biến như prompt một lần rồi thôi, chấp nhận code lỗi lặp đi lặp lại, hoặc sa đà vào sửa lỗi thủ công.
-* **Vòng lặp 5 bước**:
-  1. Ý tưởng & Phác thảo sơ bộ
-  2. Prompting & Tạo bản dựng đầu tiên
-  3. Trải nghiệm & Tìm điểm chưa tốt
-  4. Prompt phản hồi chi tiết cho AI
-  5. Đánh giá kết quả & Tiếp tục lặp
-
-#### 🛠️ Practical Output
-* Hoàn thành **01 sản phẩm cá nhân đầu tiên** có giao diện trực quan và chạy được.
-* Trải qua ít nhất **03 vòng lặp prompt cải tiến** dựa trên trải nghiệm thực tế trong buổi học.
+*   **Buổi 1: Tư duy Vibe Coding & Làm chủ Cursor IDE cơ bản**
+    *   **Hiểu bản chất**: Nhận diện triết lý Vibe Coding (Con người chỉ đạo, AI thực thi) và tránh các lỗi prompt sai cách.
+    *   **Tài liệu PRD**: Tự động sinh tài liệu yêu cầu sản phẩm (PRD) trong dự án bằng kỹ năng `/to-prd` (từ bộ công cụ **mattpocock/skills**).
+    *   **Thực hành Cursor**: Sử dụng Chat, Composer (`Cmd + I`), hiểu phím tắt, rèn luyện kỹ năng nạp ngữ cảnh (`@Files`, `@Web`).
+    *   **Sản phẩm**: Khởi tạo cấu trúc dự án Frontend đầu tiên bằng prompt.
+*   **Buổi 2: Phát triển Tính năng & Quy trình Kiểm soát 4 Lớp**
+    *   **Quy trình 4 lớp**: Áp dụng triệt để PRD/Spec ➔ Kế hoạch (Plan Mode) ➔ Ngữ cảnh (Context) ➔ Kiểm duyệt (Review Diff).
+    *   **Quản lý bộ nhớ**: Tự viết và cập nhật tệp tin `CLAUDE.md` để duy trì ngữ cảnh dài hạn cho AI.
+    *   **Cứu hộ mã nguồn**: Sử dụng Git UI (Discard Changes) trong Cursor để khôi phục nhanh khi code bị hỏng.
+    *   **Sản phẩm**: Hoàn thiện logic ứng dụng chạy trên trình duyệt (In-memory State/Local Storage).
+*   **Buổi 3: Deploy & Tích hợp Supabase Database & Auth**
+    *   **Supabase Cloud**: Khởi tạo project Supabase, chạy SQL Script ăn sẵn để cấu hình cấu trúc bảng dữ liệu nhanh chóng.
+    *   **Tích hợp React & Supabase**: Dùng Cursor Composer kết nối ứng dụng React với cơ sở dữ liệu Supabase, thực hiện lưu trữ dữ liệu thật (CRUD) và thiết lập đăng nhập bảo mật qua Supabase Auth.
+    *   **Publish sản phẩm**: Deploy thành công ứng dụng cá nhân chạy trực tuyến (sử dụng Local Storage cho Loại ĐẠT, kết nối Supabase thành công cho Loại XUẤT SẮC).
+    *   **E-learning bổ trợ**: Xem thêm Phần 10 để nắm vững "Mẹo nhân bản thiết kế (Clone Theme)" qua ảnh chụp màn hình.
 
 ---
 
-### 🟨 VC2: Workflow chuyên nghiệp với IDE
+## 🎁 QUÀ TẶNG BỔ TRỢ: BẢN ĐỒ TỰ HỌC E-LEARNING (10 Phần Nâng Cao)
 
-#### 🧠 Understanding
-* **Bản đồ Công cụ**: Biết rõ thế mạnh của từng công cụ để phối hợp nhịp nhàng:
-  * **Cursor**: Tốt cho việc code trực tiếp trên dự án, sửa lỗi, và cấu trúc thư mục.
-  * **Claude (Web UI)**: Tốt cho việc lên ý tưởng, giải quyết thuật toán khó và viết tài liệu.
-  * **v0 / Lovable**: Tốt cho việc tạo nhanh giao diện (UI/UX prototype) cực đẹp.
-* **Chế độ Ask vs Agent**:
-  * **Ask Mode**: Hỏi đáp, giải thích code, đưa ra giải pháp (phù hợp khi cần hiểu).
-  * **Agent Mode**: AI chủ động đọc file, chỉnh sửa file, chạy terminal (phù hợp khi thực thi nhanh).
-* **Context Tag**: Biết cách sử dụng `@Files`, `@Folders`, `@Web` để cung cấp đúng ngữ cảnh, tránh AI bị "ảo tưởng".
+Đi kèm với khóa học là **Khóa học E-learning 10 phần bài bản** (47 bài học chi tiết) của Coachio Academy - một món quà đặc biệt giúp bạn tự học nâng cao năng lực full-stack, tích hợp database và sáng tạo nghệ thuật AI:
 
-#### 🛠️ Practical Output
-* Làm chủ **Cursor IDE** cơ bản (cài đặt, cấu hình, tương tác với AI).
-* Xây dựng thành công **01 Productivity Tool** hỗ trợ quản lý công việc hoặc học tập hàng ngày.
-* Thực hiện thành thạo việc nạp ngữ cảnh (Context) chính xác cho Cursor khi sửa lỗi.
+```mermaid
+graph TD
+    B1[Buổi 1 trên lớp] -->|Tự học bổ trợ| P12[Phần 1 - 2: Tư duy PRD, Canva Code & LP v0]
+    B2[Buổi 2 trên lớp] -->|Tự học bổ trợ| P35[Phần 3 - 5: Google Stitch/Studio, PWA & Nano Banana]
+    B3[Buổi 3 trên lớp] -->|Tự học bổ trợ| P610[Phần 6 - 10: Backend/API, Supabase Database & Auth, Custom Domain]
+```
 
----
-
-### 🟦 VC3: Tư duy sản phẩm & Workflow 4 lớp
-
-#### 🧠 Understanding
-* **Workflow 4 lớp**:
-  1. **PRD/Spec (Lớp Thiết kế)**: Viết rõ yêu cầu tính năng bằng tiếng Việt đơn giản trước khi code.
-  2. **Plan (Lớp Kế hoạch)**: Sử dụng Plan Mode để AI lập sơ đồ các file cần thay đổi trước khi viết code thực tế.
-  3. **Context (Lớp Ngữ cảnh)**: Tạo và duy trì bộ nhớ dài hạn của dự án qua file `CLAUDE.md` hoặc `.cursorrules`.
-  4. **Review & Iterate (Lớp Kiểm soát)**: Đọc hiểu và phê duyệt từng thay đổi nhỏ thay vì nhấn "Accept All".
-* **Lộ trình nâng cấp**: Cách chuyển đổi từ các project cá nhân đơn giản sang cấu trúc dự án thực tế có thể mở rộng.
-
-#### 🛠️ Practical Output
-* Viết **01 bản PRD ngắn gọn** cho một tính năng cụ thể.
-* Khởi tạo thành công file **`CLAUDE.md` / `Cursor Rules`** chuẩn cho dự án cá nhân.
-* Áp dụng trọn vẹn quy trình 4 lớp để phát triển thêm tính năng mới cho dự án hiện có.
+### Chi tiết 10 phần E-learning bổ trợ:
+1.  **Phần 1**: Tư duy, Tổng quan, Giới thiệu Case Study Quy trình phát triển phần mềm (9 bài).
+2.  **Phần 2**: Từ No-Code đến Vibe Coding (Canva Code MVP, kỹ năng /to-prd, Landing Page v0) (11 bài).
+3.  **Phần 3**: Kỹ năng Prompting Vibe Code, Thiết kế UX/UI bằng Google Stitch & Studio, tạo PWA di động (7 bài).
+4.  **Phần 4-5**: Quy trình tạo tool AI với Nano Banana kết hợp Vibe Code (Storyboard, Banner Ads, Comic AI) (5 bài).
+5.  **Phần 6**: Nhập môn các khái niệm lập trình cơ bản (Website vs Web App, Frontend & Backend, API) (3 bài).
+6.  **Phần 7**: Thực hành dự án - Tạo PRD, thiết kế Landing Page & Mini CMS (In-memory/Client-side) (4 bài).
+7.  **Phần 8**: (Nâng cao) Thiết kế & Cấu hình Database Supabase, Auth Đăng nhập (3 bài).
+8.  **Phần 9**: (Nâng cao) Vibe Code kết nối Database Supabase, đồng bộ dữ liệu CMS (3 bài).
+9.  **Phần 10**: (Nâng cao) Publish sản phẩm, Cấu hình tên miền & Mẹo clone theme thiết kế (2 bài).
 
 ---
 
-## 🏆 FINAL ASSESSMENT (Tiêu chuẩn hoàn thành khóa học)
+## 🏆 TIÊU CHUẨN HOÀN THÀNH KHÓA HỌC (Assessment)
 
-Học viên được công nhận hoàn thành khóa học khi đáp ứng đầy đủ các tiêu chí sau:
+Học viên được đánh giá năng lực dựa trên sản phẩm thực tế:
 
-- [ ] **Sản phẩm thực tế**: Tự xây dựng được ít nhất **01 sản phẩm cá nhân** hoạt động ổn định.
-- [ ] **Làm chủ quy trình**: Chứng minh được việc áp dụng **vòng lặp 5 bước** và **workflow 4 lớp** trong suốt quá trình làm bài.
-- [ ] **Làm chủ công cụ**: Sử dụng thành thạo **Cursor** ở mức cơ bản, phân biệt và phối hợp tốt giữa **Ask Mode** và **Agent Mode**.
-- [ ] **Tài liệu hóa dự án**: Viết được **PRD ngắn** và thiết lập được **file ngữ cảnh (`CLAUDE.md` hoặc `.cursorrules`)** cho dự án của mình.
-- [ ] **Tư duy phản biện**: Biết cách đọc, phản biện kế hoạch phát triển (plan) của AI trước khi cho phép AI thực thi code.
+*   **Yêu cầu bắt buộc để tốt nghiệp (Outcomes khóa 3 buổi):**
+    *   [ ] **PRD ngắn gọn**: Có tài liệu PRD mô tả tính năng của app được chuẩn hóa qua kỹ năng `/to-prd` (lưu trữ trong thư mục `/docs/` dưới dạng file đơn hoặc chia nhỏ theo tính năng).
+    *   [ ] **Phân rã Issue**: Thực hiện phân tách PRD thành ít nhất 3 issue độc lập bằng kỹ năng `/to-issues` để AI triển khai theo từng lát cắt dọc.
+    *   [ ] **Sản phẩm cốt lõi chạy ổn định**: 01 ứng dụng Web App tương tác (Habit Tracker, Pomodoro, LingoCard...) chạy trên Frontend (In-memory hoặc Local Storage) hoàn chỉnh, không bị crash.
+    *   [ ] **Kỹ năng kiểm soát**: Trình bày được quy trình lặp prompt, quản lý ngữ cảnh qua `@` tag, đọc Diff và cứu hộ code bằng Git Rollback khi lỗi.
+    *   [ ] **Publish online**: Deploy app thành công trên môi trường chạy trực tuyến của v0/Lovable hoặc hosting.
+
+*   **Điều kiện công nhận Xuất sắc (Bonus Credit từ khóa E-learning):**
+    *   [ ] **Tích hợp Database Supabase**: Kết nối CMS Frontend với cơ sở dữ liệu Supabase, thực hiện CRUD dữ liệu và đăng nhập admin bảo mật bằng Supabase Auth.
+    *   [ ] **Custom Domain**: Cấu hình tên miền riêng cho sản phẩm.
+    *   [ ] **Nghệ thuật AI & Thiết kế**: Sử dụng hình ảnh/phân cảnh từ Nano Banana, sơ đồ phác thảo từ Excalidraw MCP hoặc bản vẽ Google Stitch bổ trợ cho sản phẩm.
 
 ---
 
-## 📂 TÀI LIỆU HỖ TRỢ GIẢNG DẠY
+## 📂 HƯỚNG DẪN TRA CỨU TÀI LIỆU DỰ ÁN
 
-Để phục vụ công tác giảng dạy, các tài liệu sau đã được chuẩn bị đầy đủ trong dự án:
+*   **Giáo trình nhập môn**: [beginner_lesson.md](file:///Users/wanbi/Vibe-Coding-101/beginner_lesson.md) (Quy trình 4 lớp, phím tắt, 10 sự thật vàng).
+*   **Cẩm nang học viên**: [student_handbook.md](file:///Users/wanbi/Vibe-Coding-101/student_handbook.md) (Hướng dẫn thực hành chi tiết theo 3 buổi học và các Lab e-learning bổ trợ).
+*   **Hướng dẫn giảng dạy**: [teacher_notes.md](file:///Users/wanbi/Vibe-Coding-101/teacher_notes.md) (Giáo án đứng lớp 3 buổi, kịch bản hỗ trợ, cách giao bài e-learning).
+*   **Đánh giá đầu vào**: [placement_test.md](file:///Users/wanbi/Vibe-Coding-101/placement_test.md) & [placement_guide.md](file:///Users/wanbi/Vibe-Coding-101/placement_guide.md).
+*   **Bài thi cuối khóa**: [final_quiz.md](file:///Users/wanbi/Vibe-Coding-101/final_quiz.md) (12 câu hỏi trắc nghiệm cốt lõi + 3 câu hỏi bonus).
+*   **Rubric chấm điểm**: [grading_rubric.md](file:///Users/wanbi/Vibe-Coding-101/grading_rubric.md) & [assessment_rubric.md](file:///Users/wanbi/Vibe-Coding-101/assessment_rubric.md) (Chia rõ điểm cốt lõi và điểm thưởng).
+*   **Bảng kiểm dự án**: [project_ideas_checklist.md](file:///Users/wanbi/Vibe-Coding-101/project_ideas_checklist.md) (Checklist tính năng cho dự án in-memory và nâng cao).
+*   **Trang tra cứu nhanh**: [student_cheat_sheet.md](file:///Users/wanbi/Vibe-Coding-101/student_cheat_sheet.md).
+*   **Slide bài giảng**: [slide_outlines.md](file:///Users/wanbi/Vibe-Coding-101/slide_outlines.md) & [slides.html](file:///Users/wanbi/Vibe-Coding-101/slides.html).
 
-* **Hướng dẫn dành cho giảng viên**: [teacher_notes.md](file:///Users/wanbi/Vibe-Coding-101/teacher_notes.md) (Chứa kịch bản lên lớp chi tiết, nội dung demo và các lỗi mô phỏng để giảng dạy).
-* **Đánh giá đầu vào**: [placement_test.md](file:///Users/wanbi/Vibe-Coding-101/placement_test.md) (Bản khảo sát 5 câu hỏi đánh giá kỹ năng máy tính và mức độ làm quen AI).
-* **Ý tưởng & Bảng kiểm sản phẩm**: [project_ideas_checklist.md](file:///Users/wanbi/Vibe-Coding-101/project_ideas_checklist.md) (Gợi ý 5 ý tưởng app mẫu chuẩn hóa và checklist tự kiểm tra chất lượng cho học viên).
-* **Tiêu chí chấm điểm sản phẩm**: [grading_rubric.md](file:///Users/wanbi/Vibe-Coding-101/grading_rubric.md) (Bảng tiêu chí chấm điểm và phiếu đánh giá mẫu Đạt/Khá/Giỏi cuối khóa).
+---
 
-* **Trang tra cứu cho học viên**: [student_cheat_sheet.md](file:///Users/wanbi/Vibe-Coding-101/student_cheat_sheet.md) (Tra cứu nhanh phím tắt Cursor, mẫu Prompt và 3 nguyên tắc vàng).
-* **Dự án mẫu khởi đầu (React + Vite)**: [starter-template/](file:///Users/wanbi/Vibe-Coding-101/starter-template/) (Mẫu dự án có sẵn cấu hình và giao diện glassmorphism tối giản).
-* **AI Agent Skill**: [SKILL.md](file:///Users/wanbi/Vibe-Coding-101/.agents/skills/vibe-coding/SKILL.md) (Hướng dẫn quy trình Vibe Coding chuẩn hóa cho AI Agent).
+## 🌐 TÀI NGUYÊN THAM KHẢO TOÀN CẦU
 
-
+Khóa học được xây dựng có chọn lọc và tích hợp các phương pháp, tư duy từ các dự án mã nguồn mở và cộng đồng lớn:
+*   [Datawhale Easy-Vibe](https://github.com/datawhalechina/easy-vibe) - Giáo trình Vibe Coding mã nguồn mở lớn nhất thế giới.
+*   [Matt Pocock Skills](https://github.com/mattpocock/skills) - Khung kỷ luật kỹ thuật và Agent Skills chuyên nghiệp.
+*   [HKUDS DeepTutor](https://github.com/HKUDS/DeepTutor) - Khung trợ lý học tập cá nhân hóa hệ thống đa tác nhân (Multi-Agent).
+*   [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) - Thiết kế các "load-bearing prompts" chịu lực tối ưu hóa token.
+*   [OpenSpec](https://openspec.dev/) & [GitHub Spec-kit](https://github.com/github/spec-kit) - Các bộ tiêu chuẩn và CLI quản lý vòng đời phát triển đặc tả (Spec-Driven Development) chuyên nghiệp.
