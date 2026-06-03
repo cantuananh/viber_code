@@ -7,7 +7,7 @@
 
   <!-- Reveal.js CSS -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/reveal.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/theme/black.css" id="theme">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/theme/white.css" id="theme">
   
   <!-- Highlight.js theme for code syntax highlighting -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4/plugin/highlight/monokai.css">
@@ -15,49 +15,60 @@
   <!-- Google Fonts for Vietnamese Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;700;800&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;700;800&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
 
   <!-- Custom Presentation Styles -->
   <style>
     :root {
-      --bg-gradient: radial-gradient(circle at center, #181530 0%, #060412 100%);
-      --cyan: #00eeff;
-      --pink: #ff007f;
-      --green: #10b981;
-      --yellow: #f59e0b;
-      --red: #ef4444;
-      --glass-bg: rgba(20, 18, 42, 0.65);
-      --glass-border: rgba(255, 255, 255, 0.1);
-      --text-muted: #9ca3af;
+      /* Background CodeGym light theme */
+      --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #eef2f6 100%);
+      
+      /* CodeGym brand colors */
+      --color-primary: #272882;    /* Xanh dương đậm chủ đạo */
+      --color-accent: #f15a29;     /* Cam CodeGym */
+      
+      /* Semantic colors for light mode mapping */
+      --cyan: #272882;             
+      --pink: #f15a29;             
+      --green: #10b981;            
+      --yellow: #f59e0b;           
+      --red: #ef4444;              
+      
+      /* Glassmorphism settings for light mode */
+      --glass-bg: rgba(255, 255, 255, 0.75);
+      --glass-border: rgba(39, 40, 130, 0.12);
+      --text-main: #1e293b;        
+      --text-muted: #475569;       
+      
+      --font-main: 'Be Vietnam Pro', sans-serif;
+      --font-code: 'Fira Code', monospace;
     }
 
     .reveal {
-      font-family: 'Be Vietnam Pro', 'Inter', sans-serif !important;
+      font-family: var(--font-main) !important;
       background: var(--bg-gradient);
-      color: #f3f4f6;
+      color: var(--text-main);
     }
 
     /* Heading Styles */
     .reveal h1, .reveal h2, .reveal h3, .reveal h4, .reveal h5, .reveal h6 {
-      font-family: 'Be Vietnam Pro', sans-serif;
+      font-family: var(--font-main);
       text-transform: none;
       font-weight: 800;
       letter-spacing: -0.03em;
-      text-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      text-shadow: none;
     }
 
     .reveal h1 {
       font-size: 2.2em;
-      background: linear-gradient(135deg, #ffffff 40%, var(--cyan) 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      color: var(--color-primary);
       margin-bottom: 20px;
       line-height: 1.2;
     }
 
     .reveal h2 {
       font-size: 1.45em;
-      color: #ffffff;
+      color: var(--color-primary);
       margin-bottom: 25px;
       font-weight: 800;
       position: relative;
@@ -72,20 +83,20 @@
       transform: translateX(-50%);
       width: 60px;
       height: 4px;
-      background: linear-gradient(90deg, var(--cyan), var(--pink));
+      background: linear-gradient(90deg, var(--color-accent), var(--color-primary));
       border-radius: 2px;
     }
 
     .reveal h3 {
       font-size: 1.05em;
-      color: var(--cyan);
+      color: var(--color-primary);
       margin-bottom: 12px;
       font-weight: 700;
     }
 
     .reveal h4 {
       font-size: 0.9em;
-      color: #ffffff;
+      color: var(--color-primary);
       margin-bottom: 6px;
       font-weight: 700;
     }
@@ -94,7 +105,7 @@
     .split-screen {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 20px;
+      gap: 35px;
       align-items: stretch;
       text-align: left;
       margin-top: 10px;
@@ -106,54 +117,45 @@
       -webkit-backdrop-filter: blur(12px) saturate(180%);
       border: 1px solid var(--glass-border);
       border-radius: 16px;
-      padding: 18px 24px;
-      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      padding: 24px 36px;
+      box-shadow: 0 8px 32px 0 rgba(39, 40, 130, 0.05);
       margin-bottom: 10px;
       transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
     }
 
     .glass-panel:hover {
       transform: translateY(-2px);
-      box-shadow: 0 12px 40px rgba(0, 238, 255, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.15);
-      border-color: rgba(0, 238, 255, 0.25);
-    }
-
-    .glass-panel.bonus-gift {
-      border-color: rgba(255, 0, 127, 0.3);
-      background: rgba(45, 15, 30, 0.65);
-    }
-    .glass-panel.bonus-gift:hover {
-      box-shadow: 0 12px 40px rgba(255, 0, 127, 0.2);
-      border-color: rgba(255, 0, 127, 0.5);
+      box-shadow: 0 12px 40px rgba(39, 40, 130, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      border-color: rgba(39, 40, 130, 0.25);
     }
 
     .glass-panel.danger {
       border-color: rgba(239, 68, 68, 0.25);
-      background: rgba(45, 15, 25, 0.65);
+      background: rgba(254, 242, 242, 0.75);
     }
     .glass-panel.danger:hover {
-      box-shadow: 0 12px 40px rgba(239, 68, 68, 0.12);
+      box-shadow: 0 12px 40px rgba(239, 68, 68, 0.1);
       border-color: rgba(239, 68, 68, 0.4);
     }
 
     .glass-panel.success {
       border-color: rgba(16, 185, 129, 0.25);
-      background: rgba(15, 45, 25, 0.65);
+      background: rgba(240, 253, 250, 0.75);
     }
     .glass-panel.success:hover {
-      box-shadow: 0 12px 40px rgba(16, 185, 129, 0.12);
+      box-shadow: 0 12px 40px rgba(16, 185, 129, 0.1);
       border-color: rgba(16, 185, 129, 0.4);
     }
 
     /* Text & Badges */
     .reveal p {
-      font-size: 0.74em;
-      line-height: 1.5;
-      color: #e5e7eb;
+      font-size: 0.76em;
+      line-height: 1.8;
+      color: var(--text-main);
     }
 
-    .highlight-cyan { color: var(--cyan); font-weight: 700; }
-    .highlight-pink { color: var(--pink); font-weight: 700; }
+    .highlight-cyan { color: var(--color-primary); font-weight: 700; }
+    .highlight-pink { color: var(--color-accent); font-weight: 700; }
     .highlight-green { color: var(--green); font-weight: 700; }
     .highlight-yellow { color: var(--yellow); font-weight: 700; }
 
@@ -162,9 +164,9 @@
       font-weight: 800;
       padding: 3px 8px;
       border-radius: 6px;
-      background: rgba(0, 238, 255, 0.12);
-      color: var(--cyan);
-      border: 1px solid rgba(0, 238, 255, 0.25);
+      background: rgba(39, 40, 130, 0.08);
+      color: var(--color-primary);
+      border: 1px solid rgba(39, 40, 130, 0.2);
       vertical-align: middle;
       display: inline-block;
       margin-right: 8px;
@@ -172,34 +174,34 @@
       text-transform: uppercase;
     }
     .badge.pink {
-      background: rgba(255, 0, 127, 0.12);
-      color: var(--pink);
-      border-color: rgba(255, 0, 127, 0.25);
+      background: rgba(241, 90, 41, 0.08);
+      color: var(--color-accent);
+      border-color: rgba(241, 90, 41, 0.2);
     }
     .badge.green {
-      background: rgba(16, 185, 129, 0.12);
+      background: rgba(16, 185, 129, 0.08);
       color: var(--green);
-      border-color: rgba(16, 185, 129, 0.25);
+      border-color: rgba(16, 185, 129, 0.2);
     }
     .badge.yellow {
-      background: rgba(245, 158, 11, 0.12);
+      background: rgba(245, 158, 11, 0.08);
       color: var(--yellow);
-      border-color: rgba(245, 158, 11, 0.25);
+      border-color: rgba(245, 158, 11, 0.2);
     }
 
     /* Lists */
     .reveal ul, .reveal ol {
-      font-size: 0.74em;
-      line-height: 1.5;
-      color: #e5e7eb;
-      margin-left: 25px;
+      font-size: 0.76em;
+      line-height: 1.8;
+      color: var(--text-main);
+      margin-left: 30px;
     }
 
     .reveal li {
-      margin-bottom: 8px;
+      margin-bottom: 14px;
     }
     .reveal li strong {
-      color: #ffffff;
+      color: var(--color-primary);
     }
 
     /* Callout Box Style */
@@ -214,53 +216,88 @@
       align-items: center;
       gap: 12px;
       border-left: 4px solid;
-      background: rgba(255, 255, 255, 0.03);
+      background: rgba(255, 255, 255, 0.6);
     }
     .callout.warning {
-      background: rgba(245, 158, 11, 0.08);
+      background: rgba(254, 243, 199, 0.6);
       border-color: var(--yellow);
-      color: #ffd8a8;
+      color: #92400e;
     }
     .callout.danger {
-      background: rgba(239, 68, 68, 0.08);
+      background: rgba(254, 242, 242, 0.6);
       border-color: var(--red);
-      color: #ffc9c9;
+      color: #991b1b;
     }
     .callout.info {
-      background: rgba(0, 238, 255, 0.08);
-      border-color: var(--cyan);
-      color: #c5f6fa;
+      background: rgba(239, 246, 255, 0.6);
+      border-color: var(--color-primary);
+      color: #1e3a8a;
     }
     .callout.success {
-      background: rgba(16, 185, 129, 0.08);
+      background: rgba(240, 253, 250, 0.6);
       border-color: var(--green);
-      color: #b2f2bb;
+      color: #065f46;
     }
 
     /* Code Block Formatting */
-    .reveal pre {
-      box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+    .code-container {
       border-radius: 12px;
+      overflow: hidden;
       border: 1px solid var(--glass-border);
-      width: 100%;
-      margin: 15px auto;
-      background: #0d0a1b !important;
-      padding: 4px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+      margin-bottom: 10px;
     }
 
-    .reveal code {
-      font-family: 'Fira Code', 'Courier New', Courier, monospace;
-      font-size: 0.76em;
-      border-radius: 8px;
-      line-height: 1.45;
+    .code-header {
+      background: #0f172a;
+      padding: 8px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .window-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .dot.red { background: #ef4444; }
+    .dot.yellow { background: #f59e0b; }
+    .dot.green { background: #10b981; }
+
+    .code-lang {
+      font-family: var(--font-code);
+      font-size: 0.65em;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    .reveal pre {
+      margin: 0;
+      width: 100%;
+      box-shadow: none;
+      background: #1e293b !important;
+      border-radius: 0 0 12px 12px;
+      padding: 0;
+    }
+
+    .reveal pre code {
+      font-family: var(--font-code) !important;
+      font-size: 0.85em !important;
+      line-height: 1.5 !important;
+      padding: 16px !important;
+      max-height: 520px;
       background: transparent !important;
     }
 
     /* Animations */
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 15px rgba(0, 238, 255, 0.3)); }
-      50% { transform: scale(1.05); filter: drop-shadow(0 0 25px rgba(0, 238, 255, 0.6)); }
-    }
     @keyframes float {
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-8px); }
@@ -284,385 +321,396 @@
   </style>
 </head>
 <body>
+
+  <!-- CodeGym Branding Overlay -->
+  <div class="brand-gradient-line" style="position: fixed; top: 0; left: 0; width: 100%; height: 5px; background: linear-gradient(90deg, #ff8a00 0, #ff8a00 34%, #6366f1 64%, #6366f1 100%); z-index: 99;"></div>
+  <div class="logo-overlay" style="position: fixed; top: 15px; left: 25px; z-index: 99; display: flex; align-items: center; gap: 10px; pointer-events: none;">
+    <img src="https://codegym.vn/wp-content/uploads/2026/03/CodeGym-Logo.webp" alt="CodeGym Logo" style="height: 24px; opacity: 0.9;">
+    <span style="color: rgba(39, 40, 130, 0.3); font-size: 0.7em;">|</span>
+    <span style="color: var(--color-primary); opacity: 0.8; font-size: 0.7em; font-family: 'Be Vietnam Pro', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Vibe Creators 101</span>
+  </div>
+
   <div class="reveal">
     <div class="slides">
 
+      <!-- ================= BUỔI 1 ================= -->
+
       <!-- Slide 1: Cover -->
-      <section data-background-gradient="linear-gradient(to bottom right, #100b26, #04020a)">
+      <section data-background-gradient="linear-gradient(135deg, #f8fafc 0%, #eef2f6 100%)">
         <div class="flex-center">
-          <span class="float" style="font-size: 3.2em; margin-bottom: 20px;">🧠🚀🛠️</span>
           <h1>VIBE CODING 101</h1>
-          <h3 style="color: var(--cyan); margin-top: 10px; font-weight: 600;">Tạo AI App Không Cần Biết Lập Trình</h3>
-          <p style="margin-top: 30px; color: var(--text-muted); font-size: 0.7em;">Lộ trình đào tạo 3 buổi học cốt lõi &amp; Quà tặng tự học E-learning 10 phần</p>
+          <h3 style="color: var(--cyan); margin-top: 10px; font-weight: 600;">Từ Ý Tưởng Đến Ứng Dụng Đầu Tiên</h3>
+          <p style="margin-top: 30px; color: var(--text-muted); font-size: 0.7em;">Khoá học Vibe Coding 101 của CodeGym • 3 Buổi Học Cốt Lõi</p>
         </div>
       </section>
 
-      <!-- Slide 2: Lộ trình Tổng quan -->
+      <!-- Slide 2: Bạn đang làm sai điều gì? -->
       <section>
-        <h2>Lộ trình Học Tập Vibe Coding 101</h2>
-        <div class="split-screen" style="grid-template-columns: 1.15fr 0.85fr; font-size: 0.95em;">
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 10px;">🏫 Khung Cốt Lõi (Outcomes) - 3 Buổi</h3>
-            <ul>
-              <li><strong>Buổi 1</strong>: Tư duy Vibe Coding, PRD &amp; Phân rã Issue &amp; Cursor IDE.</li>
-              <li><strong>Buổi 2</strong>: Quy trình 6 Lớp, CLAUDE.md &amp; Rollback.</li>
-              <li><strong>Buổi 3</strong>: Deploy sản phẩm, Clone theme &amp; Thuyết trình.</li>
-            </ul>
-            <div class="callout success" style="margin-top: 15px; padding: 6px 12px; font-size: 0.7em;">
-              <span>🏆 Đạt chứng nhận tốt nghiệp khi hoàn thành 01 app in-memory ổn định.</span>
-            </div>
-          </div>
-          <div class="glass-panel bonus-gift text-left">
-            <h3 style="color: var(--pink); margin-bottom: 10px;">🎁 Quà Tặng E-learning</h3>
-            <p style="font-size: 0.75em; margin-bottom: 10px;"><strong>10 Phần tự học nâng cao</strong> giúp tích hợp Full-stack:</p>
-            <ul style="font-size: 0.8em; padding-left: 15px;">
-              <li>Canva Code MVP</li>
-              <li>Stitch/Studio UX</li>
-              <li>PWA &amp; Nano Banana</li>
-              <li>Supabase DB &amp; Auth</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- BUỔI 1 -->
-      <section data-background-gradient="linear-gradient(to bottom right, #0a1128, #030712)">
-        <span style="font-size: 3em;">🏫 Buổi 1</span>
-        <h2 style="margin-top: 15px;">Tư Duy Vibe Coding &amp; Cursor IDE</h2>
-        <p style="color: var(--cyan); font-weight: bold;">Đặc tả yêu cầu &amp; Làm quen môi trường sinh mã nguồn</p>
-      </section>
-
-      <!-- Slide 3: Tư duy Vibe Coding -->
-      <section>
-        <h2>Tư duy Vibe Coding đúng chuẩn</h2>
+        <h2>Bạn đang làm sai điều gì?</h2>
         <div class="split-screen" style="grid-template-columns: 1.05fr 0.95fr;">
           <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">💡 Ai làm việc gì?</h3>
-            <p style="font-size: 0.8em; margin-bottom: 10px;">
-              - <strong>Con người (Kiến trúc sư)</strong>: Nêu ý tưởng, viết PRD đặc tả, lập kế hoạch, kiểm duyệt code.
-            </p>
-            <p style="font-size: 0.8em;">
-              - <strong>AI Agent (Thợ xây)</strong>: Viết code, cài đặt thư viện, sửa lỗi theo chỉ thị.
-            </p>
-            <div class="callout info" style="margin-top: 15px; padding: 8px 12px; font-size: 0.7em;">
-              <span><strong>Collins Word of the Year 2025</strong> đã gọi tên "Vibe Coding" như xu hướng công nghệ bùng nổ nhất.</span>
-            </div>
-          </div>
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--pink); margin-bottom: 12px;">🚫 Sai lầm cần tránh</h3>
-            <ul style="font-size: 0.8em; line-height: 1.45; margin-left: 20px;">
-              <li>Prompt "một phát ăn ngay" cả một app lớn.</li>
-              <li>Không viết tài liệu yêu cầu (PRD) làm AI đoán mò.</li>
-              <li>Phó mặc hoàn toàn cho AI mà không rà soát code.</li>
+            <h3 style="color: var(--pink); margin-bottom: 12px;">Hiểu lầm &amp; Anti-patterns</h3>
+            <ul>
+              <li><strong>Prompt "một phát ăn ngay"</strong>: Nhập một yêu cầu khổng lồ bắt AI vẽ nguyên một ứng dụng lớn hoàn hảo.</li>
+              <li><strong>Chấp nhận lỗi liên tiếp</strong>: Prompt AI sửa lỗi mò mẫm làm phát sinh đống lỗi mới mà không rollback.</li>
+              <li><strong>Copy paste mù quáng</strong>: Không đọc code AI sinh ra, không test từng bước.</li>
             </ul>
           </div>
-        </div>
-      </section>
-
-      <!-- Slide 3b: PRD & User Story là gì? -->
-      <section>
-        <h2>PRD &amp; User Story là gì?</h2>
-        <div class="split-screen" style="grid-template-columns: 0.95fr 1.05fr; font-size: 0.92em;">
           <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">📄 PRD là gì?</h3>
-            <p style="font-size: 0.72em; line-height: 1.45; margin-bottom: 15px;">
-              <strong>Product Requirement Document</strong> - Tài liệu đặc tả yêu cầu: mô tả mục tiêu, các tính năng chính và cấu trúc dữ liệu của ứng dụng.
-            </p>
-            <h3 style="color: var(--pink); margin-bottom: 12px;">💬 User Story là gì?</h3>
-            <p style="font-size: 0.72em; line-height: 1.45;">
-              Mô tả tính năng từ góc nhìn người dùng cuối: <em>"Là một... tôi muốn... để..."</em>. Giúp cụ thể hóa nghiệp vụ mà không cần code.
-            </p>
-          </div>
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--green); margin-bottom: 12px;">💡 Ví dụ &amp; Luồng dòng chảy</h3>
-            <p style="font-size: 0.68em; line-height: 1.4; margin-bottom: 10px;">
-              <strong>Ví dụ User Story (LingoCard):</strong><br>
-              <em>"Là học viên, tôi muốn lật thẻ flashcard để xem nghĩa từ vựng."</em>
-            </p>
-            <div class="callout info" style="font-size: 0.65em; padding: 10px; line-height: 1.45;">
-              <strong>Dòng chảy Vibe Coding chuyên nghiệp:</strong><br>
-              Ý tưởng ➔ 📄 PRD (chứa các Stories) ➔ 🧱 Issue (Vertical Slice) ➔ 📐 Code.
+            <h3 style="color: var(--green); margin-bottom: 12px;">Kết quả thực tế</h3>
+            <p style="font-size: 0.78em; line-height: 1.5;">Học viên dễ bị nản lòng, ứng dụng bị hỏng nặng không sửa được (Fix Loop).</p>
+            <div class="callout warning" style="margin-top: 15px; font-size: 0.65em;">
+              <span>Vibe coding không phải là gõ prompt tùy tiện rồi mong chờ phép màu!</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Slide 4: PRD, to-issues & Modular Specs -->
+      <!-- Slide 3: Vibe coding là gì? -->
       <section>
-        <h2>Đặc tả PRD &amp; Phân rã Issue</h2>
-        <div class="split-screen" style="grid-template-columns: 1fr 1fr;">
+        <h2>Vibe Coding là gì?</h2>
+        <div class="split-screen" style="grid-template-columns: 0.95fr 1.05fr;">
           <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">📝 PRD Phân Mảnh (Modular PRD)</h3>
-            <ul style="font-size: 0.7em; line-height: 1.45;">
-              <li>Không dồn tất cả vào một file PRD lớn dễ gây tràn ngữ cảnh.</li>
-              <li>Chia nhỏ PRD theo tính năng (ví dụ: <code>prd-auth.md</code>, <code>prd-cms.md</code>) trong thư mục <code>/docs</code>.</li>
-              <li>Tạo đặc tả tự động bằng lệnh <strong>/to-prd</strong>.</li>
-            </ul>
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Định nghĩa cốt lõi</h3>
+            <p style="font-size: 0.75em; line-height: 1.5; margin-bottom: 15px;">Là mô hình lập trình tự nhiên mà con người làm <strong>Kiến trúc sư/Người điều phối</strong>, còn AI làm <strong>Thợ xây thực thi code</strong>.</p>
+            <div class="callout info" style="font-size: 0.65em; padding: 10px;">
+              <span>Collins Dictionary đã gọi tên "Vibe coding" là Từ khoá công nghệ nổi bật năm 2025.</span>
+            </div>
           </div>
           <div class="glass-panel text-left">
-            <h3 style="color: var(--green); margin-bottom: 12px;">🧱 Phân rã Issue với /to-issues</h3>
-            <ul style="font-size: 0.7em; line-height: 1.45;">
-              <li>Sử dụng lệnh <strong>/to-issues</strong> để chia nhỏ PRD thành các lát cắt dọc (Tracer Bullets / Vertical Slices).</li>
-              <li>Mỗi issue là một phần việc nhỏ hoàn chỉnh chạy được (UI, logic, database).</li>
-              <li>Giúp AI giải quyết chính xác từng phần, tránh lỗi lan truyền.</li>
+            <h3 style="color: var(--green); margin-bottom: 12px;">Tình huống phù hợp</h3>
+            <ul>
+              <li>Dựng nhanh mẫu thử (MVP), Landing Page.</li>
+              <li>Phát triển ứng dụng cá nhân hữu ích.</li>
+              <li>Người không chuyên tự làm chủ công nghệ mà không cần học cú pháp code sâu sắc.</li>
             </ul>
           </div>
         </div>
       </section>
 
-      <!-- Slide 5: Cursor IDE & Ngữ cảnh -->
+      <!-- Slide 4: Vòng lặp 5 bước -->
       <section>
-        <h2>Làm chủ Cursor IDE &amp; Context @</h2>
-        <div class="split-screen" style="grid-template-columns: 1.15fr 0.85fr;">
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">⚙️ Chat Panel vs Composer</h3>
-            <ul style="font-size: 0.75em;">
-              <li><strong>Chat Panel (`Cmd+L` / `Ctrl+L`)</strong>: Dùng để hỏi đáp, giải thích lỗi, tìm hiểu code.</li>
-              <li><strong>Composer (`Cmd+I` / `Ctrl+I`)</strong>: Chế độ Agent đa file, tự động sửa và tạo mới file theo chỉ thị.</li>
-            </ul>
-          </div>
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--pink); margin-bottom: 12px;">🎯 Ngữ cảnh `@` tag</h3>
-            <p style="font-size: 0.75em;">Dùng thẻ `@` nạp đúng file/folder tham chiếu, tránh AI bị ảo tưởng hoặc sửa nhầm file không liên quan.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Slide 6: Quà tặng E-learning Buổi 1 -->
-      <section>
-        <h2>🎁 Quà Tặng E-learning Buổi 1</h2>
-        <div class="split-screen">
-          <div class="glass-panel bonus-gift text-left">
-            <h3 style="color: var(--pink); margin-bottom: 12px;">📊 Canva Code MVP (Phần 2)</h3>
-            <p style="font-size: 0.8em;">Dựng mẫu thử nhanh (MVP) và biểu đồ cột tương tác báo cáo dữ liệu trực quan trên Canva mà không cần cài đặt môi trường code.</p>
-            <div style="font-size: 1.8em; text-align: center; margin-top: 15px;">🎨 ➔ 📊</div>
-          </div>
-          <div class="glass-panel bonus-gift text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">💻 Landing Page trên v0 (Phần 2)</h3>
-            <p style="font-size: 0.8em;">Nạp tài liệu PRD từ thư mục <code>/docs</code> vào v0 để sinh nhanh giao diện trang đích tuyệt đẹp chỉ trong vài phút.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- BUỔI 2 -->
-      <section data-background-gradient="linear-gradient(to bottom right, #1a0a2a, #090311)">
-        <span style="font-size: 3em;">🏫 Buổi 2</span>
-        <h2 style="margin-top: 15px;">Quy Trình 4 Lớp &amp; Sửa Lỗi</h2>
-        <p style="color: var(--cyan); font-weight: bold;">Kiểm soát chất lượng sinh mã nguồn &amp; Kỹ năng cứu hộ dự án</p>
-      </section>
-
-      <!-- Slide 7: Quy trình 6 lớp -->
-      <section>
-        <h2>Quy trình 6 Lớp bảo vệ dự án</h2>
+        <h2>Vòng lặp 5 bước Vibe Coding</h2>
         <div class="flex-center">
-          <div class="glass-panel text-left" style="width: 100%; max-width: 800px; font-size: 0.9em;">
-            <h3 style="color: var(--cyan); text-align: center; margin-bottom: 15px;">🛡️ 6 Vòng bảo vệ chống crash dự án</h3>
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; font-size: 0.72em;">
-              <div>
-                <p style="margin-bottom: 8px;"><strong>1. PRD/Spec</strong>: Viết yêu cầu rõ ràng, lưu tại <code>/docs/</code> (đơn lẻ hoặc phân mảnh theo tính năng).</p>
-                <p style="margin-bottom: 8px;"><strong>2. Phân rã Issue</strong>: Sử dụng <code>/to-issues</code> để chia nhỏ thành các lát cắt dọc độc lập.</p>
-                <p style="margin-bottom: 8px;"><strong>3. Wireframe (Excalidraw MCP)</strong>: Vẽ sơ đồ giao diện &amp; luồng dữ liệu trước khi code.</p>
+          <div class="glass-panel text-left" style="width: 100%; max-width: 1100px;">
+            <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 15px; text-align: center;">
+              <div class="glass-panel" style="padding: 15px;">
+                <h4 style="color: var(--cyan);">1. Ý TƯỞNG</h4>
+                <p style="font-size: 0.6em; margin: 0;">Xác định tính năng cụ thể.</p>
               </div>
-              <div>
-                <p style="margin-bottom: 8px;"><strong>4. Plan</strong>: Ép AI đề xuất kế hoạch sửa đổi các tệp cụ thể trước khi viết code.</p>
-                <p style="margin-bottom: 8px;"><strong>5. Context</strong>: Cung cấp đúng ngữ cảnh tham chiếu qua thẻ `@`.</p>
-                <p style="margin-bottom: 15px;"><strong>6. Review &amp; Iterate</strong>: Đọc và duyệt giao diện Diff cẩn thận trước khi Accept.</p>
+              <div class="glass-panel" style="padding: 15px;">
+                <h4 style="color: var(--pink);">2. PROMPT</h4>
+                <p style="font-size: 0.6em; margin: 0;">Viết mô tả bằng tiếng Việt rõ ràng.</p>
               </div>
+              <div class="glass-panel" style="padding: 15px;">
+                <h4 style="color: var(--green);">3. EXECUTE</h4>
+                <p style="font-size: 0.6em; margin: 0;">AI Agent sinh code.</p>
+              </div>
+              <div class="glass-panel" style="padding: 15px;">
+                <h4 style="color: var(--yellow);">4. TEST</h4>
+                <p style="font-size: 0.6em; margin: 0;">Chạy thử trên trình duyệt.</p>
+              </div>
+              <div class="glass-panel" style="padding: 15px;">
+                <h4 style="color: var(--color-primary);">5. ITERATE</h4>
+                <p style="font-size: 0.6em; margin: 0;">Sửa lỗi, mở rộng tính năng.</p>
+              </div>
+            </div>
+            <div class="callout info" style="margin-top: 15px; font-size: 0.7em;">
+              <span>Nguyên tắc: Lặp từng bước nhỏ. Hoàn thiện một nút bấm rồi mới làm sang phần tiếp theo.</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Slide 8: CLAUDE.md -->
+      <!-- Slide 5: Demo Buổi 1 -->
       <section>
-        <h2>Bộ nhớ dài hạn CLAUDE.md</h2>
+        <h2>GV Demo: Build Một Sản Phẩm</h2>
+        <div class="split-screen">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Kịch bản Demo</h3>
+            <ul>
+              <li>Khởi chạy công cụ Lovable.dev hoặc v0.dev.</li>
+              <li>Viết prompt tiếng Việt tạo ứng dụng Pomodoro.</li>
+              <li>Kiểm thử tính năng đếm ngược trực tiếp.</li>
+              <li>Lặp tiếp prompt lần 2 để đổi màu giao diện và thêm nút reset.</li>
+            </ul>
+          </div>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--green); margin-bottom: 12px;">Quan sát &amp; Học hỏi</h3>
+            <p style="font-size: 0.76em; line-height: 1.5; margin-bottom: 10px;">- Cách chia nhỏ câu lệnh.</p>
+            <p style="font-size: 0.76em; line-height: 1.5;">- Cách nhận diện AI sinh code đúng hay sai thông qua kiểm thử thực tế.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 6: Thực hành Lab Buổi 1 -->
+      <section>
+        <h2>Lab: Tạo Ứng Dụng Cá Nhân Đầu Tiên</h2>
         <div class="split-screen" style="grid-template-columns: 1.1fr 0.9fr;">
           <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">🧠 File `CLAUDE.md` là gì?</h3>
-            <p style="font-size: 0.8em; line-height: 1.45;">Là file cấu hình đặt tại thư mục gốc, giúp AI ghi nhớ các thông tin quan trọng của dự án mỗi khi mở phiên chat mới:</p>
-            <ul style="font-size: 0.75em; margin-left: 20px;">
-              <li>Lệnh dev chạy app, lệnh build.</li>
-              <li>Quy chuẩn đặt tên, style thiết kế.</li>
-              <li>Cấu trúc các thư mục chính.</li>
-            </ul>
-          </div>
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--pink); margin-bottom: 12px;">📝 Mẫu CLAUDE.md</h3>
-            <pre><code class="language-markdown" data-trim>
-            # CLAUDE.md
-            ## Lệnh Run
-            - Chạy dev: npm run dev
-            ## Quy chuẩn Code
-            - Style: Tailwind CSS
-            - Font: Be Vietnam Pro
-            </code></pre>
-          </div>
-        </div>
-      </section>
-
-      <!-- Slide 9: Đọc lỗi Console & Sửa lỗi -->
-      <section>
-        <h2>Kịch bản đọc lỗi Console &amp; Sửa lỗi</h2>
-        <div class="split-screen">
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">🔴 1. Tìm lỗi trình duyệt</h3>
-            <ul style="font-size: 0.8em;">
-              <li>Nhấp chuột phải -> Chọn **Inspect** (Kiểm tra).</li>
-              <li>Mở tab **Console** để xem thông báo màu đỏ.</li>
-              <li>Copy toàn bộ log lỗi bị crash.</li>
-            </ul>
-          </div>
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--green); margin-bottom: 12px;">💬 2. Prompt sửa lỗi</h3>
-            <p style="font-size: 0.8em; line-height: 1.45;">Dán lỗi vào Cursor chat và prompt bằng tiếng Việt:</p>
-            <div class="callout info" style="padding: 10px; margin-top: 5px; font-size: 0.7em;">
-              <span>*"Trình duyệt báo lỗi này: [dán lỗi]. Hãy giải thích nguyên nhân và sửa lại file @App.tsx."*</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Slide 10: Git Rollback -->
-      <section>
-        <h2>Git Rollback - Phao cứu sinh dự án</h2>
-        <div class="split-screen" style="grid-template-columns: 1.05fr 0.95fr;">
-          <div class="glass-panel danger text-left">
-            <h3 style="color: var(--red); margin-bottom: 12px;">🚨 Bẫy sửa lỗi (Fix Loop)</h3>
-            <p style="font-size: 0.8em;">Khi AI sửa lỗi này lại đẻ ra lỗi khác làm app hỏng nặng hơn. Nếu sửa liên tiếp quá 3 lần vẫn lỗi: <strong>HÃY DỪNG LẠI NGAY</strong>.</p>
-          </div>
-          <div class="glass-panel success text-left">
-            <h3 style="color: var(--green); margin-bottom: 12px;">🛡️ Discard Changes</h3>
-            <p style="font-size: 0.8em;">Mở tab **Source Control** trong Cursor ➔ Chọn file bị hỏng ➔ Click biểu tượng xoay ngược **Discard Changes** ➔ Đưa dự án về phiên bản chạy tốt gần nhất.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Slide 11: Quà tặng E-learning Buổi 2 -->
-      <section>
-        <h2>🎁 Quà Tặng E-learning Buổi 2</h2>
-        <div class="split-screen">
-          <div class="glass-panel bonus-gift text-left">
-            <h3 style="color: var(--pink); margin-bottom: 12px;">🎨 Sơ đồ &amp; Thiết kế (Phần 3)</h3>
-            <p style="font-size: 0.74em;">- <strong>Excalidraw MCP</strong>: Ra lệnh cho AI trực tiếp vẽ wireframe và flow dữ liệu trên bảng vẽ trực quan.</p>
-            <p style="font-size: 0.74em;">- <strong>Google Stitch &amp; Studio</strong>: Thiết kế wireframe và tự động sinh code chạy được từ layout.</p>
-          </div>
-          <div class="glass-panel bonus-gift text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">📸 Nano Banana &amp; PWA (Phần 3-5)</h3>
-            <p style="font-size: 0.74em;">Tạo phân cảnh Storyboard minh họa ứng dụng, làm Banner quảng cáo, truyện tranh Comic AI và cài đặt app chạy PWA mượt trên điện thoại.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- BUỔI 3 -->
-      <section data-background-gradient="linear-gradient(to bottom right, #051d15, #010705)">
-        <span style="font-size: 3em;">🏫 Buổi 3</span>
-        <h2 style="margin-top: 15px;">Deploy &amp; Thuyết Trình Sản Phẩm</h2>
-        <p style="color: var(--green); font-weight: bold;">Đưa ứng dụng lên Internet &amp; Tổng kết dự án cuối khóa</p>
-      </section>
-
-      <!-- Slide 12: Deploy online -->
-      <section>
-        <h2>Deploy &amp; Publish dự án trực tuyến</h2>
-        <div class="split-screen">
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">🚀 Đưa app lên Internet</h3>
-            <ul style="font-size: 0.8em;">
-              <li>Sử dụng chức năng Publish trên v0/Lovable để xuất bản ứng dụng.</li>
-              <li>Nhận đường dẫn (link) công khai chia sẻ cho người khác dùng thử.</li>
-              <li>Kiểm tra app chạy mượt mà trên môi trường trực tuyến.</li>
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Nhiệm vụ thực hành</h3>
+            <p style="font-size: 0.75em; margin-bottom: 10px;">Chọn 1 đề bài và build sản phẩm cá nhân đầu tay:</p>
+            <ul style="font-size: 0.7em;">
+              <li><strong>Đề bài 1: LingoCard</strong> - Ứng dụng học từ vựng.</li>
+              <li><strong>Đề bài 2: Habit Tracker</strong> - Ứng dụng theo dõi thói quen.</li>
+              <li><strong>Đề bài 3: Pomodoro</strong> - Ứng dụng quản lý thời gian.</li>
             </ul>
           </div>
           <div class="glass-panel success text-left">
-            <h3 style="color: var(--green); margin-bottom: 12px;">📱 Kiểm tra đa thiết bị</h3>
-            <p style="font-size: 0.8em; line-height: 1.45;">Mở liên kết ứng dụng trên điện thoại di động và các máy tính khác để kiểm tra khả năng hiển thị tương thích (Responsive layout).</p>
+            <h3 style="color: var(--green); margin-bottom: 12px;">Sản phẩm nộp</h3>
+            <p style="font-size: 0.78em; line-height: 1.5;">- 01 Đường link preview ứng dụng thô chạy được trên trình duyệt.</p>
+            <p style="font-size: 0.78em; line-height: 1.5;">- Áp dụng đầy đủ quy trình 5 bước để hoàn thành.</p>
           </div>
         </div>
       </section>
 
-      <!-- Slide 13: Tích hợp Supabase Database & Auth -->
+      <!-- Slide 7: Bài tự luyện Buổi 1 -->
       <section>
-        <h2>Tích hợp Supabase Database &amp; Auth</h2>
-        <div class="split-screen" style="font-size: 0.9em;">
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--green); margin-bottom: 10px;">💾 Bước 1: Thiết lập Database</h3>
-            <ul style="font-size: 0.75em; line-height: 1.4;">
-              <li>Đăng ký tài khoản Supabase và tạo Project mới.</li>
-              <li>Mở **SQL Editor**, chạy **SQL Script** mẫu tạo bảng <code>cards</code> và các chính sách bảo mật RLS công khai.</li>
-            </ul>
-          </div>
-          <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 10px;">⚡ Bước 2: Cursor Composer</h3>
-            <ul style="font-size: 0.75em; line-height: 1.4;">
-              <li>Composer cài <code>@supabase/supabase-js</code> và cấu hình API Keys trong <code>.env</code>.</li>
-              <li>Prompt AI kết nối DB, chuyển đổi lưu trữ Local Storage sang DB và tích hợp Auth đăng ký/đăng nhập.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- Slide 14: Thuyết trình sản phẩm -->
-      <section>
-        <h2>Trình bày dự án &amp; Đọc hiểu code</h2>
+        <h2>Bài Tự Luyện &amp; Chuẩn bị</h2>
         <div class="split-screen">
           <div class="glass-panel text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">🎤 Học viên trình bày gì?</h3>
-            <ul style="font-size: 0.75em;">
-              <li><strong>Demo sản phẩm</strong>: Giới thiệu tính năng app, luồng hoạt động.</li>
-              <li><strong>Quy trình kiểm soát AI</strong>: Trình diễn tài liệu PRD, tệp CLAUDE.md và nhật ký sửa lỗi.</li>
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Bài tự luyện tại nhà</h3>
+            <p style="font-size: 0.8em; line-height: 1.5;">Chọn ý tưởng thứ 2 trong danh sách dự án gợi ý, tự build ứng dụng thô từ đầu bằng v0/Lovable để thuần thục vòng lặp 5 bước.</p>
+          </div>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">Chuẩn bị cho Buổi 2</h3>
+            <p style="font-size: 0.8em; line-height: 1.5;">Cài đặt Cursor IDE trên máy tính cá nhân. Xem hướng dẫn trong Cẩm nang học viên.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= BUỔI 2 ================= -->
+
+      <!-- Slide 8: Cover Buổi 2 -->
+      <section data-background-gradient="linear-gradient(135deg, #f8fafc 0%, #eef2f6 100%)">
+        <span style="font-size: 2em; font-weight: bold; color: var(--color-accent);">Buổi 2</span>
+        <h2 style="margin-top: 15px;">Workflow chuyên nghiệp với IDE</h2>
+        <p style="color: var(--cyan); font-weight: bold;">Làm chủ Cursor IDE &amp; Tích hợp lưu trữ Local Storage</p>
+      </section>
+
+      <!-- Slide 9: Bản đồ vibe coding & bộ công cụ -->
+      <section>
+        <h2>Bản đồ Vibe Coding &amp; Bộ công cụ</h2>
+        <div class="split-screen" style="grid-template-columns: 1.15fr 0.85fr;">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Đánh giá tình huống</h3>
+            <p style="font-size: 0.76em; line-height: 1.45; margin-bottom: 8px;">- <strong>Thuận lợi</strong>: Giao diện web, logic thuần frontend, ứng dụng một trang (SPA).</p>
+            <p style="font-size: 0.76em; line-height: 1.45;">- <strong>Khó khăn</strong>: Logic đa luồng phức tạp, kết nối cơ sở dữ liệu lớn.</p>
+          </div>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">Vai trò công cụ</h3>
+            <ul style="font-size: 0.72em; margin-left: 20px;">
+              <li><strong>v0/Lovable</strong>: Khởi tạo giao diện cực đẹp.</li>
+              <li><strong>Cursor IDE</strong>: Lập trình chi tiết, quản lý mã nguồn, debug chuyên sâu.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 10: Làm quen Cursor IDE -->
+      <section>
+        <h2>Làm quen Cursor IDE chuyên nghiệp</h2>
+        <div class="split-screen">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Phím tắt &amp; Tính năng</h3>
+            <ul>
+              <li><strong>Chat Panel (`Cmd/Ctrl + L`)</strong>: Khung chat bên phải để hỏi đáp.</li>
+              <li><strong>Composer (`Cmd/Ctrl + I`)</strong>: Khung Agent viết code đa file.</li>
+              <li><strong>Context Tags (`@`)</strong>: Nạp `@Files`, `@Folders` làm ngữ cảnh cho AI.</li>
             </ul>
           </div>
           <div class="glass-panel text-left">
-            <h3 style="color: var(--pink); margin-bottom: 12px;">🔍 Giảng viên đánh giá gì?</h3>
-            <ul style="font-size: 0.75em;">
-              <li>Khả năng giải thích cấu trúc code do AI sinh ra.</li>
-              <li>Thói quen rà soát Diff và kỹ năng rollback khi lỗi.</li>
-              <li>Không đánh giá cú pháp code viết tay.</li>
-            </ul>
+            <h3 style="color: var(--pink); margin-bottom: 12px;">Phân biệt Ask vs Agent Mode</h3>
+            <p style="font-size: 0.76em; line-height: 1.5; margin-bottom: 8px;">- <strong>Ask Mode</strong>: AI chỉ trả lời giải thích bằng chữ, không can thiệp sửa tệp tin.</p>
+            <p style="font-size: 0.76em; line-height: 1.5;">- <strong>Agent Mode</strong>: AI tự động lập kế hoạch và trực tiếp sửa/tạo code trong tệp.</p>
           </div>
         </div>
       </section>
 
-      <!-- Slide 15: Quà tặng E-learning Buổi 3 -->
+      <!-- Slide 11: Thực hành 1 Buổi 2 -->
       <section>
-        <h2>🎁 Quà Tặng E-learning Buổi 3</h2>
-        <div class="split-screen" style="grid-template-columns: 1.05fr 0.95fr;">
-          <div class="glass-panel bonus-gift text-left">
-            <h3 style="color: var(--pink); margin-bottom: 12px;">📸 Mẹo Clone Theme Thiết Kế</h3>
-            <p style="font-size: 0.75em; line-height: 1.4;">Chụp ảnh màn hình giao diện Notion/Linktree bất kỳ ➔ Tải lên v0 ➔ Prompt AI tái lập giao diện và bố cục chỉ trong vài giây.</p>
-          </div>
-          <div class="glass-panel bonus-gift text-left">
-            <h3 style="color: var(--cyan); margin-bottom: 12px;">🌐 Custom Domain &amp; SEO</h3>
-            <p style="font-size: 0.75em; line-height: 1.45;">Cấu hình trỏ tên miền riêng cho app và tối ưu hóa SEO để ứng dụng dễ dàng được tìm kiếm trên Google.</p>
-            <div class="callout success" style="margin-top: 8px; padding: 6px; font-size: 0.65em;">
-              <span>🏆 Đạt chứng nhận loại <strong>Xuất Sắc</strong> khi hoàn thiện Supabase DB &amp; Auth!</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Slide 16: Tổng kết & Tốt nghiệp -->
-      <section data-background-gradient="linear-gradient(to bottom right, #100b26, #04020a)">
-        <h2>Tiêu chuẩn Tốt Nghiệp Vibe Coding 101</h2>
+        <h2>Thực hành Cursor: 3 tình huống căn bản</h2>
         <div class="split-screen" style="grid-template-columns: 1fr 1fr;">
           <div class="glass-panel text-left">
-            <h3 style="color: var(--green); margin-bottom: 10px;">✅ Loại ĐẠT (Standard)</h3>
-            <ul style="font-size: 0.7em; line-height: 1.4;">
-              <li>01 hoặc nhiều tài liệu PRD sinh bằng kỹ năng /to-prd (lưu tại thư mục <span class="highlight-green">/docs</span>).</li>
-              <li>Phân rã PRD thành các issue nhỏ bằng kỹ năng /to-issues.</li>
-              <li>01 App in-memory hoạt động tốt trên Frontend (Pomodoro, Habit Tracker, LingoCard...).</li>
-              <li>Sản phẩm đã deploy online.</li>
-              <li>Hiểu cách dùng CLAUDE.md &amp; Git rollback.</li>
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Nhiệm vụ thực hành</h3>
+            <ol style="font-size: 0.75em; line-height: 1.45;">
+              <li>Mở folder dự án Buổi 1 trong Cursor.</li>
+              <li>Dùng Composer (Agent) thêm một tính năng nhỏ.</li>
+              <li>Mở Chrome Inspect Console, copy lỗi đỏ nạp vào Cursor chat sửa lỗi.</li>
+              <li>Bôi đen một đoạn code, bấm `Cmd+L` yêu cầu AI giải thích hoạt động.</li>
+            </ol>
+          </div>
+          <div class="glass-panel success text-left">
+            <h3 style="color: var(--green); margin-bottom: 12px;">Năng lực tích lũy</h3>
+            <p style="font-size: 0.75em; line-height: 1.5; margin-bottom: 8px;">- Khả năng tự chẩn đoán và debug lỗi cơ bản.</p>
+            <p style="font-size: 0.75em; line-height: 1.5;">- Cách dùng phím tắt và tag ngữ cảnh `@` chính xác.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 12: Local Storage -->
+      <section>
+        <h2>Lưu Trữ Dữ Liệu Local Storage</h2>
+        <div class="split-screen" style="grid-template-columns: 1.1fr 0.9fr;">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Tại sao cần Local Storage?</h3>
+            <p style="font-size: 0.75em; line-height: 1.5; margin-bottom: 10px;">Mặc định, dữ liệu lưu bằng React state thông thường sẽ biến mất khi F5 tải lại trang.</p>
+            <p style="font-size: 0.75em; line-height: 1.5;">Local Storage giúp lưu trữ dữ liệu bền vững ngay phía trình duyệt máy của người dùng.</p>
+          </div>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">Mẫu Prompt tích hợp</h3>
+            <div class="callout info" style="font-size: 0.65em; padding: 10px;">
+              <span>"Hãy sửa logic lưu trữ trong @App.tsx sang Local Storage, đảm bảo F5 reload lại trang không bị mất danh sách từ vựng đã thêm."</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 13: Thực hành 2 Buổi 2 -->
+      <section>
+        <h2>Lab: Tích Hợp Local Storage Cho App</h2>
+        <div class="split-screen">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Nhiệm vụ Lab</h3>
+            <p style="font-size: 0.76em; line-height: 1.5; margin-bottom: 10px;">- Sử dụng Cursor IDE, tag `@App.tsx` vào Composer ở chế độ Agent.</p>
+            <p style="font-size: 0.76em; line-height: 1.5;">- Thực hiện prompt tích hợp lưu trữ dữ liệu vào Local Storage cho dự án của bạn.</p>
+            <p style="font-size: 0.76em; line-height: 1.5;">- Kiểm thử bằng cách F5 trình duyệt.</p>
+          </div>
+          <div class="glass-panel success text-left">
+            <h3 style="color: var(--green); margin-bottom: 12px;">Sản phẩm nộp</h3>
+            <p style="font-size: 0.78em; line-height: 1.5;">- 01 Link chạy thử ứng dụng đã lưu được dữ liệu thành công sau khi reload trang.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 14: Bài tự luyện Buổi 2 -->
+      <section>
+        <h2>Bài Tự Luyện &amp; Chuẩn bị</h2>
+        <div class="split-screen">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">🏠 Bài tự luyện tại nhà</h3>
+            <p style="font-size: 0.8em; line-height: 1.5;">Mở rộng sản phẩm của bạn bằng Cursor IDE: thêm các nút bấm lọc dữ liệu hoặc hiển thị thống kê biểu đồ đơn giản.</p>
+          </div>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">🚀 Chuẩn bị cho Buổi 3</h3>
+            <p style="font-size: 0.8em; line-height: 1.5;">Cấu hình tài khoản Github và chuẩn bị ý tưởng cho tính năng mới của ứng dụng tốt nghiệp.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= BUỔI 3 ================= -->
+
+      <!-- Slide 15: Cover Buổi 3 -->
+      <section data-background-gradient="linear-gradient(135deg, #f8fafc 0%, #eef2f6 100%)">
+        <span style="font-size: 2em; font-weight: bold; color: var(--color-accent);">Buổi 3</span>
+        <h2 style="margin-top: 15px;">Tư duy sản phẩm chuyên nghiệp</h2>
+        <p style="color: var(--green); font-weight: bold;">Quy trình 4 lớp có kỷ luật &amp; Portfolio tốt nghiệp</p>
+      </section>
+
+      <!-- Slide 16: Workflow 4 lớp -->
+      <section>
+        <h2>Workflow 4 lớp chuyên nghiệp</h2>
+        <div class="flex-center">
+          <div class="glass-panel text-left" style="width: 100%; max-width: 1100px; font-size: 0.9em;">
+            <h3 style="color: var(--cyan); text-align: center; margin-bottom: 12px;">4 Vòng bảo vệ dự án có kỷ luật</h3>
+            <p style="margin-bottom: 6px;"><strong>1. PRD/Spec (Đặc tả)</strong>: Viết rõ yêu cầu ra file <code>PRD.md</code> trước khi code.</p>
+            <p style="margin-bottom: 6px;"><strong>2. Plan (Kế hoạch)</strong>: Sử dụng Plan Mode bắt AI lên kế hoạch sửa tệp và duyệt trước khi sinh code.</p>
+            <p style="margin-bottom: 6px;"><strong>3. Context (Bối cảnh dài hạn)</strong>: Ghi quy chuẩn code và lệnh chạy vào file <code>CLAUDE.md</code>.</p>
+            <p style="margin-bottom: 6px;"><strong>4. Review &amp; Iterate (Đọc soát &amp; Rollback)</strong>: Rà soát Diff, bấm Accept/Reject cẩn thận và dùng Git Discard Changes khi lỗi.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 17: PRD/Spec -->
+      <section>
+        <h2>Lớp 1: Viết PRD ngắn gọn</h2>
+        <div class="split-screen">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Tại sao cần PRD?</h3>
+            <ul>
+              <li>Giảm thiểu 80% lỗi lạc hướng và sửa bừa bãi của AI.</li>
+              <li>Cung cấp đầy đủ bối cảnh nghiệp vụ cho AI hiểu.</li>
+              <li>Lưu trữ tại thư mục `/docs/PRD.md`.</li>
             </ul>
           </div>
-          <div class="glass-panel text-left" style="border-color: rgba(245, 158, 11, 0.3);">
-            <h3 style="color: var(--yellow); margin-bottom: 10px;">🌟 Loại XUẤT SẮC (Excellence)</h3>
-            <p style="font-size: 0.7em; margin-bottom: 5px;">Đầy đủ các tiêu chuẩn loại Đạt, đồng thời hoàn thành bài Lab E-learning nâng cao:</p>
-            <ul style="font-size: 0.68em; line-height: 1.4; padding-left: 15px;">
-              <li>Tích hợp Supabase Database lưu dữ liệu CMS.</li>
-              <li>Tích hợp Supabase Auth đăng nhập bảo mật.</li>
-              <li>Cấu hình tên miền cá nhân (custom domain).</li>
-              <li>Ấn phẩm Storyboard/Ads từ Nano Banana.</li>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--green); margin-bottom: 12px;">Cấu trúc PRD.md</h3>
+            <ul style="font-size: 0.7em;">
+              <li><strong>Tên tính năng</strong></li>
+              <li><strong>User Stories</strong>: Là ai... tôi muốn... để làm gì...</li>
+              <li><strong>Mô tả Giao diện &amp; Bố cục</strong></li>
+              <li><strong>Ràng buộc logic nghiệp vụ</strong></li>
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 18: Plan Mode & CLAUDE.md -->
+      <section>
+        <h2>Lớp 2 &amp; 3: Plan &amp; CLAUDE.md</h2>
+        <div class="split-screen" style="grid-template-columns: 1fr 1fr;">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Kế hoạch (Plan Mode)</h3>
+            <p style="font-size: 0.74em; line-height: 1.5; margin-bottom: 10px;">Trước khi code, hãy yêu cầu Agent:</p>
+            <div class="callout info" style="font-size: 0.64em; padding: 10px; margin: 0;">
+              <span>"Hãy đọc @docs/PRD.md và đề xuất kế hoạch triển khai từng bước trước khi viết code."</span>
+            </div>
+            <p style="font-size: 0.74em; line-height: 1.5; margin-top: 10px;">Duyệt kế hoạch trước khi Agent bắt đầu sửa code.</p>
+          </div>
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--pink); margin-bottom: 12px;">Bộ nhớ CLAUDE.md</h3>
+            <p style="font-size: 0.74em; line-height: 1.5;">Ghi nhớ bối cảnh dự án dài hạn. Chứa lệnh khởi chạy dev (`npm run dev`), quy tắc styling CSS để AI không bao giờ bị quên.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 19: Review Diff & Git Rollback -->
+      <section>
+        <h2>Lớp 4: Review Diff &amp; Git Rollback</h2>
+        <div class="split-screen" style="grid-template-columns: 1.05fr 0.95fr;">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">So sánh Diff cẩn thận</h3>
+            <p style="font-size: 0.75em; line-height: 1.5;">Đừng bấm Accept All mù quáng. Rà soát xem AI có sửa bậy, đặt tên biến sai hoặc làm thay đổi logic cũ không.</p>
+          </div>
+          <div class="glass-panel danger text-left">
+            <h3 style="color: var(--red); margin-bottom: 12px;">Cứu hộ Git Rollback</h3>
+            <p style="font-size: 0.75em; line-height: 1.5; margin-bottom: 10px;">Khi AI đi vào vòng lặp sửa lỗi (Fix Loop) làm hỏng app nặng hơn:</p>
+            <p style="font-size: 0.75em; line-height: 1.5;">Bấm **Discard Changes** ở tab Source Control trong Cursor để khôi phục trạng thái hoạt động tốt gần nhất.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 20: Thực hành Lab Buổi 3 -->
+      <section>
+        <h2>Lab: Áp Dụng Quy Trình 4 Lớp</h2>
+        <div class="split-screen" style="grid-template-columns: 1.15fr 0.85fr;">
+          <div class="glass-panel text-left">
+            <h3 style="color: var(--cyan); margin-bottom: 12px;">Nhiệm vụ Lab</h3>
+            <ol style="font-size: 0.7em; line-height: 1.45;">
+              <li>Tự viết file `/docs/PRD.md` mô tả tính năng mới cho app của bạn.</li>
+              <li>Nạp PRD bắt AI lên kế hoạch ở chế độ Plan trước khi code.</li>
+              <li>Tạo file `CLAUDE.md` ở thư mục gốc của dự án.</li>
+              <li>Thực thi code và rà soát Diff kỹ càng.</li>
+              <li>Thực hành kỹ năng rollback nếu code bị hỏng.</li>
+            </ol>
+          </div>
+          <div class="glass-panel success text-left">
+            <h3 style="color: var(--green); margin-bottom: 12px;">Hồ sơ nộp tốt nghiệp</h3>
+            <p style="font-size: 0.72em; line-height: 1.4;">- Link mã nguồn Github.</p>
+            <p style="font-size: 0.72em; line-height: 1.4;">- Tệp tin đặc tả `/docs/PRD.md`.</p>
+            <p style="font-size: 0.72em; line-height: 1.4;">- Tệp cấu hình `CLAUDE.md`.</p>
+            <p style="font-size: 0.72em; line-height: 1.4;">- Lịch sử Git commit/rollback.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 21: Tốt nghiệp & Q&A -->
+      <section data-background-gradient="linear-gradient(135deg, #f8fafc 0%, #eef2f6 100%)">
+        <div class="flex-center">
+          <h1>Chúc Mừng Tốt Nghiệp!</h1>
+          <p style="font-size: 0.85em; margin-top: 15px;">Bạn đã hoàn thành khóa học Vibe Coding 101 của CodeGym.</p>
+          <div class="callout success" style="margin-top: 20px; font-size: 0.72em;">
+            <span>Lộ trình tiếp theo: Tự học nâng cao về Database đám mây (Supabase), cấu hình Tên miền cá nhân (Custom Domain) và các khái niệm Backend &amp; API.</span>
           </div>
         </div>
       </section>
@@ -676,11 +724,29 @@
   <script src="https://cdn.jsdelivr.net/npm/reveal.js@4/plugin/markdown/markdown.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/reveal.js@4/plugin/highlight/highlight.js"></script>
   <script>
-    // Initialize Reveal.js
+    // Khởi tạo Reveal.js với các thiết lập tối ưu của CodeGym
     Reveal.initialize({
       hash: true,
       slideNumber: 'c/t',
-      transition: 'slide',
+      controls: true,
+      progress: true,
+      keyboard: true,
+      overview: true,
+      center: true,
+      touch: true,
+      
+      // Cấu hình kích thước slide chuẩn (Tăng độ rộng để tránh nhồi nhét chữ)
+      width: 1280,
+      height: 900,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 2.0,
+
+      // Cấu hình hiệu ứng chuyển slide
+      transition: 'slide', // none/fade/slide/convex/concave/zoom
+      transitionSpeed: 'default',
+
+      // Tích hợp plugins cho code syntax và kịch bản giảng viên (notes)
       plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
     });
   </script>

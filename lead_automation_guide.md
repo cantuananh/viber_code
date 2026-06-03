@@ -226,7 +226,7 @@ Hệ thống email được chia thành 4 chặng chính nhằm đồng hành s�
 >
 > Cảm ơn bạn đã đăng ký nhận bộ tài nguyên tự học của khóa học **Vibe Creators 101**.
 >
-> Đúng như đã hứa, ban tổ chức gửi tặng bạn các tài liệu độc quyền từ Coachio Academy:
+> Đúng như đã hứa, ban tổ chức gửi tặng bạn các tài liệu độc quyền:
 > 1.  **Cẩm nang Vibe Code chi tiết cùng Antigravity (PDF)**
 > 2.  **Mẫu PRD chuẩn hóa** giúp bạn viết yêu cầu gửi AI nhanh chóng.
 > 3.  **Link xem thử Record buổi học giới thiệu:** [Xem ngay tại đây]({link_free_record})
@@ -240,7 +240,7 @@ Hệ thống email được chia thành 4 chặng chính nhằm đồng hành s�
 > Chúc bạn có nhiều trải nghiệm thú vị cùng AI!
 >
 > Trân trọng,
-> **Coachio Academy Team**
+> **Ban tổ chức Vibe Creators 101**
 
 ---
 
@@ -261,7 +261,7 @@ Giải pháp này sử dụng **Google Sheet** làm database hiển thị trực
 
 ```javascript
 // ==================== CẤU HÌNH THÔNG TIN CHUNG ====================
-const SENDER_NAME = "Vibe Creators 101 - Coachio Academy";
+const SENDER_NAME = "Vibe Creators 101";
 const PLACEMENT_TEST_URL = "https://your-placement-test-url.com"; // Thay bằng link form khảo sát
 const BEGINNER_LESSON_URL = "https://your-beginner-lesson-url.com"; // Thay bằng link tài liệu
 
@@ -328,7 +328,7 @@ function sendWelcomeEmail(toEmail, fullName, cohortCode) {
       
       <p>Hẹn gặp bạn trong buổi học đầu tiên!</p>
       <hr style="border: 0; border-top: 1px solid #e0e0e0; margin: 20px 0;" />
-      <p style="font-size: 0.85em; color: #777;">Thân ái,<br><strong>Ban tổ chức Vibe Creators 101 & Coachio Academy</strong></p>
+      <p style="font-size: 0.85em; color: #777;">Thân ái,<br><strong>Ban tổ chức Vibe Creators 101</strong></p>
     </div>
   `;
   

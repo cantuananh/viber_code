@@ -18,7 +18,7 @@ Hãy chọn phương án mô tả đúng nhất khả năng sử dụng máy tí
 Bạn đã từng sử dụng các công cụ trí tuệ nhân tạo (AI) hoặc công cụ thiết kế nào dưới đây chưa? (Chọn tất cả các phương án đúng):
 * [ ] **A.** Tôi chưa từng dùng hoặc chỉ mới nghe nói qua.
 * [ ] **B.** Tôi đã từng chat với ChatGPT, Claude, Gemini để hỏi đáp thông tin, viết bài, dịch thuật hoặc dùng Canva để thiết kế ảnh cơ bản.
-* [ ] **C.** Tôi đã từng dùng AI thiết kế giao diện (v0, Lovable, Aura), tạo ảnh/kịch bản (Nano Banana, Midjourney) hoặc lập trình trực tiếp (Cursor).
+* [ ] **C.** Tôi đã từng dùng AI thiết kế giao diện (v0, Lovable, Aura), tạo ảnh/kịch bản (Midjourney, Stable Diffusion) hoặc lập trình trực tiếp (Cursor).
 
 ### Câu 3: Thái độ khi gặp lỗi phần mềm
 Khi bạn cài đặt một phần mềm hoặc sử dụng một ứng dụng và nó bị báo lỗi (hiển thị thông báo lỗi bằng tiếng Anh hoặc không phản hồi), bạn thường làm gì?

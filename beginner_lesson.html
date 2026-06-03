@@ -177,12 +177,6 @@
       text-transform: uppercase;
     }
 
-    .badge.bonus {
-      background: rgba(255, 0, 127, 0.15);
-      color: var(--secondary);
-      border: 1px solid rgba(255, 0, 127, 0.3);
-    }
-
     .badge.core {
       background: rgba(0, 238, 255, 0.15);
       color: var(--primary);
@@ -200,18 +194,18 @@
 <body>
   <div class="container">
     <h1>BÀI HỌC CƠ BẢN: NHẬP MÔN VIBE CODING 101</h1>
-    <div class="subtitle">Khóa học chuyên sâu trang bị tư duy kiến tạo sản phẩm số bằng AI không cần kỹ năng viết code chuyên sâu.</div>
+    <div class="subtitle">Tài liệu nhập môn trang bị tư duy và kỹ năng kiến tạo sản phẩm số bằng AI của CodeGym.</div>
 
     <p>Bài học này được thiết kế đặc biệt thân thiện dành cho những người mới bắt đầu bước vào thế giới <strong>Vibe Coding</strong>. Bạn không cần có bất kỳ kiến thức nền tảng nào về lập trình truyền thống để tiếp thu và thực hành nội dung dưới đây.</p>
 
-    <h2>PHẦN 1: TƯ DUY VÀ CÔNG CỤ CỐT LÕI (CORE OUTCOMES)</h2>
-    <p>Để bắt đầu làm việc hiệu quả với AI trong vai trò người kiến tạo phần mềm, bạn cần nắm vững các khái niệm và công cụ cốt lõi sau:</p>
+    <h2>PHẦN 1: TƯ DUY VÀ VÒNG LẶP 5 BƯỚC CỐT LÕI (Buổi 1)</h2>
+    <p>Để bắt đầu làm việc hiệu quả với AI trong vai trò người kiến tạo phần mềm, bạn cần nắm vững tư duy và quy trình làm việc sau:</p>
 
-    <h3>1. Vibe Coders &amp; Vibe Coding</h3>
+    <h3>1. Vibe Coding và Vibe Coders</h3>
     <ul>
       <li><strong>Vibe Coding</strong>: Mô hình phát triển phần mềm bằng ngôn ngữ tự nhiên, trong đó con người giữ vai trò điều phối, kiến trúc sư (Orchestrator/Architect) còn AI đóng vai trò người thực thi viết code (Executor).</li>
-      <li><strong>Vibe Coders</strong>: Là những người thách thức giới hạn của sáng tạo và công nghệ, tự tay thiết kế và tạo dựng ứng dụng, sản phẩm số theo mong muốn nhờ sự hỗ trợ của AI mà không cần viết code thủ công.</li>
-      <li><strong>Nguồn gốc &amp; Xu hướng</strong>: Thuật ngữ được đặt ra bởi <strong>Andrej Karpathy</strong> (Cựu Giám đốc AI Tesla &amp; Đồng sáng lập OpenAI). Từ điển <strong>Collins Dictionary</strong> đã chọn "vibe coding" làm <strong>Từ của năm 2025</strong> nhờ sự bùng nổ của nó toàn cầu. (Đọc thêm trên VnExpress: <a href="https://vnexpress.net/vibe-coding-tro-thanh-tu-cua-nam-2025-4961135.html" target="_blank">'Vibe coding' trở thành Từ của năm 2025</a>).</li>
+      <li><strong>Vibe Coders</strong>: Những người tự tay thiết kế và tạo dựng ứng dụng, sản phẩm số theo mong muốn nhờ sự hỗ trợ của AI mà không cần viết code thủ công.</li>
+      <li><strong>Nguồn gốc &amp; Xu hướng</strong>: Thuật ngữ được đặt ra bởi <strong>Andrej Karpathy</strong> (Cựu Giám đốc AI Tesla &amp; Đồng sáng lập OpenAI). Từ điển <strong>Collins Dictionary</strong> đã chọn "vibe coding" làm <strong>Từ của năm 2025</strong> nhờ sự bùng nổ của nó toàn cầu.</li>
     </ul>
 
     <div class="glass-panel info">
@@ -219,84 +213,69 @@
       <p style="margin-bottom: 0;">Hãy nhớ rằng bạn là người ra quyết định, chịu trách nhiệm cho kiến trúc, logic sản phẩm, và thiết lập bối cảnh. AI chỉ là trợ lý đắc lực giúp bạn viết và tối ưu hóa code. Đừng bao giờ prompt một cách mù quáng.</p>
     </div>
 
-    <h3>2. PRD &amp; User Story là gì?</h3>
-    <p>Để làm việc thành công với AI Agent, bạn cần giao tiếp bằng ngôn ngữ sản phẩm rõ ràng thay vì viết code. Có 2 khái niệm cốt lõi bạn cần nắm vững:</p>
-    <ul>
-      <li><strong>PRD (Product Requirement Document - Tài liệu Đặc tả Yêu cầu Sản phẩm)</strong>: Là văn bản mô tả tổng quan về mục tiêu ứng dụng, danh sách các tính năng chính, giao diện phác thảo và cấu trúc dữ liệu cần lưu trữ. PRD là "bản thiết kế" dẫn đường cho AI Agent, giúp AI hiểu bối cảnh mà không đoán mò.</li>
-      <li><strong>User Story (Câu chuyện Người dùng)</strong>: Là mô tả ngắn gọn về một tính năng dưới góc nhìn và mong muốn của người dùng cuối. Nó giúp cụ thể hóa các yêu cầu trong PRD mà không cần viết thuật toán hay cú pháp code.
-        <ul>
-          <li><strong>Cấu trúc chuẩn</strong>: <em>"Là một [vai trò], tôi muốn [hành động] để [lợi ích/giá trị]"</em>.</li>
-          <li><em>Ví dụ thực tế cho dự án LingoCard (Học từ vựng):</em>
-            <ul>
-              <li>User Story 1: <em>"Là một người tự học tiếng Anh, tôi muốn lật thẻ flashcard để tôi xem nghĩa tiếng Việt của từ."</em></li>
-              <li>User Story 2: <em>"Là một người dùng, tôi muốn bấm nút 'Lưu từ mới' để thông tin từ vựng của tôi được lưu lại trình duyệt, reload trang không bị mất."</em></li>
-            </ul>
-          </li>
-        </ul>
-      </li>
-      <li><strong>Mối liên hệ</strong>: PRD chứa các User Stories đại diện cho nghiệp vụ ➔ Kỹ năng <code>/to-issues</code> phân rã các User Stories này thành các <strong>Issue</strong> nhỏ (lát cắt dọc / Tracer Bullets) để AI bắt tay vào viết code cho từng phần.</li>
-    </ul>
-
-    <h3>3. Làm chủ Cursor IDE &amp; Phím tắt</h3>
-    <p>Cursor IDE là môi trường làm việc chính của chúng ta. Bạn cần ghi nhớ các tổ hợp phím tắt cốt lõi:</p>
-    <ul>
-      <li><strong>Mở Chat Panel (`Cmd + L` / `Ctrl + L`)</strong>: Đặt câu hỏi tìm hiểu code hoặc yêu cầu AI giải thích lỗi.</li>
-      <li><strong>Mở Composer (`Cmd + I` / `Ctrl + I`)</strong>: Chế độ Agent đa file thông minh nhất, tự động viết và sửa đổi nhiều file theo yêu cầu.</li>
-      <li><strong>Quản lý ngữ cảnh (`@` tag)</strong>: Nạp các file (`@Files`), thư mục (`@Folders`), hoặc tài liệu web (`@Web`) trực tiếp vào khung chat để định hướng AI.</li>
-    </ul>
-
-    <h3>4. Quy trình Kiểm soát 6 Lớp &amp; Vòng lặp 5 Bước</h3>
-    <ul>
-      <li><strong>Quy trình 6 lớp</strong>: Quy trình chuẩn để kiểm soát dự án phức tạp tránh AI viết code lung tung: <strong>PRD/Spec</strong> (Đặc tả lưu tại <code>/docs/</code> dưới dạng file đơn <code>/docs/PRD.md</code> hoặc file riêng theo tính năng qua kỹ năng <code>/to-prd</code>) ➔ <strong>Phân rã Issue/Task</strong> (Chia nhỏ PRD lớn thành các lát cắt dọc Tracer Bullets qua kỹ năng <code>/to-issues</code>) ➔ <strong>Wireframe &amp; User Flow</strong> (Phác thảo trực quan bằng <strong>Excalidraw MCP</strong>) ➔ <strong>Plan</strong> (Kế hoạch sửa file) ➔ <strong>Context</strong> (Nạp file qua @) ➔ <strong>Review &amp; Iterate</strong> (Rà soát Diff).</li>
-      <li><strong>Vòng lặp 5 bước phát triển tính năng</strong>: Ý tưởng/Phác thảo ➔ Prompt khởi tạo ➔ Trải nghiệm thử ➔ Prompt sửa lỗi/cải tiến ➔ Đánh giá &amp; Lặp lại.</li>
-    </ul>
+    <h3>2. Vòng lặp 5 bước của Vibe Coding</h3>
+    <p>Đây là quy trình cốt lõi giúp bạn tự tay phát triển ứng dụng cá nhân đầu tiên từ ý tưởng ở Buổi 1:</p>
+    <ol>
+      <li><strong>Ý tưởng (Idea)</strong>: Xác định rõ tính năng cụ thể muốn xây dựng (Ví dụ: app học từ vựng LingoCard).</li>
+      <li><strong>Mô tả (Prompt)</strong>: Viết yêu cầu bằng tiếng Việt rõ ràng, ngắn gọn và chia nhỏ các bước.</li>
+      <li><strong>Thực thi (Execute)</strong>: Đưa prompt vào các công cụ sinh giao diện (v0.dev / Lovable.dev) để AI viết code.</li>
+      <li><strong>Kiểm thử (Test)</strong>: Chạy thử ứng dụng trên trình duyệt, nhấn thử các nút xem hoạt động đúng logic không.</li>
+      <li><strong>Lặp &amp; Mở rộng (Iterate)</strong>: Nhập tiếp prompt để tinh chỉnh giao diện, sửa lỗi hoặc thêm tính năng tiếp theo.</li>
+    </ol>
 
     <hr>
 
-    <h2>PHẦN 2: THIẾT LẬP NGỮ CẢNH &amp; CỨU HỘ MÃ NGUỒN</h2>
+    <h2>PHẦN 2: LÀM CHỦ CURSOR IDE &amp; LƯU TRỮ LOCAL STORAGE (Buổi 2)</h2>
     
-    <h3>1. Quản lý ngữ cảnh bằng `CLAUDE.md`</h3>
-    <p>Tệp tin `CLAUDE.md` nằm ở thư mục gốc của dự án đóng vai trò là <strong>bộ nhớ dài hạn</strong> của AI. File này ghi nhớ các câu lệnh chạy dev, quy chuẩn thiết kế, và cấu trúc thư mục của dự án để AI đọc hiểu ngay lập tức mỗi khi bạn bắt đầu một phiên chat mới.</p>
-
-    <h3>2. Cứu hộ mã nguồn bằng Git Rollback</h3>
+    <h3>1. Phím tắt Cursor IDE cốt lõi</h3>
     <ul>
-      <li><strong>Bẫy sửa lỗi (Fix Loop)</strong>: Tránh tình trạng prompt AI sửa lỗi liên tiếp quá 3 lần mà phát sinh thêm lỗi mới hoặc làm hỏng app nghiêm trọng hơn.</li>
-      <li><strong>Git Discard Changes</strong>: Nhấp vào tab Source Control (bên trái Cursor), chọn biểu tượng mũi tên xoay ngược (Discard Changes) tại file bị hỏng để khôi phục nhanh dự án về trạng thái chạy tốt gần nhất. Đây là phao cứu sinh quan trọng của Vibe Coder.</li>
+      <li><strong>Mở Chat Panel (`Cmd/Ctrl + L`)</strong>: Khung hỏi đáp hỗ trợ tìm hiểu code, giải thích hoặc sửa lỗi nhỏ ở chế độ <strong>Ask Mode</strong>.</li>
+      <li><strong>Mở Composer (`Cmd/Ctrl + I`)</strong>: Chế độ Agent đa file thông minh nhất, tự động sửa và tạo mới nhiều tệp ở chế độ <strong>Agent Mode</strong>.</li>
+      <li><strong>Nạp ngữ cảnh (`@` tag)</strong>: Gõ phím `@` để nạp các file (`@Files`), thư mục (`@Folders`) làm ngữ cảnh chính xác cho AI.</li>
+      <li><strong>Phân biệt Ask vs Agent</strong>: Ask Mode chỉ giải thích bằng chữ; Agent Mode trực tiếp ghi/sửa code trong file.</li>
+    </ul>
+
+    <h3>2. Lưu trữ dữ liệu Local Storage</h3>
+    <p>Mặc định, dữ liệu lưu trong bộ nhớ tạm (React State) sẽ bị mất khi bạn tải lại trang (F5). <strong>Local Storage</strong> là bộ nhớ của trình duyệt giúp lưu trữ dữ liệu tại chỗ bền vững. Bạn sử dụng Cursor Composer yêu cầu: <em>"Hãy sửa `@App.tsx` lưu danh sách dữ liệu vào Local Storage để khi F5 tải lại trang không bị mất dữ liệu."</em></p>
+
+    <h3>3. Quy trình tự sửa lỗi qua Chrome Console</h3>
+    <p>Khi ứng dụng bị hỏng hoặc nút bấm không hoạt động, hãy áp dụng quy trình cứu hộ lỗi:</p>
+    <ol>
+      <li>Nhấp chuột phải vào trang web ➔ Chọn **Inspect** (Kiểm tra) ➔ tab **Console**.</li>
+      <li>Tìm các thông báo lỗi màu đỏ. Sao chép (Copy) toàn bộ log lỗi đó.</li>
+      <li>Dán vào Cursor Chat panel (`Cmd/Ctrl + L`) kèm prompt: <em>"Trình duyệt báo lỗi này: [dán lỗi]. Hãy giải thích nguyên nhân và cách sửa lỗi."</em></li>
+    </ol>
+
+    <hr>
+
+    <h2>PHẦN 3: WORKFLOW 4 LỚP CHUYÊN NGHIỆP (Buổi 3)</h2>
+    <p>Để phát triển dự án bền vững và có kỷ luật, bạn cần áp dụng Workflow 4 lớp ở Buổi 3:</p>
+    <ul>
+      <li><strong>Lớp 1: PRD/Spec (Viết Đặc tả ngắn)</strong>: Tạo file <code>/docs/PRD.md</code> ghi rõ yêu cầu nghiệp vụ, giao diện của tính năng trước khi code, giúp AI định hướng chính xác, tránh tự bịa tính năng.</li>
+      <li><strong>Lớp 2: Plan (Lập kế hoạch)</strong>: Mở Composer, nạp <code>@docs/PRD.md</code> ở chế độ <strong>Plan Mode</strong> và yêu cầu AI lên kế hoạch sửa file. Học viên rà soát và duyệt kế hoạch trước khi cho AI code.</li>
+      <li><strong>Lớp 3: Context Control (Bộ nhớ CLAUDE.md)</strong>: Tạo tệp <code>CLAUDE.md</code> ở thư mục gốc chứa các lệnh dev (<code>npm run dev</code>) và quy chuẩn thiết kế CSS để AI luôn tuân thủ mỗi khi mở chat mới.</li>
+      <li><strong>Lớp 4: Review &amp; Rollback (Kiểm soát Git)</strong>: Rà soát màn hình so sánh <strong>Diff</strong> kỹ càng trước khi bấm <strong>Accept</strong>. Nếu AI đi vào vòng lặp lỗi (Fix Loop), hãy mở tab <strong>Source Control</strong> bên trái Cursor, chọn file lỗi bấm <strong>Discard Changes</strong> (Git Rollback) để quay về trạng thái chạy tốt gần nhất.</li>
     </ul>
 
     <hr>
 
-    <h2>PHẦN 3: 10 QUY TẮC VÀNG KHI VIBE CODING</h2>
+    <h2>PHẦN 4: 10 QUY TẮC VÀNG CHO VIBE CODER</h2>
     
     <div class="glass-panel warning">
-      <div class="panel-title">⚠️ 10 Sự thật Vàng cho Vibe Coder</div>
+      <div class="panel-title">⚠️ 10 Quy tắc Vàng cho Vibe Coder</div>
       <ol style="margin-bottom: 0; padding-left: 20px;">
-        <li><strong>AI chắc chắn sẽ sinh lỗi</strong>: Đừng tin AI 100%. AI giỏi dựng khung nhưng hay viết sai lỗi chính tả chi tiết (như RETAIIL, CYBERSEURITY). Hãy luôn rà soát.</li>
-        <li><strong>Cấm prompt "một phát ăn ngay"</strong>: Không yêu cầu làm toàn bộ ứng dụng lớn cùng một lúc. Hãy chia nhỏ tính năng.</li>
-        <li><strong>PRD tiết kiệm 80% thời gian</strong>: Viết yêu cầu rõ ràng bằng tiếng Việt trước khi code. Bạn có thể lưu trong một file <code>/docs/PRD.md</code> hoặc chia nhỏ thành các file PRD theo tính năng (ví dụ: <code>/docs/prd-auth.md</code>) thông qua kỹ năng <code>/to-prd</code>.</li>
-        <li><strong>Luôn bắt AI lập kế hoạch</strong>: Yêu cầu AI đề xuất các file cần sửa trước khi cho phép AI thực thi code (Plan Mode).</li>
-        <li><strong>Kiểm duyệt kỹ màn hình Diff</strong>: Rà soát từng dòng đỏ (xóa) và xanh (thêm) trước khi bấm Accept.</li>
-        <li><strong>Cung cấp ngữ cảnh chính xác</strong>: Sử dụng tag `@` để chỉ định đúng file tham chiếu, tránh AI bị ảo tưởng.</li>
-        <li><strong>Lưu trữ dữ liệu có lộ trình</strong>: Bắt đầu từ lưu dữ liệu tạm thời (In-memory / Local Storage) trên Frontend trước khi kết nối database thật.</li>
-        <li><strong>Git Rollback là phao cứu sinh</strong>: Bấm Discard Changes khi dự án bị lỗi hỏng nặng để làm lại từ trạng thái chạy tốt.</li>
-        <li><strong>Phối hợp AI Agent Squad</strong>: Không dùng một công cụ cho mọi việc. Hãy phối hợp nhịp nhàng: Kỹ năng <code>/to-prd</code> viết yêu cầu ➔ Kỹ năng <code>/to-issues</code> phân rã thành các lát cắt dọc ➔ <strong>Excalidraw MCP</strong> vẽ phác thảo wireframe ➔ v0/Lovable dựng giao diện ➔ Cursor lập trình logic.</li>
-        <li><strong>Tư duy sản phẩm quan trọng hơn cú pháp</strong>: Khả năng mô tả logic bằng ngôn ngữ tự nhiên quan trọng hơn việc nhớ cú pháp code.</li>
+        <li><strong>AI chắc chắn sẽ sinh lỗi</strong>: Đừng tin AI 100%. AI giỏi dựng khung nhưng hay viết sai lỗi chính tả chi tiết. Hãy luôn kiểm thử và đọc soát code.</li>
+        <li><strong>Cấm prompt "một phát ăn ngay"</strong>: Không bao giờ yêu cầu AI làm cả một ứng dụng khổng lồ trong một câu lệnh. Hãy chia nhỏ tính năng.</li>
+        <li><strong>PRD tiết kiệm 80% thời gian</strong>: Viết rõ các tính năng và logic bằng tiếng Việt trước khi code vào file <code>/docs/PRD.md</code>.</li>
+        <li><strong>Luôn bắt AI lập kế hoạch trước khi code</strong>: Yêu cầu AI đề xuất các file cần sửa trước (Plan Mode) để bạn duyệt rồi mới thực thi.</li>
+        <li><strong>Kiểm duyệt kỹ màn hình so sánh Diff</strong>: Rà soát từng dòng đỏ và xanh trước khi bấm Accept.</li>
+        <li><strong>Cung cấp ngữ cảnh chính xác</strong>: Sử dụng các thẻ tag <code>@</code> trong Cursor chat để chỉ định đúng file tham chiếu, tránh AI bị ảo tưởng.</li>
+        <li><strong>Lưu trữ dữ liệu có lộ trình</strong>: Bắt đầu bằng việc lưu dữ liệu tạm thời (Local Storage / In-memory) trên Frontend trước để kiểm tra logic.</li>
+        <li><strong>Git Rollback (Discard Changes) là phao cứu sinh</strong>: Khi AI sửa lỗi làm hỏng app nặng, hãy Discard Changes trong tab Source Control để quay về trạng thái hoạt động tốt gần nhất.</li>
+        <li><strong>Sử dụng AI đúng việc</strong>: Lovable/v0 để dựng giao diện thô ban đầu; Cursor IDE để tinh chỉnh logic chi tiết và sửa lỗi.</li>
+        <li><strong>Tư duy sản phẩm và logic quan trọng hơn cú pháp</strong>: Khả năng mô tả logic bằng ngôn ngữ tự nhiên quan trọng hơn việc nhớ cú pháp code.</li>
       </ol>
     </div>
-
-    <hr>
-
-    <h2>PHẦN 4: PHỤ LỤC QUÀ TẶNG BẢN ĐỒ TỰ HỌC E-LEARNING (10 PHẦN NÂNG CAO)</h2>
-    <p>Dành cho học viên có nhu cầu mở rộng kiến thức full-stack, tích hợp cơ sở dữ liệu và sáng tạo nghệ thuật số sau khóa học 3 buổi chính:</p>
-    
-    <ul>
-      <li><span class="badge bonus">Bonus</span> <strong>Canva Code (Phần 2)</strong>: Tạo nhanh các MVP tối giản và biểu đồ tương tác báo cáo dữ liệu trực tiếp trên Canva.</li>
-      <li><span class="badge bonus">Bonus</span> <strong>Google Stitch &amp; Studio (Phần 3)</strong>: Thiết kế wireframe/giao diện và sinh mã nguồn tự động qua quy trình phân vai Design Agent &amp; Developer Agent.</li>
-      <li><span class="badge bonus">Bonus</span> <strong>Progressive Web App - PWA (Phần 3)</strong>: Cài đặt và chạy ứng dụng trực tiếp trên màn hình điện thoại di động cá nhân.</li>
-      <li><span class="badge bonus">Bonus</span> <strong>Nano Banana (Phần 4-5)</strong>: Bộ công cụ AI hỗ trợ sáng tạo nghệ thuật quảng cáo (AI StoryBoard, Banner Ads Studio, Comic AI).</li>
-      <li><span class="badge bonus">Bonus</span> <strong>Supabase Cloud Database &amp; Auth (Phần 8-9)</strong>: Đăng ký Supabase, kết nối API và đồng bộ dữ liệu CMS, thực hiện CRUD và bảo mật form đăng nhập Admin bằng Supabase Auth.</li>
-      <li><span class="badge bonus">Bonus</span> <strong>Publish &amp; Custom Domain (Phần 10)</strong>: Triển khai dự án chạy thực tế trực tuyến với tên miền riêng cá nhân.</li>
-    </ul>
   </div>
 </body>
 </html>

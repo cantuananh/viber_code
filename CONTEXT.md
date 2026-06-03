@@ -1,46 +1,52 @@
 # Vibe Coding 101 - Glossary of Terms
 
-Tài liệu này lưu trữ các thuật ngữ chuẩn và ranh giới định nghĩa được thống nhất cho khóa học Vibe Coding 101.
+Tài liệu này lưu trữ các thuật ngữ chuẩn và ranh giới định nghĩa được thống nhất cho khóa học **Vibe Coding 101** của CodeGym.
 
 ---
 
 ## Glossary (Thuật ngữ)
 
-### Lưu dữ liệu & Trạng thái (Data Persistence & State Management)
-*   **Trọng tâm cốt lõi (Khóa 3 buổi):** Lưu trữ tạm thời (In-memory State) và Bộ nhớ trình duyệt (Local Storage) trên Frontend ở Buổi 1 & 2. Nâng cấp lên lưu trữ đám mây qua **Supabase Cloud Database & Auth** ở Buổi 3 để lưu trữ thực tế và quản lý đăng nhập bảo mật.
-*   **Yêu cầu tốt nghiệp:** Để tối ưu hóa tỷ lệ hoàn thành dự án của người mới bắt đầu (không bị nghẽn bởi các sự cố tài khoản hay đường truyền), ứng dụng chạy in-memory/local storage là đủ điều kiện xếp loại **ĐẠT**. Hoàn thiện tích hợp Supabase DB & Auth sẽ đạt xếp loại **XUẤT SẮC**.
+### 1. Vibe Coding (Vibe Code)
+Mô hình phát triển phần mềm bằng ngôn ngữ tự nhiên, trong đó con người đóng vai trò là Nhà thiết kế, Người điều phối và Người kiểm duyệt (Orchestrator, Architect, Reviewer), còn các AI Agent (như Cursor, v0, Lovable, Claude, GitHub Copilot) đóng vai trò là Người thực thi (Executor). Con người tập trung vào việc mô tả ý tưởng, thiết lập ngữ cảnh và kiểm soát chất lượng code thay vì viết code thủ công.
 
-### Supabase & Cloud Backend
-Nền tảng Backend-as-a-Service (BaaS) cung cấp cơ sở dữ liệu PostgreSQL đám mây và hệ thống xác thực người dùng (Auth) có sẵn qua API, giúp Vibe Coders dễ dàng kết nối ứng dụng Frontend mà không cần tự lập trình hệ thống máy chủ Backend phức tạp từ đầu.
+### 2. Vòng lặp 5 bước (5-Step Vibe Coding Loop)
+Quy trình cốt lõi mà học viên áp dụng ở Buổi 1 khi phát triển sản phẩm với AI:
+1.  **Ý tưởng (Idea)**: Xác định rõ tính năng muốn xây dựng.
+2.  **Mô tả (Prompt)**: Diễn đạt yêu cầu bằng ngôn ngữ tự nhiên rõ ràng.
+3.  **Thực thi (Execute)**: Để AI sinh mã nguồn hoặc chỉnh sửa code.
+4.  **Kiểm thử (Test)**: Chạy thử trên trình duyệt để phát hiện lỗi.
+5.  **Lặp & Mở rộng (Iterate)**: Sửa lỗi và phát triển thêm tính năng qua nhiều vòng prompt liên tiếp.
 
-### SQL Script ăn sẵn (Database Script)
-Đoạn mã truy vấn SQL được cung cấp sẵn để chạy trực tiếp trên Supabase SQL Editor, giúp tự động tạo nhanh cấu trúc bảng dữ liệu (như bảng `cards` cho dự án LingoCard) và thiết lập chính sách Row Level Security (RLS) cho phép đọc/ghi dữ liệu công khai, tiết kiệm thời gian thiết kế cơ sở dữ liệu trên lớp.
+### 3. Bộ công cụ AI Agent Squad
+Tập hợp các công cụ AI hỗ trợ phát triển phần mềm nhanh chóng:
+*   **v0.dev / Lovable.dev**: Sinh nhanh giao diện (Frontend Layout) và ứng dụng web tương tác cực đẹp từ prompt.
+*   **Cursor IDE**: Môi trường lập trình tích hợp AI (IDE) chuyên dụng, nơi học viên thực hiện vibe code, quản lý context và sửa lỗi.
+*   **Claude / GPT-4o / GitHub Copilot**: Các mô hình ngôn ngữ lớn làm việc trợ lý hỗ trợ hỏi đáp, giải thích và gợi ý code.
 
-### Vibe Coding (Vibe Code)
-Mô hình phát triển phần mềm bằng ngôn ngữ tự nhiên, trong đó con người đóng vai trò là Nhà thiết kế, Người điều phối và Người kiểm duyệt (Orchestrator, Architect, Reviewer), còn các AI Agent (như Cursor, v0, Lovable) đóng vai trò là Người thực thi (Executor). Con người tập trung vào việc mô tả ý tưởng, thiết lập ngữ cảnh và kiểm soát chất lượng code thay vì viết code thủ công.
+### 4. Các tính năng cốt lõi của Cursor IDE
+*   **Chat Panel (`Cmd/Ctrl + L`)**: Khung hỏi đáp hỗ trợ tìm hiểu mã nguồn, giải thích lỗi hoặc yêu cầu chỉnh sửa nhỏ.
+*   **Agent Mode / Composer (`Cmd/Ctrl + I`)**: Chế độ tác nhân đa file, tự động lập kế hoạch và sửa đổi mã nguồn trên nhiều tệp tin cùng lúc.
+*   **Context Tags (`@`)**: Thao tác nạp các file (`@Files`), thư mục (`@Folders`), hoặc trang web tài liệu (`@Web`) làm ngữ cảnh đầu vào cho AI.
+*   **Phân biệt Ask vs Agent**: Chế độ Ask chỉ trả lời giải thích bằng chữ, chế độ Agent trực tiếp can thiệp chỉnh sửa mã nguồn.
 
-### AI Agent Squad
-Mô hình làm việc phối hợp nhiều công cụ AI khác nhau cho từng công đoạn chuyên biệt trong dự án. Ví dụ: Dùng kỹ năng `/to-prd` (mattpocock/skills) để lên tài liệu yêu cầu, kỹ năng `/to-issues` để phân rã task thành các issue nhỏ, Excalidraw MCP để vẽ wireframe, v0/Lovable để làm giao diện (UX/UI Designer), và Cursor để lập trình logic và tinh chỉnh cấu trúc dự án (Developer).
+### 5. Lưu trữ dữ liệu phía trình duyệt (Local Storage & State)
+*   **Trọng tâm kỹ thuật**: Để tối giản hóa việc phát triển cho người mới bắt đầu, khóa học tập trung vào việc quản lý trạng thái tại chỗ (Client-side State) và lưu trữ dữ liệu bền vững qua **Local Storage** của trình duyệt (giúp dữ liệu không bị mất đi khi F5 tải lại trang).
 
-### Đánh giá đầu vào (Entrance Placement Test)
-Bài khảo sát đánh giá năng lực cơ bản của học viên trước khóa học, tập trung vào khả năng sử dụng máy tính cơ bản, tư duy logic, mức độ quen thuộc với các chatbot AI và độ tự tin khi làm theo hướng dẫn. Bài kiểm tra hoàn toàn không yêu cầu kiến thức lập trình hay thuật toán.
+### 6. Workflow 4 lớp chuyên nghiệp (4-Layer Workflow)
+Quy trình phát triển phần mềm có kỷ luật được học ở Buổi 3:
+1.  **PRD/Spec (Lớp 1)**: Viết tài liệu đặc tả sản phẩm ngắn gọn trước khi vibe code.
+2.  **Plan (Lớp 2)**: Sử dụng Plan Mode hoặc yêu cầu AI lên kế hoạch thực hiện từng bước trước khi bắt đầu sửa code.
+3.  **Context (Lớp 3)**: Sử dụng các tệp cấu hình dài hạn như `CLAUDE.md` hoặc `Cursor Rules` để lưu trữ quy tắc của dự án.
+4.  **Review & Iterate (Lớp 4)**: Đọc soát kế hoạch và mã nguồn AI sinh ra trước khi chấp nhận (Accept), sử dụng Git để quản lý phiên bản.
 
-### Sản phẩm cá nhân (Personal Project / Lab Projects)
-*   **Dự án cốt lõi (Khóa 3 buổi):** Ứng dụng tương tác chạy hoàn toàn trên trình duyệt sử dụng Client-side State / Local Storage (ví dụ: LingoCard - học từ vựng, Pomodoro Focus - đếm giờ tập trung, Habit Tracker - theo dõi thói quen).
-*   **Dự án Quà tặng mở rộng (E-learning 10 phần):**
-    1. Ứng dụng/biểu đồ báo cáo đơn giản (Canva Code).
-    2. Ứng dụng học tiếng Anh phong cách Duolingo chạy PWA di động (Google Stitch & Studio).
-    3. AI Storyboard / Comic AI (Nano Banana).
-    4. Hệ thống Mini CMS quản trị Landing Page kết nối cơ sở dữ liệu (v0 + Supabase).
+### 7. Đặc tả sản phẩm ngắn (Mini PRD)
+Tài liệu viết bằng tiếng Việt mô tả ngắn gọn về mục tiêu, giao diện và logic của ứng dụng. Học viên sử dụng các công cụ AI hỗ trợ viết PRD hoặc kỹ năng cấu trúc của dự án để làm tài liệu định hướng cho AI Agent hiểu rõ bối cảnh dự án.
 
-### Khôi phục mã nguồn (Git Rollback & Revert Version)
-Hành động hủy bỏ các chỉnh sửa bị lỗi hoặc không mong muốn do AI tạo ra để đưa dự án về trạng thái ổn định gần nhất. Trong khóa học này, việc khôi phục được thực hiện qua giao diện Git UI (nút Discard Changes trong Cursor) hoặc tính năng History/Version của các nền tảng no-code như v0 và Lovable.
+### 8. User Story (Câu chuyện Người dùng)
+Mô tả tính năng từ góc nhìn của người dùng cuối. Cấu trúc chuẩn: *"Là một [vai trò], tôi muốn [hành động] để [lợi ích/giá trị]"*. Ví dụ: *"Là một người dùng, tôi muốn lưu danh sách công việc hàng ngày vào trình duyệt để không bị mất khi tải lại trang."*
 
-### Đặc tả sản phẩm ngắn (Mini PRD)
-Tài liệu mô tả ngắn gọn về tính năng, mục tiêu và giao diện của sản phẩm được viết bằng tiếng Việt tự nhiên, sử dụng kỹ năng `/to-prd` từ bộ `mattpocock/skills` để AI tự động cấu trúc, làm cơ sở đầu vào giúp AI hiểu rõ ngữ cảnh thiết kế. Tài liệu này có thể lưu trong thư mục `/docs` dưới dạng một file duy nhất (ví dụ: `/docs/PRD.md`) hoặc chia nhỏ thành nhiều file PRD theo từng tính năng (ví dụ: `/docs/prd-auth.md`, `/docs/prd-cms.md`) để làm ngữ cảnh tham chiếu tối ưu cho AI Agent.
+### 9. Khôi phục mã nguồn (Git Rollback / Discard Changes)
+Phao cứu sinh giúp học viên khôi phục lại trạng thái chạy tốt gần nhất của mã nguồn khi bị rơi vào vòng lặp sửa lỗi của AI (Fix Loop). Trong Cursor, học viên sử dụng tính năng **Discard Changes** trong tab Source Control để rollback nhanh chóng.
 
-### User Story (Câu chuyện Người dùng)
-Mô tả ngắn gọn về một tính năng sản phẩm từ góc nhìn và mong muốn của người dùng cuối. Trong Vibe Coding, User Story giúp con người đặc tả chính xác nghiệp vụ mà không cần sa đà vào chi tiết kỹ thuật. Cấu trúc chuẩn: *"Là một [vai trò], tôi muốn [hành động] để [lợi ích/giá trị]"*. Ví dụ: *"Là một người học tiếng Anh, tôi muốn lật thẻ flashcard để xem nghĩa tiếng Việt của từ vựng."*
-
-### Phân rã Task (Task Decomposition / Issue Slicing)
-Phương pháp phân tách tài liệu PRD lớn hoặc các tính năng phức tạp thành các phần việc nhỏ hơn (Issue) độc lập và chạy được từ đầu đến cuối (dạng lát cắt dọc - Tracer Bullets hoặc Vertical Slices). Trong Vibe Coding, việc phân rã được thực hiện tự động qua kỹ năng `/to-issues` (từ bộ `mattpocock/skills`), giúp AI Agent giải quyết từng bài toán nhỏ một cách chính xác mà không bị tràn ngữ cảnh, lấy cảm hứng từ cấu trúc các dự án challenge mẫu.
+### 10. Đánh giá đầu vào (Entrance Placement Test)
+Bài đánh giá nhẹ nhàng về khả năng sử dụng máy tính, tư duy logic cơ bản và mức độ quen thuộc với các chatbot AI. Không kiểm tra cú pháp lập trình.

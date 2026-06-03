@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>{{presentation_title}} - Slide Thuyết Trình CodeGym</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <!-- Reveal.js CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/theme/white.css" id="theme">
+  
+  <!-- Highlight.js theme for code syntax highlighting (Monokai dark background inside card for high contrast code reading) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4/plugin/highlight/monokai.css">
+
+  <!-- Google Fonts hỗ trợ tiếng Việt tốt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;700;800&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      /* Background CodeGym light theme */
+      --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #eef2f6 100%);
+      
+      /* CodeGym brand colors */
+      --color-primary: #272882;    /* Xanh dương đậm chủ đạo */
+      --color-accent: #f15a29;     /* Cam CodeGym */
+      
+      /* Semantic colors for light mode mapping */
+      --cyan: #272882;             
+      --pink: #f15a29;             
+      --green: #10b981;            
+      --yellow: #f59e0b;           
+      --red: #ef4444;              
+      
+      /* Glassmorphism settings for light mode */
+      --glass-bg: rgba(255, 255, 255, 0.75);
+      --glass-border: rgba(39, 40, 130, 0.12);
+      --text-main: #1e293b;        
+      --text-muted: #475569;       
+      
+      --font-main: 'Be Vietnam Pro', sans-serif;
+      --font-code: 'Fira Code', monospace;
+    }
+
+    .reveal {
+      font-family: var(--font-main) !important;
+      background: var(--bg-gradient);
+      color: var(--text-main);
+    }
+
+    /* Heading Styles */
+    .reveal h1, .reveal h2, .reveal h3, .reveal h4, .reveal h5, .reveal h6 {
+      font-family: var(--font-main);
+      text-transform: none;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      text-shadow: none;
+    }
+
+    .reveal h1 {
+      font-size: 2.2em;
+      color: var(--color-primary);
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .reveal h2 {
+      font-size: 1.45em;
+      color: var(--color-primary);
+      margin-bottom: 25px;
+      font-weight: 800;
+      position: relative;
+      display: inline-block;
+      padding-bottom: 8px;
+    }
+    .reveal h2::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--color-accent), var(--color-primary));
+      border-radius: 2px;
+    }
+
+    .reveal h3 {
+      font-size: 1.05em;
+      color: var(--color-primary);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .reveal h4 {
+      font-size: 0.9em;
+      color: var(--color-primary);
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+
+    /* Layout Elements */
+    .split-screen {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: stretch;
+      text-align: left;
+      margin-top: 10px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      align-items: stretch;
+      text-align: left;
+      margin-top: 10px;
+    }
+
+    .glass-panel, .card {
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px) saturate(180%);
+      -webkit-backdrop-filter: blur(12px) saturate(180%);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 18px 24px;
+      box-shadow: 0 8px 32px 0 rgba(39, 40, 130, 0.05);
+      margin-bottom: 10px;
+      transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+      text-align: left;
+    }
+
+    .glass-panel:hover, .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(39, 40, 130, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      border-color: rgba(39, 40, 130, 0.25);
+    }
+
+    /* Typography inside slides */
+    .reveal p, .reveal li {
+      font-size: 0.75em;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    .reveal strong {
+      color: var(--color-primary);
+      font-weight: 700;
+    }
+
+    /* Custom Lists */
+    ul.custom-list {
+      list-style: none;
+      margin-left: 0 !important;
+      padding-left: 0 !important;
+    }
+
+    ul.custom-list li {
+      position: relative;
+      padding-left: 30px !important;
+      margin-bottom: 12px !important;
+      font-size: 0.75em;
+    }
+
+    ul.custom-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      width: 20px;
+      height: 20px;
+      background: rgba(39, 40, 130, 0.08);
+      color: var(--color-primary);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 0.7em;
+      font-weight: 900;
+    }
+
+    /* Code Container / Editor mockup */
+    .code-container {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+      margin-bottom: 10px;
+    }
+
+    .code-header {
+      background: #0f172a;
+      padding: 8px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .window-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .dot.red { background: #ef4444; }
+    .dot.yellow { background: #f59e0b; }
+    .dot.green { background: #10b981; }
+
+    .code-lang {
+      font-family: var(--font-code);
+      font-size: 0.65em;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    .reveal pre {
+      margin: 0;
+      width: 100%;
+      box-shadow: none;
+      background: #1e293b;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .reveal pre code {
+      font-family: var(--font-code) !important;
+      font-size: 0.85em !important;
+      line-height: 1.5 !important;
+      padding: 16px !important;
+      max-height: 520px;
+    }
+
+    /* Quiz Widget Styles */
+    .quiz-container {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 32px 0 rgba(39, 40, 130, 0.05);
+      text-align: left;
+    }
+
+    .quiz-option {
+      background: #ffffff;
+      border: 1px solid var(--glass-border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      font-size: 0.75em;
+      transition: all 0.2s ease;
+    }
+
+    .quiz-option:hover {
+      background: rgba(39, 40, 130, 0.05);
+      border-color: var(--color-primary);
+      transform: translateX(4px);
+    }
+
+    .quiz-option.correct {
+      background: rgba(16, 185, 129, 0.1) !important;
+      border-color: var(--green) !important;
+      color: #065f46;
+      font-weight: bold;
+    }
+
+    .quiz-option.incorrect {
+      background: rgba(239, 68, 68, 0.1) !important;
+      border-color: var(--red) !important;
+      color: #991b1b;
+      font-weight: bold;
+    }
+
+    .quiz-feedback {
+      margin-top: 15px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 0.7em;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CodeGym Branding Overlay -->
+  <div class="brand-gradient-line" style="position: fixed; top: 0; left: 0; width: 100%; height: 5px; background: linear-gradient(90deg, #ff8a00 0, #ff8a00 34%, #6366f1 64%, #6366f1 100%); z-index: 99;"></div>
+  <div class="logo-overlay" style="position: fixed; top: 15px; left: 25px; z-index: 99; display: flex; align-items: center; gap: 10px; pointer-events: none;">
+    <img src="https://codegym.vn/wp-content/uploads/2026/03/CodeGym-Logo.webp" alt="CodeGym Logo" style="height: 24px; opacity: 0.9;">
+    <span style="color: rgba(39, 40, 130, 0.3); font-size: 0.7em;">|</span>
+    <span style="color: var(--color-primary); opacity: 0.8; font-size: 0.7em; font-family: 'Be Vietnam Pro', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">{{presentation_topic}}</span>
+  </div>
+
+  <div class="reveal">
+    <div class="slides">
+
+      {{slides_placeholder}}
+
+    </div>
+  </div>
+
+  <!-- Reveal.js JavaScript and plugins -->
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4/plugin/notes/notes.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4/plugin/highlight/highlight.js"></script>
+  <script>
+    // Khởi tạo Reveal.js với các thiết lập tối ưu của CodeGym
+    Reveal.initialize({
+      hash: true,
+      slideNumber: 'c/t',
+      controls: true,
+      progress: true,
+      keyboard: true,
+      overview: true,
+      center: true,
+      touch: true,
+      
+      // Cấu hình kích thước slide chuẩn
+      width: 1150,
+      height: 850,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 2.0,
+
+      // Cấu hình hiệu ứng chuyển slide
+      transition: 'slide', // none/fade/slide/convex/concave/zoom
+      transitionSpeed: 'default',
+
+      // Tích hợp plugins cho code syntax và kịch bản giảng viên (notes)
+      plugins: [ RevealHighlight, RevealNotes ]
+    });
+
+    // Lắng nghe các sự kiện của Reveal.js để kích hoạt các custom animations/triggers
+    Reveal.on('slidechanged', event => {
+      const slideId = event.currentSlide.getAttribute('id');
+      if (slideId) {
+        const eventName = `slide-active-${slideId}`;
+        const customEvent = new CustomEvent(eventName);
+        document.dispatchEvent(customEvent);
+      }
+    });
+
+    Reveal.on('ready', event => {
+      const slideId = event.currentSlide.getAttribute('id');
+      if (slideId) {
+        const eventName = `slide-active-${slideId}`;
+        const customEvent = new CustomEvent(eventName);
+        document.dispatchEvent(customEvent);
+      }
+    });
+  </script>
+</body>
+</html>
