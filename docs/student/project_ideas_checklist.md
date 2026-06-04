@@ -29,6 +29,13 @@ Học viên lựa chọn 01 trong các đề bài dưới đây để phát tri�
     *   *Buổi 2 (Cursor & Local Storage)*: Dùng Cursor IDE sửa lỗi bất đồng bộ của Timer, thêm tính năng lưu số phiên tập trung đã hoàn thành vào Local Storage của trình duyệt.
     *   *Buổi 3 (Workflow 4 lớp)*: Viết PRD đặc tả tính năng tùy chỉnh thời gian làm việc/nghỉ ngơi, sử dụng Plan Mode cấu trúc logic đếm giờ và tạo file `CLAUDE.md` quy định styling.
 
+### Đề bài 4: Ứng dụng quản lý giáo án tập Gym (Vibe Fitness / Gym Dashboard)
+*   **Mô tả**: Công cụ quản lý giáo án tập luyện thể hình (ví dụ: Shoulder Press, Lateral Raise, Triceps Pushdown). Hỗ trợ theo dõi tiến độ hoàn thành các set tập, bộ đếm nhịp thở (tempo) khi thực hiện động tác, đồng hồ đếm ngược nghỉ ngơi giữa các set và lưu nhật ký tập luyện.
+*   **Tiến trình phát triển**:
+    *   *Buổi 1 (MVP)*: Tạo giao diện danh sách bài tập tập gym, hiển thị chi tiết bài tập được chọn bao gồm thông số (số set, số reps) và các nút bấm ghi nhận hoàn thành từng set tập.
+    *   *Buổi 2 (Cursor & Local Storage)*: Sử dụng Cursor IDE sửa lỗi trạng thái hoàn thành set tập, tích hợp Local Storage để lưu trữ tiến độ tập luyện của ngày hôm đó (F5 không mất dữ liệu).
+    *   *Buổi 3 (Workflow 4 lớp)*: Viết PRD đặc tả tính năng bộ đếm nhịp thở (Tempo Guide) theo nhịp (ví dụ: Đẩy lên 2s, Giữ đỉnh 0s, Hạ chậm 3s) và đồng hồ nghỉ ngơi đếm ngược (Rest Timer) 60 giây giữa các set tập.
+
 ---
 
 ## 📋 2. BẢNG KIỂM SẢN PHẨM ĐẦU RA (DELIVERABLES CHECKLIST)
