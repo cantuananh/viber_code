@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibe Coding 101 - Buổi 3: Workflow 4 lớp &amp; 10 Quy tắc vàng</title>
+  <!-- Google Fonts for Vietnamese Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #09090b;
+      --card-bg: rgba(20, 20, 25, 0.6);
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --primary: #00eeff;
+      --primary-glow: rgba(0, 238, 255, 0.15);
+      --secondary: #ff007f;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --font-title: 'Outfit', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at 50% 0%, #1c1936 0%, #09090b 100%);
+      color: var(--text);
+      font-family: var(--font-body);
+      line-height: 1.75;
+      margin: 0;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      width: 100%;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-title);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      text-align: center;
+      background: linear-gradient(135deg, #ffffff 40%, var(--primary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      text-align: center;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+      padding: 10px 20px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-bar span {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .nav-bar a {
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-bar a:hover {
+      color: #ffffff;
+      text-shadow: 0 0 8px var(--primary);
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      color: #ffffff;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 10px;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 8px;
+      height: 24px;
+      background: linear-gradient(to bottom, var(--primary), var(--secondary));
+      border-radius: 4px;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin-top: 30px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      margin-bottom: 25px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 12px;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--primary);
+      transition: all 0.2s;
+    }
+
+    a:hover {
+      color: #ffffff;
+      border-bottom-style: solid;
+    }
+
+    .glass-panel {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 30px;
+      margin: 30px 0;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .glass-panel:hover {
+      border-color: rgba(255, 255, 255, 0.15);
+      box-shadow: 0 8px 32px 0 rgba(0, 238, 255, 0.05);
+    }
+
+    .glass-panel.info {
+      border-color: rgba(0, 238, 255, 0.2);
+      background: rgba(0, 238, 255, 0.03);
+    }
+
+    .glass-panel.info:hover {
+      border-color: rgba(0, 238, 255, 0.4);
+      box-shadow: 0 8px 32px 0 rgba(0, 238, 255, 0.1);
+    }
+
+    .glass-panel.warning {
+      border-color: rgba(245, 158, 11, 0.2);
+      background: rgba(245, 158, 11, 0.03);
+    }
+
+    .glass-panel.warning:hover {
+      border-color: rgba(245, 158, 11, 0.4);
+      box-shadow: 0 8px 32px 0 rgba(245, 158, 11, 0.1);
+    }
+
+    .panel-title {
+      font-family: var(--font-title);
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .warning .panel-title {
+      color: var(--warning);
+    }
+
+    .code-span {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+      color: #ff007f;
+      font-size: 0.9em;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav-bar">
+      <a href="beginner_lesson_buoi2.html">← Buổi 2: Cursor &amp; Local Storage</a>
+      <span>Vibe Creators 101</span>
+      <span style="color: var(--text-muted);">Kết thúc bài học</span>
+    </div>
+
+    <h1>BÀI HỌC CƠ BẢN: NHẬP MÔN VIBE CODING 101</h1>
+    <div class="subtitle">Tài liệu nhập môn trang bị tư duy và kỹ năng kiến tạo sản phẩm số bằng AI của CodeGym.</div>
+
+    <h2>PHẦN 3: WORKFLOW 4 LỚP CHUYÊN NGHIỆP (Buổi 3)</h2>
+    <p>Để phát triển dự án bền vững, kiểm soát tốt chất lượng và giảm thiểu tối đa các xung đột mã nguồn do AI tự ý sửa chữa, bạn cần áp dụng quy trình Workflow 4 lớp chuẩn mực sau:</p>
+
+    <ul>
+      <li><strong>Lớp 1: PRD/Spec (Viết Đặc tả ngắn)</strong>: Tạo tệp tin <code class="code-span">/docs/PRD.md</code> ghi rõ các yêu cầu nghiệp vụ và mô tả giao diện trước khi bắt đầu code. Tài liệu định hướng rõ ràng này giúp AI đi đúng hướng và tránh được tình trạng tự suy đoán bừa bãi.</li>
+      <li><strong>Lớp 2: Plan (Lập kế hoạch)</strong>: Khi bắt đầu vibe code, hãy mở Cursor Composer, nạp <code class="code-span">@docs/PRD.md</code> ở chế độ <strong>Plan Mode</strong> và yêu cầu AI lên kế hoạch sửa tệp tin chi tiết. Bạn cần kiểm duyệt, điều chỉnh kế hoạch này trước khi cho phép AI thực thi code.</li>
+      <li><strong>Lớp 3: Context Control (Bộ nhớ CLAUDE.md)</strong>: Tạo tệp <code class="code-span">CLAUDE.md</code> ở thư mục gốc chứa các lệnh dev cốt lõi (như <code class="code-span">npm run dev</code>) và các quy chuẩn thiết kế CSS. Tệp này đóng vai trò là kim chỉ nam để AI luôn tuân thủ các quy tắc này mỗi khi bạn mở phiên chat mới.</li>
+      <li><strong>Lớp 4: Review &amp; Rollback (Kiểm soát Git)</strong>:
+        <ul>
+          <li>Rà soát màn hình so sánh <strong>Diff</strong> (hiển thị chi tiết dòng bị xóa màu đỏ và dòng thêm mới màu xanh) thật kỹ trước khi nhấn <strong>Accept</strong>.</li>
+          <li>Khi AI bị rơi vào vòng lặp sửa lỗi liên tiếp (Fix Loop) và làm ứng dụng hỏng nặng hơn: Hãy mở tab <strong>Source Control</strong> ở thanh bên trái của Cursor, chọn file bị lỗi và nhấn <strong>Discard Changes</strong> (Git Rollback) để quay về trạng thái chạy tốt gần nhất của ứng dụng.</li>
+        </ul>
+      </li>
+    </ul>
+
+    <hr>
+
+    <h2>PHẦN 4: 10 QUY TẮC VÀNG CHO VIBE CODER</h2>
+    
+    <div class="glass-panel warning">
+      <div class="panel-title">⚠️ 10 Quy tắc Vàng cho Vibe Coder</div>
+      <ol style="margin-bottom: 0; padding-left: 20px;">
+        <li><strong>AI chắc chắn sẽ sinh lỗi</strong>: Đừng tin tưởng AI 100%. AI rất giỏi dựng khung thô ban đầu nhưng thường mắc lỗi chính tả hoặc thiếu chi tiết. Hãy luôn kiểm thử và đọc soát lại mã nguồn.</li>
+        <li><strong>Cấm prompt "một phát ăn ngay"</strong>: Đừng bao giờ bắt AI làm toàn bộ ứng dụng lớn chỉ bằng một câu prompt duy nhất. Hãy chia nhỏ dự án thành từng tính năng nhỏ để triển khai dần.</li>
+        <li><strong>PRD tiết kiệm 80% thời gian</strong>: Dành thời gian mô tả rõ ràng các tính năng và logic của ứng dụng bằng tiếng Việt trong tệp <code class="code-span">/docs/PRD.md</code> trước khi tiến hành code.</li>
+        <li><strong>Luôn bắt AI lập kế hoạch trước khi code</strong>: Yêu cầu AI đề xuất các tệp tin cần chỉnh sửa (Plan Mode) để bạn xem xét và duyệt trước khi AI thực thi chỉnh sửa.</li>
+        <li><strong>Kiểm duyệt kỹ màn hình so sánh Diff</strong>: Rà soát cẩn thận từng dòng code thay đổi trước khi nhấn Accept.</li>
+        <li><strong>Cung cấp ngữ cảnh chính xác</strong>: Sử dụng ký hiệu <code class="code-span">@</code> trong Cursor để nạp đúng file cần sửa, tránh tình trạng AI tự suy diễn thiếu căn cứ.</li>
+        <li><strong>Lưu trữ dữ liệu có lộ trình</strong>: Bắt đầu lưu trữ dữ liệu tạm thời trên Frontend bằng Local Storage trước để kiểm thử logic trước khi xây dựng Database thật.</li>
+        <li><strong>Git Rollback (Discard Changes) là phao cứu sinh</strong>: Khi ứng dụng bị lỗi nặng do AI sửa sai, đừng ngần ngại bấm Discard Changes trong tab Source Control để làm lại từ điểm bắt đầu tốt nhất.</li>
+        <li><strong>Sử dụng AI đúng việc</strong>: Dùng các công cụ trực quan như Lovable hay v0 để sinh giao diện thô; sau đó chuyển qua Cursor IDE để tinh chỉnh logic chi tiết và sửa các lỗi phát sinh.</li>
+        <li><strong>Tư duy sản phẩm và logic quan trọng hơn cú pháp</strong>: Khả năng tư duy logic và diễn đạt quy trình nghiệp vụ bằng ngôn ngữ tự nhiên quan trọng gấp nhiều lần việc ghi nhớ cú pháp code.</li>
+      </ol>
+    </div>
+
+    <div class="footer">
+      CodeGym © 2026 • Chương trình Vibe Creators 101 • Tài liệu tự học và thực hành dự án
+    </div>
+  </div>
+</body>
+</html>

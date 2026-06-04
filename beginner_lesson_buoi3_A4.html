@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Vibe Coding 101 - Buổi 3: Workflow 4 lớp &amp; 10 Quy tắc [In ấn A4]</title>
+  <!-- Google Fonts for Vietnamese Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4;
+      margin: 25mm 20mm 25mm 30mm;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Be Vietnam Pro", sans-serif;
+      font-size: 11pt;
+      line-height: 1.6;
+      color: #1f2937;
+      background-color: #f1f5f9;
+      display: flex;
+      justify-content: center;
+    }
+    .page-a4 {
+      width: 794px;
+      min-height: 1123px;
+      background: #ffffff;
+      padding: 60px 50px;
+      box-sizing: border-box;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      margin: 20px auto;
+      page-break-after: always;
+      position: relative;
+    }
+    h1 {
+      font-size: 16pt;
+      font-weight: 800;
+      text-align: center;
+      text-transform: uppercase;
+      margin: 12pt 0 20pt 0;
+      color: #0f172a;
+    }
+    h2 {
+      font-size: 13pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #0284c7;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 6px;
+      margin-top: 20pt;
+      margin-bottom: 10pt;
+    }
+    h3 {
+      font-size: 11.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      border-left: 4px solid #0284c7;
+      padding-left: 10px;
+      margin-top: 14pt;
+      margin-bottom: 8pt;
+    }
+    p {
+      text-align: justify;
+      margin-top: 6pt;
+      margin-bottom: 8pt;
+      color: #374151;
+      text-indent: 24pt;
+    }
+    ul, ol {
+      margin-top: 6pt;
+      margin-bottom: 10pt;
+      padding-left: 24px;
+      color: #374151;
+    }
+    li {
+      margin-bottom: 6pt;
+      text-align: justify;
+    }
+    .kbd {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-family: monospace;
+      font-size: 9pt;
+      font-weight: bold;
+      color: #0f172a;
+    }
+    .callout-box {
+      border: 1px solid #cbd5e1;
+      background-color: #f8fafc;
+      padding: 16px;
+      margin: 14pt 0;
+      border-radius: 8px;
+      border-left: 4px solid #f59e0b;
+    }
+    .callout-title {
+      font-weight: 700;
+      color: #b45309;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      font-size: 10pt;
+      letter-spacing: 0.05em;
+    }
+    .callout-box p {
+      text-indent: 0;
+      margin: 0;
+    }
+    .rules-list {
+      list-style-type: none;
+      padding-left: 0;
+      margin: 0;
+    }
+    .rules-list li {
+      position: relative;
+      padding-left: 24px;
+      margin-bottom: 8px;
+      font-size: 9.5pt;
+      line-height: 1.5;
+    }
+    .rules-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #f59e0b;
+      font-weight: bold;
+    }
+    .footer-page {
+      position: absolute;
+      bottom: 40px;
+      left: 50px;
+      right: 50px;
+      font-size: 9pt;
+      color: #94a3b8;
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid #f1f5f9;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-a4">
+    <h1>BÀI HỌC CƠ BẢN: NHẬP MÔN VIBE CODING 101</h1>
+    
+    <h2>PHẦN 3: WORKFLOW 4 LỚP CHUYÊN NGHIỆP (BUỔI 3)</h2>
+    <p>Để phát triển dự án bền vững và có kỷ luật, bạn cần áp dụng Workflow 4 lớp ở Buổi 3:</p>
+    <ol>
+      <li><strong>Lớp 1: PRD/Spec (Viết Đặc tả ngắn)</strong>: Tạo file <span class="kbd">/docs/PRD.md</span> ghi rõ yêu cầu nghiệp vụ, giao diện của tính năng trước khi code, giúp AI định hướng chính xác, tránh tự bịa tính năng.</li>
+      <li><strong>Lớp 2: Plan (Lập kế hoạch)</strong>: Mở Composer, nạp <span class="kbd">@docs/PRD.md</span> ở chế độ Plan Mode và yêu cầu AI lên kế hoạch sửa file. Học viên rà soát và duyệt kế hoạch trước khi cho AI code.</li>
+      <li><strong>Lớp 3: Context Control (Bộ nhớ CLAUDE.md)</strong>: Tạo tệp <span class="kbd">CLAUDE.md</span> ở thư mục gốc chứa các lệnh dev (<span class="kbd">npm run dev</span>) và quy chuẩn thiết kế CSS để AI luôn tuân thủ mỗi khi mở chat mới.</li>
+      <li><strong>Lớp 4: Review &amp; Rollback (Kiểm soát Git)</strong>: Rà soát màn hình so sánh Diff kỹ càng trước khi bấm Accept. Nếu AI đi vào vòng lặp lỗi (Fix Loop), hãy mở tab Source Control bên trái Cursor, chọn file lỗi bấm Discard Changes (Git Rollback) để quay về trạng thái chạy tốt gần nhất.</li>
+    </ol>
+
+    <div class="callout-box">
+      <div class="callout-title">10 Quy tắc Vàng cho Vibe Coder</div>
+      <ul class="rules-list">
+        <li><strong>AI chắc chắn sẽ sinh lỗi:</strong> Đừng tin tưởng AI 100%. Luôn rà soát và đọc soát code.</li>
+        <li><strong>Cấm prompt "một phát ăn ngay":</strong> Hãy chia nhỏ tính năng thành từng bước.</li>
+        <li><strong>PRD tiết kiệm 80% thời gian:</strong> Viết yêu cầu rõ ràng vào file <span class="kbd">/docs/PRD.md</span>.</li>
+        <li><strong>Luôn bắt AI lập kế hoạch:</strong> Yêu cầu AI đề xuất các file cần sửa trước (Plan Mode).</li>
+        <li><strong>Kiểm duyệt kỹ màn hình so sánh Diff:</strong> Rà soát từng dòng đỏ và xanh trước khi Accept.</li>
+        <li><strong>Cung cấp ngữ cảnh chính xác:</strong> Sử dụng tag <span class="kbd">@</span> trong Cursor chat để chỉ định file.</li>
+        <li><strong>Lưu trữ dữ liệu có lộ trình:</strong> Lưu dữ liệu Local Storage trước khi kết nối DB thật.</li>
+        <li><strong>Git Rollback là phao cứu sinh:</strong> Bấm Discard Changes khi dự án bị lỗi hỏng nặng để làm lại.</li>
+        <li><strong>Sử dụng AI đúng việc:</strong> Lovable/v0 để dựng UI thô; Cursor để tinh chỉnh logic chi tiết.</li>
+        <li><strong>Tư duy sản phẩm quan trọng hơn cú pháp:</strong> Khả năng mô tả logic bằng ngôn ngữ tự nhiên là mấu chốt.</li>
+      </ul>
+    </div>
+
+    <div class="footer-page">
+      <span>Vibe Creators 101 - Buổi 3</span>
+      <span>Trang 1/1</span>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibe Coding 101 - Buổi 2: Cursor IDE &amp; Local Storage</title>
+  <!-- Google Fonts for Vietnamese Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #09090b;
+      --card-bg: rgba(20, 20, 25, 0.6);
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f4f4f5;
+      --text-muted: #a1a1aa;
+      --primary: #00eeff;
+      --primary-glow: rgba(0, 238, 255, 0.15);
+      --secondary: #ff007f;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --font-title: 'Outfit', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at 50% 0%, #1c1936 0%, #09090b 100%);
+      color: var(--text);
+      font-family: var(--font-body);
+      line-height: 1.75;
+      margin: 0;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      width: 100%;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-title);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      text-align: center;
+      background: linear-gradient(135deg, #ffffff 40%, var(--primary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      text-align: center;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+      padding: 10px 20px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-bar span {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .nav-bar a {
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-bar a:hover {
+      color: #ffffff;
+      text-shadow: 0 0 8px var(--primary);
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      color: #ffffff;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 10px;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 8px;
+      height: 24px;
+      background: linear-gradient(to bottom, var(--primary), var(--secondary));
+      border-radius: 4px;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin-top: 30px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      margin-bottom: 25px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 12px;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--primary);
+      transition: all 0.2s;
+    }
+
+    a:hover {
+      color: #ffffff;
+      border-bottom-style: solid;
+    }
+
+    .glass-panel {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 30px;
+      margin: 30px 0;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .glass-panel:hover {
+      border-color: rgba(255, 255, 255, 0.15);
+      box-shadow: 0 8px 32px 0 rgba(0, 238, 255, 0.05);
+    }
+
+    .glass-panel.info {
+      border-color: rgba(0, 238, 255, 0.2);
+      background: rgba(0, 238, 255, 0.03);
+    }
+
+    .glass-panel.info:hover {
+      border-color: rgba(0, 238, 255, 0.4);
+      box-shadow: 0 8px 32px 0 rgba(0, 238, 255, 0.1);
+    }
+
+    .glass-panel.warning {
+      border-color: rgba(245, 158, 11, 0.2);
+      background: rgba(245, 158, 11, 0.03);
+    }
+
+    .panel-title {
+      font-family: var(--font-title);
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .info .panel-title {
+      color: var(--primary);
+    }
+
+    .shortcut-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 30px 0;
+      background: rgba(255, 255, 255, 0.02);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .shortcut-table th, .shortcut-table td {
+      padding: 12px 16px;
+      text-align: left;
+    }
+
+    .shortcut-table th {
+      background: rgba(255, 255, 255, 0.05);
+      color: #ffffff;
+      font-weight: 600;
+      font-family: var(--font-title);
+    }
+
+    .shortcut-table td {
+      border-bottom: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    .shortcut-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .kbd {
+      background: #27272a;
+      border: 1px solid #3f3f46;
+      border-radius: 4px;
+      box-shadow: 0 2px 0 #18181b;
+      color: #f4f4f5;
+      display: inline-block;
+      font-family: monospace;
+      font-size: 0.85em;
+      font-weight: 600;
+      padding: 2px 6px;
+      white-space: nowrap;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav-bar">
+      <a href="beginner_lesson_buoi1.html">← Buổi 1: Tư duy &amp; Vòng lặp</a>
+      <span>Vibe Creators 101</span>
+      <a href="beginner_lesson_buoi3.html">Buổi 3: Workflow 4 lớp →</a>
+    </div>
+
+    <h1>BÀI HỌC CƠ BẢN: NHẬP MÔN VIBE CODING 101</h1>
+    <div class="subtitle">Tài liệu nhập môn trang bị tư duy và kỹ năng kiến tạo sản phẩm số bằng AI của CodeGym.</div>
+
+    <h2>PHẦN 2: LÀM CHỦ CURSOR IDE &amp; LƯU TRỮ LOCAL STORAGE (Buổi 2)</h2>
+    <p>Ở buổi học này, chúng ta sẽ bắt đầu tiếp cận các công cụ thực thi trực tiếp, tập trung vào việc quản lý môi trường làm việc thông minh và phương thức lưu trữ dữ liệu bền vững ngay trên trình duyệt.</p>
+
+    <h3>1. Phím tắt Cursor IDE cốt lõi</h3>
+    <p>Cursor là trợ lý lập trình đắc lực của bạn. Việc làm chủ các phím tắt giúp bạn giao tiếp nhanh chóng và hiệu quả hơn với AI Agent:</p>
+
+    <table class="shortcut-table">
+      <thead>
+        <tr>
+          <th>Chức năng</th>
+          <th>Phím tắt (Windows/Linux)</th>
+          <th>Phím tắt (macOS)</th>
+          <th>Chế độ hoạt động (Mode)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Mở Chat Panel</strong><br>Khung hỏi đáp giải thích code, sửa lỗi nhỏ.</td>
+          <td><span class="kbd">Ctrl + L</span></td>
+          <td><span class="kbd">Cmd + L</span></td>
+          <td><strong style="color: var(--primary);">Ask Mode</strong> (Chỉ giải thích bằng chữ)</td>
+        </tr>
+        <tr>
+          <td><strong>Mở Composer</strong><br>Chế độ Agent đa file, trực tiếp sửa và tạo mới nhiều file.</td>
+          <td><span class="kbd">Ctrl + I</span></td>
+          <td><span class="kbd">Cmd + I</span></td>
+          <td><strong style="color: var(--secondary);">Agent Mode</strong> (Trực tiếp ghi/sửa code)</td>
+        </tr>
+        <tr>
+          <td><strong>Nạp ngữ cảnh</strong><br>Tham chiếu file, thư mục hoặc tài liệu chính xác.</td>
+          <td><span class="kbd">@</span> (Gõ ký tự @)</td>
+          <td><span class="kbd">@</span> (Gõ ký tự @)</td>
+          <td>Hỗ trợ cả Ask &amp; Agent Mode</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="glass-panel info">
+      <div class="panel-title">💡 Sử dụng tag @ hiệu quả</div>
+      <p style="margin-bottom: 0;">Sử dụng tag <code>@</code> để nạp đúng file cần chỉnh sửa (ví dụ: <code>@App.tsx</code> hoặc <code>@style.css</code>) giúp AI hiểu chính xác bối cảnh của code mà không bị "ảo tưởng" hoặc sửa nhầm sang các file khác.</p>
+    </div>
+
+    <h3>2. Lưu trữ dữ liệu Local Storage</h3>
+    <ul>
+      <li>Mặc định, các biến lưu trữ trong bộ nhớ tạm (như State trong React/Vue) sẽ bị xóa hoàn toàn mỗi khi bạn tải lại trang (<span class="kbd">F5</span>).</li>
+      <li><strong>Local Storage</strong> là bộ nhớ của trình duyệt giúp lưu dữ liệu ở máy khách bền vững hơn.</li>
+      <li><strong>Cách yêu cầu AI:</strong> Mở Cursor Composer (<span class="kbd">Ctrl/Cmd + I</span>), nạp file code chính và ra lệnh: <em>"Hãy sửa `@App.tsx` lưu danh sách dữ liệu vào Local Storage để khi F5 tải lại trang không bị mất dữ liệu."</em></li>
+    </ul>
+
+    <h3>3. Quy trình tự sửa lỗi qua Chrome Console</h3>
+    <p>Khi ứng dụng bị đơ hoặc nút bấm không phản hồi, hãy áp dụng quy trình xử lý lỗi tiêu chuẩn:</p>
+    <ol>
+      <li>Nhấp chuột phải vào trang web ➔ Chọn <strong>Inspect (Kiểm tra)</strong> ➔ Chuyển qua tab <strong>Console</strong>.</li>
+      <li>Tìm các dòng thông báo lỗi màu đỏ (Error Log). Sao chép toàn bộ nội dung dòng lỗi đó.</li>
+      <li>Dán lỗi vào Cursor Chat panel (<span class="kbd">Ctrl/Cmd + L</span>) kèm prompt: <em>"Trình duyệt báo lỗi này: [dán lỗi]. Hãy giải thích nguyên nhân và cách sửa lỗi."</em></li>
+    </ol>
+
+    <div class="footer">
+      CodeGym © 2026 • Chương trình Vibe Creators 101 • Tài liệu tự học và thực hành dự án
+    </div>
+  </div>
+</body>
+</html>
