@@ -66,18 +66,24 @@ Học viên được công nhận tốt nghiệp khóa học khi hoàn thành c�
 
 ## 📂 HƯỚNG DẪN TRA CỨU TÀI LIỆU DỰ ÁN
 
-*   **Khung chương trình chi tiết**: [lesson_plan_overview.md](file:///Users/wanbi/Vibe-Coding-101/lesson_plan_overview.md) (Bảng phân phối 3 buổi học chi tiết).
-*   **Lộ trình năng lực đầu ra**: [learning_outcomes_roadmap.md](file:///Users/wanbi/Vibe-Coding-101/learning_outcomes_roadmap.md) (Năng lực chi tiết theo 3 chặng học tập).
-*   **Cẩm nang thực hành học viên**: [student_handbook.md](file:///Users/wanbi/Vibe-Coding-101/student_handbook.md) (Hướng dẫn thực tế, phím tắt và bài tập Lab).
-*   **Giáo án hướng dẫn của Mentor**: [teacher_notes.md](file:///Users/wanbi/Vibe-Coding-101/teacher_notes.md) (Kịch bản demo và giám sát lớp học).
-*   **Bảng kiểm ý tưởng dự án**: [project_ideas_checklist.md](file:///Users/wanbi/Vibe-Coding-101/project_ideas_checklist.md) (Checklist tính năng gợi ý cho dự án cá nhân).
-*   **Mẫu prompt phỏng vấn thiết kế sản phẩm**: [prompt_mau_ba.md](file:///Users/wanbi/Vibe-Coding-101/prompt_mau_ba.md) (Prompt đóng vai BA/PM phỏng vấn và đặc tả sản phẩm).
-*   **Bài thi trắc nghiệm cuối khóa**: [final_quiz.md](file:///Users/wanbi/Vibe-Coding-101/final_quiz.md) (Kiểm tra lý thuyết về workflow và kỹ năng Cursor).
-*   **Bài kiểm tra đầu vào**: [placement_test.md](file:///Users/wanbi/Vibe-Coding-101/placement_test.md) & [placement_guide.md](file:///Users/wanbi/Vibe-Coding-101/placement_guide.md).
-*   **Thang điểm đánh giá học viên**: [grading_rubric.md](file:///Users/wanbi/Vibe-Coding-101/grading_rubric.md) & [assessment_rubric.md](file:///Users/wanbi/Vibe-Coding-101/assessment_rubric.md).
-*   **Bài học nhập môn chi tiết**: [beginner_lesson.md](file:///Users/wanbi/Vibe-Coding-101/beginner_lesson.md) (Vòng lặp 5 bước và phím tắt).
-*   **Bảng tra cứu nhanh**: [student_cheat_sheet.md](file:///Users/wanbi/Vibe-Coding-101/student_cheat_sheet.md).
-*   **Slide bài giảng Reveal.js**: [slide_outlines.md](file:///Users/wanbi/Vibe-Coding-101/slide_outlines.md) & [slides.html](file:///Users/wanbi/Vibe-Coding-101/slides.html).
+*   **Chỉ mục thuật ngữ & Định nghĩa**: [CONTEXT.md](docs/CONTEXT.md) (Glossary of terms & boundaries).
+*   **Khung chương trình chi tiết**: [lesson_plan_overview.md](docs/curriculum/lesson_plan_overview.md) (Bảng phân phối 3 buổi học chi tiết).
+*   **Lộ trình năng lực đầu ra**: [learning_outcomes_roadmap.md](docs/curriculum/learning_outcomes_roadmap.md) (Năng lực chi tiết theo 3 chặng học tập).
+*   **Cẩm nang thực hành học viên**: [student_handbook.md](docs/student/student_handbook.md) (Hướng dẫn thực tế, phím tắt, các mẫu prompt và bài tập Lab).
+*   **Giáo án hướng dẫn của Mentor**: [teacher_notes.md](docs/curriculum/teacher_notes.md) (Kịch bản demo và giám sát lớp học).
+*   **Bảng kiểm ý tưởng dự án**: [project_ideas_checklist.md](docs/student/project_ideas_checklist.md) (Checklist tính năng gợi ý cho dự án cá nhân).
+*   **Mẫu prompt phỏng vấn thiết kế sản phẩm**: [prompt_mau_ba.md](docs/student/prompt_mau_ba.md) (Prompt đóng vai BA/PM phỏng vấn và đặc tả sản phẩm).
+*   **Bài thi trắc nghiệm cuối khóa**: [final_quiz.md](docs/assessment/final_quiz.md) (Kiểm tra lý thuyết về workflow và kỹ năng Cursor).
+*   **Bài kiểm tra đầu vào & đánh giá**: [placement_guide.md](docs/assessment/placement_guide.md) (Hợp nhất bộ câu hỏi và hướng dẫn phân loại học viên).
+*   **Tiêu chí đánh giá & Phiếu điểm**: [assessment_rubric.md](docs/assessment/assessment_rubric.md) (Thang điểm và mẫu chấm điểm dự án tốt nghiệp).
+*   **Bài học nhập môn (Interactive & A4):**
+    *   Buổi 1: [Giao diện tương tác](beginner_lesson_buoi1.html) | [Bản in A4](beginner_lesson_buoi1_A4.html)
+    *   Buổi 2: [Giao diện tương tác](beginner_lesson_buoi2.html) | [Bản in A4](beginner_lesson_buoi2_A4.html)
+    *   Buổi 3: [Giao diện tương tác](beginner_lesson_buoi3.html) | [Bản in A4](beginner_lesson_buoi3_A4.html)
+*   **Slide bài giảng Reveal.js**: [slide_outlines.md](docs/curriculum/slide_outlines.md) & [slides.html](slides.html).
+*   **Vận hành & Marketing:**
+    *   Tự động hóa Email: [lead_automation_guide.md](docs/marketing_operations/lead_automation_guide.md).
+    *   Kịch bản Podcast: [notebooklm_script.md](docs/marketing_operations/notebooklm_script.md).
 
 ---
 
