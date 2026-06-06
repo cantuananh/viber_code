@@ -6,6 +6,7 @@ Tài liệu master này chứa toàn bộ tài nguyên hướng dẫn vận hàn
 
 ## 📅 MỤC LỤC CHI TIẾT
 1. [PHẦN 1: Hướng dẫn thu thập Lead & Tự động hóa Email Campaigns](#phan-1-huong-dan-thu-thap-lead-va-tu-dong-hoa-email-campaigns)
+   - [6. Yêu cầu Thống kê & Quản lý Email lỗi (Email Delivery & Bounce Management)](#6-yeu-cau-thong-ke-quan-ly-email-loi-email-delivery-bounce-management)
 2. [PHẦN 2: Giải pháp tự động hóa giá rẻ & không chi phí](#phan-2-giai-phap-tu-dong-hoa-gia-re-va-khong-chi-phi)
 3. [PHẦN 3: Kịch bản Podcast thảo luận Vibe Coding (Dành cho NotebookLM)](#phan-3-kich-ban-podcast-thao-luan-vibe-coding-danh-cho-notebooklm)
 
@@ -181,6 +182,23 @@ Hệ thống email được chia thành 4 chặng chính nhằm đồng hành s�
     > Trân trọng,
     > **Ban tổ chức Vibe Coding 101**
 
+### 6. Yêu cầu Thống kê & Quản lý Email lỗi (Email Delivery & Bounce Management)
+
+Hệ thống email marketing và automation cần đáp ứng yêu cầu theo dõi trạng thái gửi để cải thiện chất lượng danh sách email (list hygiene), tối ưu hóa danh tiếng của tên miền (sender reputation) và ngăn chặn việc bị đánh dấu spam.
+
+#### 1. Yêu cầu chức năng
+*   **Thống kê trạng thái:** Hệ thống phải tự động phân loại và ghi nhận kết quả gửi email thành công (Delivered) hoặc thất bại (Failed/Bounced) cho từng lead đăng ký.
+*   **Lưu vết lỗi:** Khi email gửi thất bại, hệ thống phải lưu trữ chi tiết nguyên nhân lỗi (ví dụ: hòm thư đầy, địa chỉ email không tồn tại, sai định dạng).
+*   **Loại bỏ email lỗi:** Tự động loại bỏ hoặc gắn cờ ngưng gửi tiếp theo đối với các địa chỉ email thất bại để tránh lãng phí tài nguyên và ảnh hưởng xấu đến uy tín hòm thư gửi đi.
+
+#### 2. Danh sách các email thực tế ghi nhận gửi không thành công (Bounce/Failed List)
+Dưới đây là danh sách các email đăng ký thực tế đã được hệ thống ghi nhận gửi thất bại trong chiến dịch vừa qua. Cần tiến hành kiểm tra định dạng hoặc liên hệ lại trực tiếp qua kênh khác (ví dụ: Zalo/Số điện thoại) để đính chính:
+*   `dunng...001@gmail.com` (Địa chỉ chứa ký tự rút gọn/không đúng cấu trúc)
+*   `layh...utc@gmail.com` (Địa chỉ chứa ký tự rút gọn/không đúng cấu trúc)
+*   `hoang...agent@gmail.com` (Địa chỉ chứa ký tự rút gọn/không đúng cấu trúc)
+*   `phong.....dan13@gmail.com` (Địa chỉ chứa nhiều dấu chấm liên tiếp không hợp lệ)
+*   `lonh...dev@gmail.com` (Địa chỉ chứa ký tự rút gọn/không đúng cấu trúc)
+
 ---
 
 ## 🛠️ PHẦN 2: GIẢI PHÁP TỰ ĐỘNG HÓA GIÁ RẺ & KHÔNG CHI PHÍ
@@ -192,8 +210,8 @@ Giải pháp này sử dụng **Google Sheet** làm database hiển thị trực
 
 #### 1. Các bước thiết lập trên Google Sheets:
 1. Tạo một trang tính mới đặt tên là `Vibe_Coding_Leads`.
-2. Tạo sheet đầu tiên đặt tên là `Leads` với các cột tiêu đề tại hàng 1:
-   - `Timestamp` | `Full Name` | `Email` | `Phone` | `Occupation` | `AI Experience` | `Paid AI` | `Goal` | `Status` | `Cohort Code`
+2. Tạo sheet đầu tiên đặt tên là `Leads` với các cột tiêu đề tại hàng 1 để quản lý thông tin đăng ký và theo dõi trạng thái gửi email:
+   - `Timestamp` | `Full Name` | `Email` | `Phone` | `Occupation` | `AI Experience` | `Paid AI` | `Goal` | `Status` | `Cohort Code` | `Delivery Status` | `Error Message`
 3. Nhấp chọn **Extensions (Tiện ích mở rộng)** -> **Apps Script**, dán đoạn mã dưới đây vào:
 
 ```javascript
@@ -210,6 +228,18 @@ function doPost(e) {
     const data = JSON.parse(e.postData.contents);
     const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName("Leads");
     
+    // Theo dõi trạng thái gửi email thành công/thất bại
+    let deliveryStatus = "Success";
+    let errorMessage = "";
+    
+    try {
+      // Gửi Email chào mừng và mời làm khảo sát đầu vào (Email #1)
+      sendWelcomeEmail(data.email, data.fullName, data.cohortCode || "VC101_K1");
+    } catch (mailError) {
+      deliveryStatus = "Failed";
+      errorMessage = mailError.toString();
+    }
+    
     const rowData = [
       new Date(),
       data.fullName || "",
@@ -220,14 +250,13 @@ function doPost(e) {
       data.hasPaidAi ? "Yes" : "No",
       data.learningGoal || "",
       "confirmed",
-      data.cohortCode || "VC101_K1"
+      data.cohortCode || "VC101_K1",
+      deliveryStatus,
+      errorMessage
     ];
     sheet.appendRow(rowData);
     
-    // Gửi Email chào mừng và mời làm khảo sát đầu vào (Email #1)
-    sendWelcomeEmail(data.email, data.fullName, data.cohortCode || "VC101_K1");
-    
-    return ContentService.createTextOutput(JSON.stringify({ status: "success", message: "Ghi nhận thành công!" }))
+    return ContentService.createTextOutput(JSON.stringify({ status: "success", message: "Ghi nhận thành công!", emailStatus: deliveryStatus }))
                          .setMimeType(ContentService.MimeType.JSON);
   } catch (error) {
     return ContentService.createTextOutput(JSON.stringify({ status: "error", message: error.toString() }))

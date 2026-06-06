@@ -14,3 +14,8 @@ reference-solutions/lingocard/dist/
 .idea/
 .vscode/
 *.local
+
+# videos
+starter-template/videos/
+*.webm
+*.mp4

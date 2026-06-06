@@ -132,6 +132,7 @@ export default function App() {
         <div className="logo-section">
           <span className="logo-badge">📚</span>
           <h1>LingoCard</h1>
+          <span className="ai-badge">⚡ AI Co-Pilot</span>
         </div>
         <p className="app-subtitle">Cẩm nang học từ vựng Vibe Coding của riêng bạn</p>
         <button className="btn-reset" onClick={handleResetDefault}>
