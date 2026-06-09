@@ -13,7 +13,7 @@ Tuyệt đối bám sát nội dung khóa học mới.
 Khóa học này tập trung vào kỹ năng **Kiến tạo sản phẩm số bằng AI (Vibe Coding)** dành cho người không chuyên, tập trung vào:
 
 - Hiểu bản chất Vibe Coding và quy trình biến ý tưởng thành sản phẩm thực tế (deploy).
-- Kỹ năng viết PRD ngắn gọn và sử dụng kỹ năng `/to-prd` (mattpocock/skills) để đặc tả yêu cầu.
+- Kỹ năng áp dụng Spec-Driven Development (SDD) để viết tài liệu đặc tả PRD ngắn gọn và sử dụng kỹ năng `/to-prd` (mattpocock/skills).
 - Tạo nhanh các MVP và Landing Page bằng Canva Code, v0, Lovable, Aura.
 - Nhập môn các khái niệm lập trình cơ bản (Website vs Web App, Frontend & Backend, API).
 - Sử dụng Google Stitch để thiết kế UX/UI và Google Studio để sinh mã nguồn.
@@ -43,9 +43,9 @@ Yêu cầu:
 1. Giới thiệu chương trình Vibe Coding 101
 2. Ebook Cẩm nang Vibe Code với Antigravity
 3. AI rút ngắn thời gian làm phần mềm như thế nào?
-4. Case Study: PRD là gì? Tại sao quan trọng
+4. Case Study: Spec-Driven Development (SDD) & PRD là gì? Tại sao quan trọng
 5. Quiz bài tập 1 (5 câu hỏi)
-6. Case Study: Từ PRD đến thiết kế UX/UI
+6. Case Study: Từ Đặc tả SDD/PRD đến thiết kế UX/UI
 7. Case Study: Lựa chọn Tech Stack
 8. Case Study: Triển khai thực tế với AI Agent Squad
 9. Quiz bài tập 2 (4 câu hỏi)
@@ -56,10 +56,10 @@ Yêu cầu:
 12. Thực hành 2: Vibe code với Canva Code (Tạo biểu đồ báo cáo đơn giản)
 13. Giải mã những thành phần quan trọng trong một sản phẩm số
 14. Quiz bài tập 3 (6 câu hỏi)
-15. PRD tại sao quan trọng khi Vibe Code
-16. Thực hành 3: Viết PRD cho dự án bất kỳ (qua Google Form)
-17. Review bài tập - Những lỗi thường mắc phải khi viết PRD
-18. Thực hành 4: Dùng kỹ năng /to-prd hỗ trợ viết PRD
+15. Spec-Driven Development (SDD) & PRD tại sao quan trọng khi Vibe Code
+16. Thực hành 3: Áp dụng SDD viết đặc tả PRD cho dự án bất kỳ (qua Google Form)
+17. Review bài tập - Những lỗi thường mắc phải khi viết đặc tả/PRD
+18. Thực hành 4: Dùng kỹ năng /to-prd hỗ trợ viết đặc tả SDD/PRD
 19. Quy trình tạo Landing page trên v0, Lovable, Aura
 20. Hướng dẫn cấu hình tên miền trên v0
 
@@ -85,8 +85,8 @@ Yêu cầu:
 35. Cách tiếp cận dễ hiểu về API - Chất kết dính Frontend và Backend
 
 ### PHẦN 7: THỰC HÀNH DỰ ÁN - TẠO TÀI LIỆU YÊU CẦU CHO TÍNH NĂNG CHÍNH VÀ XÂY DỰNG GIAO DIỆN CƠ BẢN
-36. Tạo PRD, thiết kế Landing Page & Hệ thống quản trị nội dung cơ bản (Mini CMS)
-37. Tạo Landing Page từ PRD và mẫu thiết kế bằng v0
+36. Tạo đặc tả SDD/PRD, thiết kế Landing Page & Hệ thống quản trị nội dung cơ bản (Mini CMS)
+37. Tạo Landing Page từ đặc tả SDD/PRD và mẫu thiết kế bằng v0
 38. Chỉnh sửa nội dung & layout Landing Page bằng prompt
 39. Tạo CMS cơ bản để chỉnh sửa và lưu nội dung Landing Page trên Frontend (In-memory/Client-side)
 
@@ -131,7 +131,7 @@ Dùng cấu trúc bảng phân phối theo phần học tập:
 ### Learning Outcomes
 
 Chia chi tiết theo các chặng năng lực của 10 phần:
-- Chặng 1 (Phần 1 - 2): Tư duy Vibe Coding, PRD và Canva Code.
+- Chặng 1 (Phần 1 - 2): Tư duy Vibe Coding, Spec-Driven Development (SDD)/PRD và Canva Code.
 - Chặng 2 (Phần 3 - 5): Thiết kế UI/UX nâng cao (Google Stitch/Studio, PWA) và các tool nghệ thuật AI (Nano Banana).
 - Chặng 3 (Phần 6 - 7): Khái niệm lập trình cơ bản và xây dựng CMS cơ bản bằng v0/Lovable.
 - Chặng 4 (Phần 8 - 10): Tích hợp Database Supabase, Auth, deploy và publish sản phẩm có cấu hình tên miền.
@@ -159,6 +159,6 @@ Mỗi chặng nên có:
 
 ## Định hướng sản phẩm đầu ra
 - 01 Landing page + CMS được deploy thực tế, kết nối Supabase Database để cập nhật dữ liệu.
-- Tài liệu PRD chuẩn hóa bằng kỹ năng `/to-prd`.
+- Tài liệu đặc tả PRD chuẩn hóa theo SDD bằng kỹ năng `/to-prd`.
 - Các ấn phẩm truyền thông/storyboard được tạo từ AI (Nano Banana).
 - Kỹ năng kiểm soát Agent, review code và plan trước khi đồng ý thay đổi.

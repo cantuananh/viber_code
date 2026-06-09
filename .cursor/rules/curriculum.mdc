@@ -1,0 +1,32 @@
+---
+description: Hướng dẫn biên soạn, cập nhật và đồng bộ giáo trình, tài liệu và slide của khóa học Vibe Coding 101.
+globs: ["**/*.md", "**/*.html"]
+alwaysApply: true
+---
+
+# Quy tắc Biên soạn Giáo trình Vibe Coding 101
+
+## 1. Đồng bộ tài liệu
+Mỗi khi thay đổi cấu trúc, tên bài học hoặc công cụ trong giáo trình, bắt buộc phải cập nhật đồng bộ các file sau:
+- [README.md](file:///Users/wanbi/Vibe-Coding-101/README.md)
+- [docs/curriculum_master.md](file:///Users/wanbi/Vibe-Coding-101/docs/curriculum_master.md)
+- [docs/student_handbook.md](file:///Users/wanbi/Vibe-Coding-101/docs/student_handbook.md)
+- [docs/assessment_guide.md](file:///Users/wanbi/Vibe-Coding-101/docs/assessment_guide.md)
+- [slides.html](file:///Users/wanbi/Vibe-Coding-101/slides.html) (Slide Reveal.js)
+
+## 2. Bảo toàn các công cụ cốt lõi
+Không tự ý lược bỏ các công cụ chính của giáo trình mới:
+- Canva Code (MVP tối giản)
+- v0, Lovable, Aura (Landing Page & MVP)
+- Google Stitch & Google Studio (Thiết kế & Sinh code)
+- Nano Banana (AI StoryBoard, Banner Ads Studio, Comic AI)
+- Supabase (Database & Auth)
+
+## 3. Giọng văn & Định hướng
+- Thân thiện, thực tế, truyền cảm hứng cho người mới bắt đầu.
+- Rõ ràng, tránh dùng thuật ngữ kỹ thuật quá phức tạp nếu chưa giải thích rõ.
+- Tránh hứa hẹn quá mức như "thành thạo code như kỹ sư", thay bằng "tự tin tạo ra các ứng dụng thực tế nhờ AI".
+
+## 4. Định dạng Slide & HTML
+- Sử dụng Reveal.js, giao diện light-mode thẩm mỹ cao, cấu trúc slide khoa học, dễ tương tác.
+- Đảm bảo các link điều hướng hoạt động chính xác.

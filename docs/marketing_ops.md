@@ -402,7 +402,7 @@ function sendD1ReminderEmail(toEmail, fullName) {
 **Host A**: Thế khi dự án bắt đầu lớn lên, nhiều file phức tạp thì làm sao quản lý được hả chị?
 
 **Host B**: Lúc đó chúng ta sẽ dùng Cursor IDE và áp dụng **Workflow 4 lớp chuyên nghiệp**:
-* **Lớp 1: PRD/Spec**: Viết rõ mô tả tính năng bằng tiếng Việt trước khi code.
+* **Lớp 1: Spec-Driven Development (SDD)**: Viết rõ tài liệu đặc tả PRD (Features, User Flows, Data Structure, Rules) bằng tiếng Việt trước khi code.
 * **Lớp 2: Lập kế hoạch (Plan Mode)**: Ép AI phải dừng lại lên kế hoạch sửa file, cấm AI tự ý code ngay khi chưa được duyệt.
 * **Lớp 3: Ngữ cảnh (Context)**: Dùng file `CLAUDE.md` làm bộ nhớ dài hạn và tag `@Files` để AI đọc đúng nơi, tránh ảo tưởng.
 * **Lớp 4: Kiểm duyệt (Review & Diff)**: Đọc kỹ phần so sánh màu đỏ (bị xóa) và xanh lá (thêm vào) trước khi bấm Chấp nhận (Accept).

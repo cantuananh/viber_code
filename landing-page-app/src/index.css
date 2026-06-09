@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #272882;
+  --color-primary-soft: rgba(39, 40, 130, 0.06);
+  --color-primary-glow: rgba(39, 40, 130, 0.15);
+  --color-secondary: #f15a29;
+  --color-secondary-soft: rgba(241, 90, 41, 0.06);
+  --color-accent-green: #10b981;
+  --color-accent-green-soft: #ecfdf5;
+  --color-text-main: #1e293b;
+  --color-text-muted: #475569;
+  --color-border-accent: #e2e8f0;
+
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+}
+
+/* Base resets & improvements */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--color-text-main);
+  overflow-x: hidden;
+}
+
+/* Custom Keyframe Animations for SVG Circuits and AI Core */
+@keyframes flow-run {
+  from { stroke-dashoffset: 100; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes flow-run-rev {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 100; }
+}
+
+@keyframes rotate-cw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes rotate-ccw {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes core-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.05); opacity: 1; }
+}
+
+@keyframes sweep {
+  0% { transform: translate(-30%, -30%) rotate(45deg); }
+  100% { transform: translate(30%, 30%) rotate(45deg); }
+}
+
+@keyframes float-node-1 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes float-node-2 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes float-node-3 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes float-node-4 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+/* Custom CSS Classes linking keyframes (Tailwind doesn't bind custom multi-step animations easily out of box) */
+.animate-flow-run {
+  animation: flow-run 4s linear infinite;
+}
+
+.animate-flow-run-rev {
+  animation: flow-run-rev 4s linear infinite;
+}
+
+.animate-rotate-cw {
+  animation: rotate-cw 25s linear infinite;
+}
+
+.animate-rotate-ccw {
+  animation: rotate-ccw 15s linear infinite;
+}
+
+.animate-core-float {
+  animation: core-float 4s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+.animate-sweep {
+  animation: sweep 4s ease-in-out infinite;
+}
+
+.animate-float-node-1 {
+  animation: float-node-1 6s ease-in-out infinite;
+}
+
+.animate-float-node-2 {
+  animation: float-node-2 7s ease-in-out infinite 0.5s;
+}
+
+.animate-float-node-3 {
+  animation: float-node-3 6.5s ease-in-out infinite 1s;
+}
+
+.animate-float-node-4 {
+  animation: float-node-4 7.5s ease-in-out infinite 1.5s;
+}

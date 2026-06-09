@@ -24,7 +24,7 @@ Sau 3 buổi học trực tiếp (mỗi buổi 2 giờ), học viên sẽ đạt
 graph TD
     B1[Buổi 1: Vibe Coding Cấp 1<br>Ý tưởng đến Sản phẩm đầu tiên] -->|Thực hành Lab| L1[Áp dụng quy trình 5 bước<br>Build ứng dụng cá nhân đầu tay]
     B2[Buổi 2: Vibe Coding Cấp 2<br>Workflow chuyên nghiệp với IDE] -->|Thực hành Lab| L2[Sử dụng Cursor & Context Tag<br>Build app lưu dữ liệu Local Storage]
-    B3[Buổi 3: Vibe Coding Cấp 3<br>Tư duy sản phẩm chuyên nghiệp] -->|Thực hành Lab| L3[Áp dụng quy trình 4 lớp<br>Viết PRD, Plan Mode & CLAUDE.md]
+    B3[Buổi 3: Vibe Coding Cấp 3<br>Tư duy sản phẩm chuyên nghiệp] -->|Thực hành Lab| L3[Áp dụng quy trình 4 lớp<br>Đặc tả SDD, Plan Mode & CLAUDE.md]
 ```
 
 ### Buổi 1 - Vibe Coding cấp 1: Từ ý tưởng đến sản phẩm đầu tiên
@@ -46,11 +46,11 @@ graph TD
 
 ### Buổi 3 - Vibe Coding cấp 3: Tư duy sản phẩm
 *   **Nội dung chính**:
-    *   **Workflow 4 lớp chuyên nghiệp**: PRD/Spec (Đặc tả) ➔ Plan (Kế hoạch) ➔ Context (Bối cảnh dài hạn) ➔ Review & Iterate (Đọc soát và kiểm soát phiên bản).
-    *   **Tự viết PRD ngắn**: Chuyển ý tưởng thành tài liệu yêu cầu sản phẩm thô làm bối cảnh đầu vào tốt nhất cho AI.
-    *   **Plan Mode & Context Control**: Sử dụng Plan Mode trong Cursor Composer để lập kế hoạch trước khi sinh code; viết và duy trì file `CLAUDE.md` hoặc `Cursor Rules`.
+    *   **Workflow 4 lớp chuyên nghiệp**: Spec-Driven Development - SDD (Đặc tả) ➔ Plan (Kế hoạch) ➔ Context (Bối cảnh dài hạn) ➔ Review & Iterate (Đọc soát và kiểm soát phiên bản).
+    *   **Tự viết đặc tả SDD/PRD**: Chuyển ý tưởng thành tài liệu đặc tả sản phẩm (PRD) thô mô tả rõ tính năng, luồng người dùng, cấu trúc dữ liệu và quy tắc nghiệp vụ trước khi code để làm bối cảnh đầu vào tốt nhất cho AI.
+    *   **Plan Mode & Context Control**: Sử dụng Plan Mode trong Cursor Composer để lập kế hoạch trước khi sinh code; viết và duy trì file `CLAUDE.md` hoặc `Cursor Rules` (chọn các Tech Stack phổ biến như React, Next.js, Python, Tailwind; khai báo sẵn Coding Preferences cho AI; thiết lập quy tắc giữ code nhỏ gọn & modular để tránh dồn code; và duy trì thói quen refactoring làm sạch mã nguồn thường xuyên).
     *   **Review & Rollback**: Cách đọc soát mã nguồn AI sinh ra trước khi Accept, sử dụng Git Discard Changes để rollback nhanh khi kẹt vòng lặp sửa lỗi (Fix Loop).
-*   **Sản phẩm nộp**: **01 Hồ sơ dự án tốt nghiệp (Project Portfolio)** hoàn chỉnh gồm mã nguồn sạch, tài liệu PRD, file `CLAUDE.md` / `Cursor Rules` và lịch sử Git rollback rõ ràng.
+*   **Sản phẩm nộp**: **01 Hồ sơ dự án tốt nghiệp (Project Portfolio)** hoàn chỉnh gồm mã nguồn sạch, tài liệu đặc tả PRD theo SDD, file `CLAUDE.md` / `Cursor Rules` và lịch sử Git rollback rõ ràng.
 
 ---
 
@@ -59,7 +59,7 @@ graph TD
 Học viên được công nhận tốt nghiệp khóa học khi hoàn thành các chỉ tiêu thực hành:
 *   [ ] **Sản phẩm Buổi 1**: 01 Ứng dụng cá nhân chạy được trên trình duyệt áp dụng vòng lặp 5 bước.
 *   [ ] **Sản phẩm Buổi 2**: 01 Ứng dụng có lưu trữ dữ liệu Local Storage được phát triển bằng Cursor sử dụng thành thạo `@` context tags.
-*   [ ] **Sản phẩm Buổi 3**: Dự án hoàn thiện được cấu trúc theo Workflow 4 lớp: có file PRD mô tả tính năng, file `CLAUDE.md` quản lý cấu hình dự án, và lịch sử Git sạch sẽ.
+*   [ ] **Sản phẩm Buổi 3**: Dự án hoàn thiện được cấu trúc theo Workflow 4 lớp: có file PRD mô tả tính năng theo chuẩn SDD (Features, User Flows, Data Structure, Rules), file `CLAUDE.md` quản lý cấu hình dự án, và lịch sử Git sạch sẽ.
 *   [ ] **Kỹ năng Cứu hộ**: Biết cách đọc lỗi Console và sử dụng tính năng Git Discard Changes để khôi phục mã nguồn khi gặp sự cố, tuyệt đối không lún sâu vào bẫy Fix Loop quá 3 lần.
 
 ---

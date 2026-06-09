@@ -71,13 +71,13 @@ Nếu được tự tay làm ra một ứng dụng/sản phẩm số nhỏ để
 
 ### 3. Tư duy logic & Khả năng diễn đạt (Đánh giá qua Câu 4 và Câu 5)
 *   **Mức Đơn giản (Simple)** *(Mô tả câu 4 ngắn, ý tưởng câu 5 chưa rõ ràng)*: Chưa quen phân rã các bước hoạt động của một ứng dụng.
-    *   *Chiến lược hỗ trợ*: Ở Buổi 3, Mentor hướng dẫn kỹ cách viết PRD ngắn gọn làm ngữ cảnh đầu vào cho AI để tránh lỗi AI code sai.
+    *   *Chiến lược hỗ trợ*: Ở Buổi 3, Mentor hướng dẫn kỹ phương pháp Spec-Driven Development (SDD) viết đặc tả ngắn gọn làm ngữ cảnh đầu vào cho AI để tránh lỗi AI code sai.
 *   **Mức Cấu trúc (Structured)** *(Viết tuần tự có điều kiện logic rõ ràng ở Câu 4)*: Tư duy hệ thống tốt.
     *   *Chiến lược hỗ trợ*: Khuyến khích học viên áp dụng triệt để Plan Mode để duyệt lộ trình sửa code đa file trước khi bấm Accept.
 
 ### 4. Chiến lược tương tác theo chân dung học viên
 *   **Học sinh THCS & THPT (Teen Learners)**: Thao tác nhanh nhạy, thích tạo ứng dụng vui nhộn nhưng dễ nản lòng nếu gặp lỗi crash nặng liên tiếp. Hướng dẫn chọn ý tưởng gần gũi (flashcard, đồng hồ tập trung). Giám sát kỹ bước copy lỗi đỏ từ console trình duyệt vào chat panel Cursor ở Buổi 2 để sửa lỗi nhanh.
-*   **Sinh viên CNTT và Kỹ thuật (Tech-Savvy Students)**: Học rất nhanh, muốn tự viết code hoặc yêu cầu AI làm tính năng phức tạp (scope creep). Yêu cầu tuân thủ chặt chẽ Workflow 4 lớp ở Buổi 3: bắt buộc viết tài liệu `/docs/PRD.md`, dùng Plan Mode lập kế hoạch và kiểm tra kỹ giao diện Diff trước khi Accept.
+*   **Sinh viên CNTT và Kỹ thuật (Tech-Savvy Students)**: Học rất nhanh, muốn tự viết code hoặc yêu cầu AI làm tính năng phức tạp (scope creep). Yêu cầu tuân thủ chặt chẽ Workflow 4 lớp ở Buổi 3: bắt buộc viết tài liệu đặc tả `/docs/PRD.md` theo phương pháp Spec-Driven Development (SDD), dùng Plan Mode lập kế hoạch và kiểm tra kỹ giao diện Diff trước khi Accept.
 *   **Người đi làm & Quản lý (Office Professionals)**: Hiểu rõ nghiệp vụ thực tế nhưng thao tác cài đặt phần mềm hoặc chẩn đoán lỗi console còn lúng túng. Mentor hỗ trợ tối đa khâu cài đặt Cursor và mở thư mục dự án ở cuối Buổi 1 và đầu Buổi 2. Tập trung hướng dẫn kỹ năng giải thích code của Cursor IDE (`Cmd/Ctrl+L` hỏi đáp) để giúp họ hiểu rõ mã nguồn.
 
 ---
@@ -88,15 +88,15 @@ Nếu được tự tay làm ra một ứng dụng/sản phẩm số nhỏ để
 
 | Tiêu chí | Trọng số | Chưa Đạt (Needs Improvement) | Đạt (Competent / Pass) | Xuất sắc (Excellent / Mastery) |
 | :--- | :---: | :--- | :--- | :--- |
-| **1. Tính năng & Mức độ hoàn thiện** | **30%** | Ứng dụng bị lỗi crash nặng, không chạy được hoặc thiếu hơn 50% tính năng mô tả trong PRD. | Ứng dụng chạy trực tuyến ổn định, thực hiện đúng các chức năng tương tác cơ bản (lưu trữ in-memory ở Buổi 1, Local Storage ở Buổi 2 & 3). | Giao diện hiện đại (HSL hài hòa, bo góc tinh tế, Dark Mode), tích hợp Local Storage bền vững, F5 trang không mất dữ liệu, được deploy hoàn tất. |
+| **1. Tính năng & Mức độ hoàn thiện** | **30%** | Ứng dụng bị lỗi crash nặng, không chạy được hoặc thiếu hơn 50% tính năng mô tả trong tài liệu đặc tả PRD. | Ứng dụng chạy trực tuyến ổn định, thực hiện đúng các chức năng tương tác cơ bản (lưu trữ in-memory ở Buổi 1, Local Storage ở Buổi 2 & 3). | Giao diện hiện đại (HSL hài hòa, bo góc tinh tế, Dark Mode), tích hợp Local Storage bền vững, F5 trang không mất dữ liệu, được deploy hoàn tất. |
 | **2. Kỹ năng Prompt & Vòng lặp 5 bước** | **20%** | Prompt mơ hồ hoặc viết prompt khổng lồ yêu cầu AI làm cả app ngay từ đầu dẫn đến crash; không biết lặp cải tiến. | Prompt tiếng Việt rõ ràng, mô tả được ý tưởng cốt lõi, biết áp dụng quy trình 5 bước để xây dựng và điều chỉnh giao diện thô. | Prompt có cấu trúc chịu lực chặt chẽ, chia nhỏ tính năng tốt, lặp nâng cấp giao diện & logic qua nhiều vòng prompt mà không hỏng tính năng cũ. |
 | **3. Sử dụng Cursor IDE & Modes** | **15%** | Không quen phím tắt Cursor, không biết dùng `@` tag hoặc không biết chẩn đoán lỗi bằng Chrome Console. | Biết dùng Cursor chat panel và Composer để tạo/sửa code, sử dụng được tag `@Files` nạp ngữ cảnh cơ bản và tự xử lý lỗi đơn giản. | Sử dụng thành thạo phím tắt, phối hợp nạp ngữ cảnh linh hoạt (`@Files`, `@Folders`, `@Web`). Biết tự chẩn đoán lỗi qua Inspect Chrome Console. |
 | **4. Đọc hiểu kiến trúc & Giải thích** | **10%** | Không giải thích được cấu trúc cơ bản của ứng dụng; không chỉ ra được nơi dữ liệu lưu trữ. | Chỉ ra được luồng chạy dữ liệu cơ bản (Ví dụ: "Khi click lưu, Frontend cập nhật vào React state và ghi vào Local Storage trình duyệt"). | Giải thích cặn kẽ cấu trúc các tệp tin trong mã nguồn, cơ chế lưu trữ của Local Storage và các quy chuẩn cấu hình dự án ghi trong `CLAUDE.md`. |
-| **5. Quy trình 4 lớp & Tài liệu** | **10%** | Không viết tài liệu PRD hoặc PRD viết quá mơ hồ; không có tệp cấu hình bộ nhớ `CLAUDE.md` / `Cursor Rules`. | Có tệp đặc tả ngắn gọn lưu tại `/docs/PRD.md` mô tả các tính năng chính và tạo file `CLAUDE.md` cơ bản chứa lệnh dev và styling rules. | Viết PRD chi tiết, dùng Plan Mode của Composer để lập kế hoạch trước khi code; duy trì file `CLAUDE.md` chi tiết quy định styling và lệnh dev. |
+| **5. Quy trình 4 lớp & Tài liệu** | **10%** | Không thực hành Spec-Driven Development (SDD), không viết tài liệu đặc tả PRD hoặc viết quá mơ hồ; không có tệp cấu hình bộ nhớ `CLAUDE.md` / `Cursor Rules`. | Có tệp đặc tả PRD ngắn gọn lưu tại `/docs/PRD.md` theo phương pháp SDD mô tả các tính năng chính và tạo file `CLAUDE.md` cơ bản chứa lệnh dev và styling rules. | Áp dụng SDD viết PRD chi tiết (đầy đủ Features, User Flows, Data Structure, Rules), dùng Plan Mode của Composer để lập kế hoạch trước khi code; duy trì file `CLAUDE.md` chi tiết. |
 | **6. Kiểm duyệt & Cứu hộ (Git)** | **15%** | Nhấn "Accept All" mù quáng; khi dự án bị lỗi nặng do AI viết bừa không biết cách khôi phục lại mã nguồn. | Hiểu màn hình so sánh Diff (hiển thị dòng xanh/đỏ); biết cách bấm **Discard Changes** (rollback) trên tab Source Control của Cursor khi app bị lỗi. | Rà soát kế hoạch kỹ trước khi Agent sinh code; chủ động reject code không tối ưu; sử dụng thành thạo Git rollback để khôi phục mã nguồn, thoát bẫy Fix Loop. |
 
 ### 2. Hướng dẫn xếp loại tốt nghiệp
-*   **Xếp loại: XUẤT SẮC (Excellent Graduate)**: Tổng điểm quy đổi đạt từ **9.0 / 10** trở lên. Bắt buộc đạt mức *Xuất sắc* ở hai tiêu chí cốt lõi: *1. Tính năng & Mức độ hoàn thiện* và *6. Kiểm duyệt & Cứu hộ (Git)*. Học viên nộp đầy đủ Hồ sơ dự án tốt nghiệp gồm mã nguồn sạch, file `PRD.md`, file `CLAUDE.md` và lịch sử Git rõ ràng.
+*   **Xếp loại: XUẤT SẮC (Excellent Graduate)**: Tổng điểm quy đổi đạt từ **9.0 / 10** trở lên. Bắt buộc đạt mức *Xuất sắc* ở hai tiêu chí cốt lõi: *1. Tính năng & Mức độ hoàn thiện* và *6. Kiểm duyệt & Cứu hộ (Git)*. Học viên nộp đầy đủ Hồ sơ dự án tốt nghiệp gồm mã nguồn sạch, đặc tả `PRD.md` chuẩn SDD, file `CLAUDE.md` và lịch sử Git rõ ràng.
 *   **Xếp loại: ĐẠT (Standard Graduate)**: Tổng điểm quy đổi đạt từ **7.0 / 10** đến dưới **9.0 / 10**. Không có tiêu chí nào ở mức *Chưa Đạt* (chấp nhận tối đa 1 tiêu chí ở mức Chưa Đạt nếu được bù đắp bởi ít nhất 1 tiêu chí ở mức Xuất sắc, và ứng dụng chính bắt buộc phải chạy ổn định).
 *   **Xếp loại: CHƯA ĐẠT (Needs Improvement)**: Tổng điểm dưới **7.0 / 10**, hoặc có từ 2 tiêu chí trở lên ở mức *Chưa Đạt*. Ứng dụng chính bị crash trắng trang không thể hoạt động. *Hướng xử lý*: Mentor hướng dẫn học viên thực hiện rollback code về trạng thái chạy tốt gần nhất, đơn giản hóa tính năng và thực hiện lại quy trình.
 
@@ -126,9 +126,9 @@ Nếu được tự tay làm ra một ứng dụng/sản phẩm số nhỏ để
 ---
 
 ## 📝 PHẦN 4: ĐỀ THI ÔN TẬP TƯ DUY VIBE CODING CUỐI KHÓA (FINAL QUIZ)
-*Bộ đề thi gồm 12 câu hỏi trắc nghiệm tình huống thực tế và 3 câu hỏi tự luận ngắn nhằm đánh giá tư duy Vibe Coding, kỹ năng sử dụng Cursor IDE và quy trình kiểm soát AI của học viên bám sát chương trình **Vibe Coding 101**.*
+*Bộ đề thi gồm 13 câu hỏi trắc nghiệm tình huống thực tế và 3 câu hỏi tự luận ngắn nhằm đánh giá tư duy Vibe Coding, kỹ năng sử dụng Cursor IDE và quy trình kiểm soát AI của học viên bám sát chương trình **Vibe Coding 101**.*
 
-### A. 12 Câu hỏi trắc nghiệm tình huống
+### A. 13 Câu hỏi trắc nghiệm tình huống
 
 #### Nhóm A: Tư duy Vibe Coding & Vòng lặp 5 bước (Câu 1 - 3)
 
@@ -200,13 +200,13 @@ Nếu được tự tay làm ra một ứng dụng/sản phẩm số nhỏ để
 
 #### Nhóm C: Quy trình 4 lớp & Cứu hộ mã nguồn (Câu 9 - 12)
 
-##### Câu 9: Trong Workflow 4 lớp chuyên nghiệp được học ở Buổi 3, lớp đầu tiên (PRD/Spec) yêu cầu học viên làm gì?
+##### Câu 9: Trong Workflow 4 lớp chuyên nghiệp học ở Buổi 3, lớp đầu tiên là Spec-Driven Development (SDD) yêu cầu học viên làm gì?
 - **A.** Bấm nút Discard Changes để rollback code.
-- **B.** Viết một tài liệu đặc tả ngắn mô tả tính năng, giao diện và logic (lưu tại `/docs/PRD.md`) trước khi code.
+- **B.** Viết một tài liệu đặc tả PRD rõ ràng (lưu tại `/docs/PRD.md`) mô tả các tính năng (Features), luồng người dùng (User Flows), cấu trúc dữ liệu (Data Structure) và quy tắc nghiệp vụ (Rules) trước khi bắt đầu prompt.
 - **C.** Tạo tài khoản Supabase.
 - **D.** Chạy lệnh khởi chạy dự án trong terminal.
 - *Đáp án đúng:* **B**
-- *Giải thích:* Viết tài liệu PRD làm định hướng ngữ cảnh rõ ràng trước khi cho AI code.
+- *Giải thích:* Thực hiện viết đặc tả trước khi code (Spec-Driven Development) giúp cung cấp đầy đủ bối cảnh cho AI, tránh AI tự ý sửa code bừa bãi.
 
 ##### Câu 10: Tệp tin `CLAUDE.md` đặt ở thư mục gốc của dự án Cursor đóng vai trò gì?
 - **A.** Là trang chủ hiển thị của ứng dụng web.
@@ -232,15 +232,23 @@ Nếu được tự tay làm ra một ứng dụng/sản phẩm số nhỏ để
 - *Đáp án đúng:* **C**
 - *Giải thích:* Git Discard Changes khôi phục tệp về trạng thái sạch sẽ và ổn định nhất, giúp thoát bẫy Fix Loop.
 
+##### Câu 13: Tại sao nên ưu tiên lựa chọn các Tech Stack phổ biến (như React, Next.js, Python, Tailwind) và giữ code nhỏ gọn/modular khi làm việc với AI?
+- **A.** Vì các công nghệ này nhẹ hơn và chạy nhanh hơn trên mọi trình duyệt.
+- **B.** Vì AI hiểu rất sâu các công nghệ phổ biến (giảm thiểu lỗi sinh code) và cấu trúc code modular/chia nhỏ file giúp tránh file quá lớn gây quá tải bối cảnh và dễ refactor.
+- **C.** Vì Cursor IDE chỉ hỗ trợ React và Tailwind, không hỗ trợ các công nghệ khác.
+- **D.** Để AI tự động đưa ra các lựa chọn ngẫu nhiên cho cấu trúc thư mục mà không cần con người chỉ đạo.
+- *Đáp án đúng:* **B**
+- *Giải thích:* Công nghệ phổ biến giúp AI sinh code chính xác nhất và thiết kế modular giúp ngăn chặn codebase trở nên quá phức tạp, hỗn loạn.
+
 ### B. 3 Câu hỏi tự luận tư duy (Đánh giá năng lực sâu)
 
-*   **Câu 13 (Tự luận):** Hãy mô tả một tình huống giả định khi bạn bị rơi vào "Bẫy sửa lỗi" (Fix Loop) của AI. Bạn sẽ làm thế nào để cứu hộ mã nguồn và quay trở lại trạng thái hoạt động tốt gần nhất bằng Git?
-    *   *Gợi ý:* Dừng prompt sửa lỗi ➔ Mở tab Source Control ➔ Chọn file bị sửa hỏng ➔ Click chọn **Discard Changes** để rollback code ➔ Cập nhật lại tài liệu PRD hoặc prompt cụ thể hơn để thực hiện lại.
-*   **Câu 14 (Tự luận):** Tại sao việc bắt AI lập kế hoạch (Plan) và người học phê duyệt kế hoạch đó trước khi viết code (trong quy trình 4 lớp) lại giúp dự án chạy ổn định và ít lỗi hơn so với việc Vibe Code tự do?
+*   **Câu 14 (Tự luận):** Hãy mô tả một tình huống giả định khi bạn bị rơi vào "Bẫy sửa lỗi" (Fix Loop) của AI. Bạn sẽ làm thế nào để cứu hộ mã nguồn và quay trở lại trạng thái hoạt động tốt gần nhất bằng Git?
+    *   *Gợi ý:* Dừng prompt sửa lỗi ➔ Mở tab Source Control ➔ Chọn file bị sửa hỏng ➔ Click chọn **Discard Changes** để rollback code ➔ Cập nhật lại tài liệu đặc tả PRD hoặc prompt cụ thể hơn để thực hiện lại.
+*   **Câu 15 (Tự luận):** Tại sao việc bắt AI lập kế hoạch (Plan) và người học phê duyệt kế hoạch đó trước khi viết code (trong quy trình 4 lớp) lại giúp dự án chạy ổn định và ít lỗi hơn so với việc Vibe Code tự do?
     *   *Gợi ý:* Kiểm duyệt trước các file AI định sửa đổi, tránh AI sửa nhầm file không liên quan hoặc sinh code gây xung đột hệ thống.
-*   **Câu 15 (Tự luận):** Giải thích sự khác biệt về kết quả đầu ra khi bạn sử dụng tag ngữ cảnh `@` nạp tệp cụ thể (ví dụ `@App.tsx`) so với việc chỉ prompt chung chung không nạp gì khi yêu cầu Cursor sửa code.
+*   **Câu 16 (Tự luận):** Giải thích sự khác biệt về kết quả đầu ra khi bạn sử dụng tag ngữ cảnh `@` nạp tệp cụ thể (ví dụ `@App.tsx`) so với việc chỉ prompt chung chung không nạp gì khi yêu cầu Cursor sửa code.
     *   *Gợi ý:* Dùng tag `@` giúp AI đọc trực tiếp nội dung tệp, code sinh ra khớp 100% tên biến/hàm. Không nạp gì khiến AI đoán mò, dễ ảo tưởng (hallucination) code không tương thích.
 
 ### C. Đánh giá xếp loại năng lực tư duy
-*   **Xếp loại ĐẠT (Pass)**: Đạt tối thiểu **8/12 câu trắc nghiệm đúng**, có câu trả lời tự luận hợp lý thể hiện hiểu cách rollback Git.
-*   **Xếp loại XUẤT SẮC (Excellence)**: Đạt tối thiểu **10/12 câu trắc nghiệm đúng**, trả lời tốt cả 3 câu tự luận thể hiện tư duy kiểm soát Agent tốt.
+*   **Xếp loại ĐẠT (Pass)**: Đạt tối thiểu **9/13 câu trắc nghiệm đúng**, có câu trả lời tự luận hợp lý thể hiện hiểu cách rollback Git.
+*   **Xếp loại XUẤT SẮC (Excellence)**: Đạt tối thiểu **11/13 câu trắc nghiệm đúng**, trả lời tốt cả 3 câu tự luận thể hiện tư duy kiểm soát Agent tốt.
