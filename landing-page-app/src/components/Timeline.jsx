@@ -31,7 +31,7 @@ export default function Timeline() {
               </div>
               <div className="timeline-output-box">
                 <i className="fa-solid fa-circle-check"></i>
-                <div class="timeline-output-text">
+                <div className="timeline-output-text">
                   <h4>Sản phẩm đầu ra:</h4>
                   <p>01 MVP chạy tương tác thô trên trình duyệt (Pomodoro, LingoCard hoặc Habit Tracker).</p>
                 </div>
@@ -61,7 +61,7 @@ export default function Timeline() {
               </div>
               <div className="timeline-output-box">
                 <i className="fa-solid fa-circle-check"></i>
-                <div class="timeline-output-text">
+                <div className="timeline-output-text">
                   <h4>Sản phẩm đầu ra:</h4>
                   <p>01 Productivity Tool hoạt động mượt mà, lưu trữ dữ liệu lâu dài trên trình duyệt.</p>
                 </div>
@@ -92,7 +92,7 @@ export default function Timeline() {
               </div>
               <div className="timeline-output-box">
                 <i className="fa-solid fa-circle-check"></i>
-                <div class="timeline-output-text">
+                <div className="timeline-output-text">
                   <h4>Sản phẩm đầu ra:</h4>
                   <p>01 Project Portfolio hoàn chỉnh gồm đặc tả PRD.md, file CLAUDE.md và lịch sử Git sạch sẽ.</p>
                 </div>
