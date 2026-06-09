@@ -3,7 +3,7 @@ import React from 'react';
 export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-gray-100 py-5">
-      <div className="max-width-[1200px] mx-auto px-6 flex justify-between items-center">
+      <div className="max-w-[1200px] mx-auto px-6 flex justify-between items-center">
         <a href="#" className="text-xl font-extrabold text-primary flex items-center gap-2 tracking-tight">
           <i className="fa-solid fa-graduation-cap"></i>
           <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
