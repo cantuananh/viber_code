@@ -17,7 +17,7 @@ export default function CTA() {
               href="https://forms.gle/7jSF7KNLDeKdpj4r5" 
               target="_blank" 
               rel="noopener noreferrer" 
-              className="glass-cta-btn"
+              className="glass-cta-btn animate-btn-pulse"
             >
               <i className="fa-solid fa-pen-to-square"></i> Đăng ký khóa học ngay
             </a>

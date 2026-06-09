@@ -25,20 +25,20 @@ const faqList = [
 
 export default function FAQ() {
   return (
-    <section className="max-w-[1200px] mx-auto px-6 py-20" id="faq">
-      <h2 className="text-center text-4xl font-extrabold tracking-tight mb-12 text-text-main">
+    <section className="max-w-[1200px] mx-auto px-6 py-24 relative z-10" id="faq">
+      <h2 className="text-center text-3xl md:text-4xl font-normal tracking-tight mb-14 text-stone-900 font-title">
         Câu hỏi thường gặp (FAQ)
       </h2>
       <div className="max-w-[800px] mx-auto flex flex-col gap-6">
         {faqList.map((item, index) => (
           <div 
             key={index}
-            className="border-b border-slate-100 pb-5 last:border-0"
+            className="border-b border-stone-200/50 pb-5 last:border-0"
           >
-            <h4 className="text-[17px] font-bold mb-2 text-primary">
+            <h4 className="text-[17px] font-semibold mb-2 text-primary font-title">
               {item.q}
             </h4>
-            <p className="text-sm text-text-muted leading-relaxed">
+            <p className="text-sm text-stone-500 leading-relaxed">
               {item.a}
             </p>
           </div>
